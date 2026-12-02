@@ -1,0 +1,3 @@
+Download title.basics.tsv.gz and title.ratings.tsv.gz from
+https://developer.imdb.com/non-commercial-datasets/ and put them in this folder.
+They are not included here because they are about 240 MB together.

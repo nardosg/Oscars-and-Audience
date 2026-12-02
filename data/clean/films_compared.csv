@@ -1,0 +1,1348 @@
+tconst,title_type,imdb_title,imdb_original_title,imdb_year,runtime_min,genres,imdb_rating,imdb_votes,oscar_winner,best_picture,oscars_won,group
+tt0337692,movie,On the Road,On the Road,2012,124.0,"Adventure,Drama,Romance",6.0,45077,False,False,0,No Oscar
+tt0359950,movie,The Secret Life of Walter Mitty,The Secret Life of Walter Mitty,2013,114.0,"Adventure,Comedy,Drama",7.3,381191,False,False,0,No Oscar
+tt0365907,movie,A Walk Among the Tombstones,A Walk Among the Tombstones,2014,114.0,"Action,Crime,Drama",6.5,132883,False,False,0,No Oscar
+tt0369610,movie,Jurassic World,Jurassic World,2015,124.0,"Action,Adventure,Sci-Fi",6.9,742067,False,False,0,No Oscar
+tt0376136,movie,The Rum Diary,The Rum Diary,2011,119.0,"Comedy,Drama,Romance",6.1,110803,False,False,0,No Oscar
+tt0377981,movie,Gnomeo & Juliet,Gnomeo & Juliet,2011,84.0,"Adventure,Animation,Comedy",5.9,65094,False,False,0,No Oscar
+tt0383010,movie,The Three Stooges,The Three Stooges,2012,92.0,"Comedy,Family",5.2,35132,False,False,0,No Oscar
+tt0398286,movie,Tangled,Tangled,2010,100.0,"Adventure,Animation,Comedy",7.7,557794,False,False,0,No Oscar
+tt0401729,movie,John Carter,John Carter,2012,132.0,"Action,Adventure,Sci-Fi",6.6,302517,False,False,0,No Oscar
+tt0404978,movie,Gambit,Gambit,2012,89.0,"Comedy,Crime",5.7,27115,False,False,0,No Oscar
+tt0409847,movie,Cowboys & Aliens,Cowboys & Aliens,2011,119.0,"Action,Drama,Sci-Fi",6.0,244846,False,False,0,No Oscar
+tt0411951,movie,Tekken,Tekken,2010,92.0,"Action,Crime,Drama",4.8,30091,False,False,0,No Oscar
+tt0420293,movie,The Stanford Prison Experiment,The Stanford Prison Experiment,2015,122.0,"Biography,Drama,History",6.8,48648,False,False,0,No Oscar
+tt0427152,movie,Dinner for Schmucks,Dinner for Schmucks,2010,114.0,Comedy,5.9,117788,False,False,0,No Oscar
+tt0429493,movie,The A-Team,The A-Team,2010,118.0,"Action,Adventure,Crime",6.7,279428,False,False,0,No Oscar
+tt0431021,movie,The Possession,The Possession,2012,92.0,"Horror,Mystery,Thriller",5.9,66916,False,False,0,No Oscar
+tt0433035,movie,Real Steel,Real Steel,2011,127.0,"Action,Drama,Sci-Fi",7.1,386804,False,False,0,No Oscar
+tt0435651,movie,The Giver,The Giver,2014,97.0,"Drama,Romance,Sci-Fi",6.4,132102,False,False,0,No Oscar
+tt0435761,movie,Toy Story 3,Toy Story 3,2010,103.0,"Adventure,Animation,Comedy",8.3,997996,True,False,2,Other Oscar winner
+tt0443272,movie,Lincoln,Lincoln,2012,150.0,"Biography,Drama,History",7.3,288391,True,False,2,Other Oscar winner
+tt0443465,movie,Before We Go,Before We Go,2014,95.0,"Comedy,Drama,Romance",6.8,70030,False,False,0,No Oscar
+tt0446029,movie,Scott Pilgrim vs. the World,Scott Pilgrim vs. the World,2010,112.0,"Action,Comedy,Fantasy",7.5,503566,False,False,0,No Oscar
+tt0448694,movie,Puss in Boots,Puss in Boots,2011,90.0,"Action,Adventure,Animation",6.6,217133,False,False,0,No Oscar
+tt0453562,movie,42,42,2013,128.0,"Biography,Drama,Sport",7.5,110551,False,False,0,No Oscar
+tt0454876,movie,Life of Pi,Life of Pi,2012,127.0,"Adventure,Drama,Family",7.9,708966,True,False,4,Other Oscar winner
+tt0455407,movie,The Crazies,The Crazies,2010,101.0,Horror,6.5,140007,False,False,0,No Oscar
+tt0455944,movie,The Equalizer,The Equalizer,2014,132.0,"Action,Crime,Thriller",7.3,475902,False,False,0,No Oscar
+tt0458339,movie,Captain America: The First Avenger,Captain America: The First Avenger,2011,124.0,"Action,Adventure,Sci-Fi",6.9,996781,False,False,0,No Oscar
+tt0458413,movie,A Long Way Down,A Long Way Down,2014,96.0,"Comedy,Drama",6.3,35917,False,False,0,No Oscar
+tt0458481,movie,Sin City: A Dame to Kill For,Sin City: A Dame to Kill For,2014,102.0,"Action,Crime,Thriller",6.5,180776,False,False,0,No Oscar
+tt0462335,movie,High-Rise,High-Rise,2015,119.0,"Drama,Sci-Fi,Thriller",5.5,48132,False,False,0,No Oscar
+tt0464154,movie,Piranha 3D,Piranha 3D,2010,88.0,"Comedy,Horror",5.5,103927,False,False,0,No Oscar
+tt0469021,movie,Alan Partridge,Alan Partridge: Alpha Papa,2013,90.0,"Action,Comedy,Crime",6.9,34432,False,False,0,No Oscar
+tt0470752,movie,Ex Machina,Ex Machina,2014,108.0,"Drama,Sci-Fi,Thriller",7.7,649747,True,False,1,Other Oscar winner
+tt0471042,movie,Tower Heist,Tower Heist,2011,104.0,"Action,Comedy,Crime",6.2,159636,False,False,0,No Oscar
+tt0472181,movie,The Smurfs,The Smurfs,2011,103.0,"Adventure,Animation,Comedy",5.4,106658,False,False,0,No Oscar
+tt0472399,movie,The Mechanic,The Mechanic,2011,93.0,"Action,Crime,Thriller",6.5,185520,False,False,0,No Oscar
+tt0473075,movie,Prince of Persia: The Sands of Time,Prince of Persia: The Sands of Time,2010,116.0,"Action,Adventure,Fantasy",6.5,321147,False,False,0,No Oscar
+tt0477080,movie,Unstoppable,Unstoppable,2010,98.0,"Action,Thriller",6.8,221946,False,False,0,No Oscar
+tt0477302,movie,Extremely Loud & Incredibly Close,Extremely Loud & Incredibly Close,2011,129.0,"Adventure,Drama,Mystery",6.9,108668,False,False,0,No Oscar
+tt0478304,movie,The Tree of Life,The Tree of Life,2011,139.0,"Drama,Fantasy",6.8,194189,False,False,0,No Oscar
+tt0478970,movie,Ant-Man,Ant-Man,2015,117.0,"Action,Comedy,Sci-Fi",7.2,802209,False,False,0,No Oscar
+tt0479997,movie,Season of the Witch,Season of the Witch,2011,95.0,"Action,Adventure,Fantasy",5.4,103993,False,False,0,No Oscar
+tt0480255,movie,The Losers,The Losers,2010,97.0,"Action,Adventure,Comedy",6.2,113293,False,False,0,No Oscar
+tt0480687,movie,Hall Pass,Hall Pass,2011,105.0,"Comedy,Romance",5.9,139419,False,False,0,No Oscar
+tt0481499,movie,The Croods,The Croods,2013,98.0,"Adventure,Animation,Comedy",7.1,256941,False,False,0,No Oscar
+tt0485985,movie,Red Tails,Red Tails,2012,125.0,"Action,Drama,History",5.9,38975,False,False,0,No Oscar
+tt0491152,movie,Something Borrowed,Something Borrowed,2011,112.0,"Comedy,Drama,Romance",5.8,68191,False,False,0,No Oscar
+tt0758752,movie,Love & Other Drugs,Love & Other Drugs,2010,112.0,"Comedy,Drama,Romance",6.7,257756,False,False,0,No Oscar
+tt0763831,movie,A Thousand Words,A Thousand Words,2012,91.0,"Comedy,Drama,Fantasy",5.9,48170,False,False,0,No Oscar
+tt0765446,movie,Escape from Planet Earth,Escape from Planet Earth,2013,89.0,"Adventure,Animation,Comedy",5.8,28352,False,False,0,No Oscar
+tt0770703,movie,What's Your Number?,What's Your Number?,2011,106.0,"Comedy,Romance",6.1,94136,False,False,0,No Oscar
+tt0770802,movie,Samsara,Samsara,2011,102.0,"Documentary,Music",8.4,40478,False,False,0,No Oscar
+tt0770828,movie,Man of Steel,Man of Steel,2013,143.0,"Action,Adventure,Sci-Fi",7.1,881855,False,False,0,No Oscar
+tt0775489,movie,The Illusionist,L'illusionniste,2010,80.0,"Animation,Drama",7.4,37958,False,False,0,No Oscar
+tt0780504,movie,Drive,Drive,2011,100.0,"Action,Drama",7.8,779814,False,False,0,No Oscar
+tt0780653,movie,The Wolfman,The Wolfman,2010,103.0,"Drama,Fantasy,Horror",5.9,119962,True,False,1,Other Oscar winner
+tt0787474,movie,The Boxtrolls,The Boxtrolls,2014,96.0,"Adventure,Animation,Comedy",6.8,66713,False,False,0,No Oscar
+tt0787524,movie,The Man Who Knew Infinity,The Man Who Knew Infinity,2015,108.0,"Biography,Drama",7.2,68037,False,False,0,No Oscar
+tt0790628,movie,The Incredible Burt Wonderstone,The Incredible Burt Wonderstone,2013,100.0,Comedy,5.9,78968,False,False,0,No Oscar
+tt0790636,movie,Dallas Buyers Club,Dallas Buyers Club,2013,117.0,"Biography,Drama",7.9,555591,True,False,3,Other Oscar winner
+tt0790724,movie,Jack Reacher,Jack Reacher,2012,130.0,"Action,Thriller",7.0,397962,False,False,0,No Oscar
+tt0790736,movie,R.I.P.D.,R.I.P.D.,2013,96.0,"Action,Adventure,Comedy",5.6,153449,False,False,0,No Oscar
+tt0795461,movie,Scary Movie 5,Scary Movie 5,2013,86.0,"Comedy,Horror",3.6,88521,False,False,0,No Oscar
+tt0798817,movie,13,13,2010,91.0,"Crime,Drama,Thriller",6.0,46508,False,False,0,No Oscar
+tt0800320,movie,Clash of the Titans,Clash of the Titans,2010,106.0,"Action,Adventure,Fantasy",5.8,309098,False,False,0,No Oscar
+tt0800369,movie,Thor,Thor,2011,115.0,"Action,Fantasy",7.0,992410,False,False,0,No Oscar
+tt0804463,movie,Devil's Knot,Devil's Knot,2013,114.0,"Biography,Crime,Drama",6.1,26019,False,False,0,No Oscar
+tt0804497,movie,It's Kind of a Funny Story,It's Kind of a Funny Story,2010,101.0,"Comedy,Drama,Romance",7.1,152667,False,False,0,No Oscar
+tt0808510,movie,Tooth Fairy,Tooth Fairy,2010,101.0,"Comedy,Family,Fantasy",5.1,54354,False,False,0,No Oscar
+tt0810819,movie,The Danish Girl,The Danish Girl,2015,119.0,"Biography,Drama",7.1,208154,True,False,1,Other Oscar winner
+tt0810913,movie,Jack and Jill,Jack and Jill,2011,91.0,"Comedy,Family",3.4,97562,False,False,0,No Oscar
+tt0810922,movie,Take Me Home Tonight,Take Me Home Tonight,2011,97.0,"Comedy,Drama,Romance",6.3,58141,False,False,0,No Oscar
+tt0814255,movie,Percy Jackson & the Olympians: The Lightning Thief,Percy Jackson & the Olympians: The Lightning Thief,2010,118.0,"Adventure,Family,Fantasy",5.9,219533,False,False,0,No Oscar
+tt0815236,movie,She's Out of My League,She's Out of My League,2010,104.0,"Comedy,Romance",6.4,155725,False,False,0,No Oscar
+tt0816442,movie,The Book Thief,The Book Thief,2013,131.0,"Drama,War",7.5,149027,False,False,0,No Oscar
+tt0816462,movie,Conan the Barbarian,Conan the Barbarian,2011,113.0,"Action,Adventure,Fantasy",5.2,106886,False,False,0,No Oscar
+tt0816692,movie,Interstellar,Interstellar,2014,169.0,"Adventure,Sci-Fi",8.7,2641086,True,False,1,Other Oscar winner
+tt0816711,movie,World War Z,World War Z,2013,116.0,"Action,Adventure,Horror",7.0,801086,False,False,0,No Oscar
+tt0817177,movie,Flipped,Flipped,2010,90.0,"Comedy,Drama,Romance",7.6,110499,False,False,0,No Oscar
+tt0817230,movie,Valentine's Day,Valentine's Day,2010,125.0,"Comedy,Romance",5.8,132471,False,False,0,No Oscar
+tt0822847,movie,Priest,Priest,2011,87.0,"Action,Fantasy,Horror",5.7,131384,False,False,0,No Oscar
+tt0829150,movie,Dracula Untold,Dracula Untold,2014,92.0,"Action,Drama,Fantasy",6.3,226007,False,False,0,No Oscar
+tt0831387,movie,Godzilla,Godzilla,2014,123.0,"Action,Adventure,Sci-Fi",6.4,471325,False,False,0,No Oscar
+tt0837562,movie,Hotel Transylvania,Hotel Transylvania,2012,91.0,"Animation,Comedy,Family",7.1,323225,False,False,0,No Oscar
+tt0840361,movie,The Town,The Town,2010,125.0,"Crime,Drama,Thriller",7.5,458717,False,False,0,No Oscar
+tt0842926,movie,The Kids Are All Right,The Kids Are All Right,2010,106.0,"Comedy,Drama,Romance",7.0,138201,False,False,0,No Oscar
+tt0848228,movie,The Avengers,The Avengers,2012,143.0,"Action,Sci-Fi",8.0,1594978,False,False,0,No Oscar
+tt0848537,movie,Epic,Epic,2013,102.0,"Action,Adventure,Animation",6.6,115790,False,False,0,No Oscar
+tt0864835,movie,Mr. Peabody & Sherman,Mr. Peabody & Sherman,2014,92.0,"Adventure,Animation,Comedy",6.8,86121,False,False,0,No Oscar
+tt0873886,movie,Red State,Red State,2011,88.0,"Action,Horror,Thriller",6.1,70688,False,False,0,No Oscar
+tt0879870,movie,Eat Pray Love,Eat Pray Love,2010,133.0,"Biography,Comedy,Drama",5.9,115927,False,False,0,No Oscar
+tt0881320,movie,Sanctum,Sanctum,2011,108.0,"Action,Adventure,Drama",5.9,59109,False,False,0,No Oscar
+tt0882977,movie,Snitch,Snitch,2013,112.0,"Action,Drama,Thriller",6.4,96836,False,False,0,No Oscar
+tt0884732,movie,The Wedding Ringer,The Wedding Ringer,2015,101.0,"Comedy,Romance",6.6,86360,False,False,0,No Oscar
+tt0889573,movie,The Switch,The Switch,2010,101.0,"Comedy,Drama,Romance",6.1,118736,False,False,0,No Oscar
+tt0892318,movie,Letters to Juliet,Letters to Juliet,2010,105.0,"Adventure,Comedy,Drama",6.5,116569,False,False,0,No Oscar
+tt0892769,movie,How to Train Your Dragon,How to Train Your Dragon,2010,98.0,"Action,Adventure,Animation",8.1,915839,False,False,0,No Oscar
+tt0892791,movie,Shrek Forever After,Shrek Forever After,2010,93.0,"Adventure,Animation,Comedy",6.4,251893,False,False,0,No Oscar
+tt0896872,movie,The Whistleblower,The Whistleblower,2010,112.0,"Biography,Crime,Drama",7.1,37574,False,False,0,No Oscar
+tt0900387,movie,Suite Française,Suite Française,2014,107.0,"Drama,History,Romance",7.0,31004,False,False,0,No Oscar
+tt0903624,movie,The Hobbit: An Unexpected Journey,The Hobbit: An Unexpected Journey,2012,169.0,"Adventure,Fantasy",7.8,942925,False,False,0,No Oscar
+tt0903657,movie,Love & Mercy,Love & Mercy,2014,121.0,"Biography,Drama,Music",7.4,46383,False,False,0,No Oscar
+tt0905372,movie,The Thing,The Thing,2011,103.0,"Horror,Mystery,Sci-Fi",6.3,156956,False,False,0,No Oscar
+tt0914863,movie,Unthinkable,Unthinkable,2010,97.0,"Crime,Drama,Thriller",7.0,101942,False,False,0,No Oscar
+tt0926084,movie,Harry Potter and the Deathly Hallows: Part 1,Harry Potter and the Deathly Hallows: Part 1,2010,146.0,"Adventure,Family,Fantasy",7.7,681434,False,False,0,No Oscar
+tt0935075,movie,Rabbit Hole,Rabbit Hole,2010,91.0,Drama,6.9,53159,False,False,0,No Oscar
+tt0938283,movie,The Last Airbender,The Last Airbender,2010,103.0,"Action,Adventure,Family",3.9,183498,False,False,0,No Oscar
+tt0938330,movie,Silent Hill: Revelation,Silent Hill: Revelation,2012,95.0,"Drama,Horror,Mystery",4.9,73075,False,False,0,No Oscar
+tt0944835,movie,Salt,Salt,2010,100.0,"Action,Thriller",6.5,346128,False,False,0,No Oscar
+tt0945513,movie,Source Code,Source Code,2011,93.0,"Action,Drama,Mystery",7.5,591532,False,False,0,No Oscar
+tt0947798,movie,Black Swan,Black Swan,2010,108.0,"Drama,Thriller",8.0,902851,True,False,1,Other Oscar winner
+tt0947810,movie,Green Zone,Green Zone,2010,115.0,"Action,Drama,Thriller",6.8,149340,False,False,0,No Oscar
+tt0948470,movie,The Amazing Spider-Man,The Amazing Spider-Man,2012,136.0,"Action,Sci-Fi",7.0,794805,False,False,0,No Oscar
+tt0954947,movie,The Killer Inside Me,The Killer Inside Me,2010,109.0,"Crime,Drama,Mystery",6.1,37306,False,False,0,No Oscar
+tt0955308,movie,Robin Hood,Robin Hood,2010,140.0,"Action,Adventure,Drama",6.6,300373,False,False,0,No Oscar
+tt0963966,movie,The Sorcerer's Apprentice,The Sorcerer's Apprentice,2010,109.0,"Action,Adventure,Family",6.1,178651,False,False,0,No Oscar
+tt0964517,movie,The Fighter,The Fighter,2010,116.0,"Action,Biography,Drama",7.8,413063,True,False,2,Other Oscar winner
+tt0968264,movie,The Conspirator,The Conspirator,2010,122.0,"Crime,Drama,History",6.9,31330,False,False,0,No Oscar
+tt0970179,movie,Hugo,Hugo,2011,126.0,"Adventure,Drama,Family",7.5,352657,True,False,5,Other Oscar winner
+tt0970866,movie,Little Fockers,Little Fockers,2010,98.0,"Comedy,Romance",5.5,129379,False,False,0,No Oscar
+tt0975645,movie,Hitchcock,Hitchcock,2012,98.0,"Biography,Drama,Romance",6.8,84121,False,False,0,No Oscar
+tt0977855,movie,Fair Game,Fair Game,2010,108.0,"Biography,Drama,Thriller",6.8,53309,False,False,0,No Oscar
+tt0978764,movie,Sucker Punch,Sucker Punch,2011,110.0,"Action,Adventure,Fantasy",6.1,264342,False,False,0,No Oscar
+tt0980970,movie,The Chronicles of Narnia: The Voyage of the Dawn Treader,The Chronicles of Narnia: The Voyage of the Dawn Treader,2010,113.0,"Adventure,Family,Fantasy",6.3,180778,False,False,0,No Oscar
+tt0983193,movie,The Adventures of Tintin,The Adventures of Tintin,2011,107.0,"Action,Adventure,Animation",7.3,258677,False,False,0,No Oscar
+tt0985694,movie,Machete,Machete,2010,105.0,"Action,Crime,Thriller",6.6,211012,False,False,0,No Oscar
+tt0989757,movie,Dear John,Dear John,2010,108.0,"Drama,Romance,War",6.3,165631,False,False,0,No Oscar
+tt0990407,movie,The Green Hornet,The Green Hornet,2011,119.0,"Action,Comedy,Crime",5.8,170114,False,False,0,No Oscar
+tt0993842,movie,Hanna,Hanna,2011,111.0,"Action,Adventure,Drama",6.7,216597,False,False,0,No Oscar
+tt0993846,movie,The Wolf of Wall Street,The Wolf of Wall Street,2013,180.0,"Biography,Comedy,Crime",8.2,1842047,False,False,0,No Oscar
+tt0997152,movie,The Experiment,The Experiment,2010,96.0,"Drama,Thriller",6.4,60586,False,False,0,No Oscar
+tt0999913,movie,Straw Dogs,Straw Dogs,2011,110.0,"Action,Drama,Thriller",5.9,38284,False,False,0,No Oscar
+tt1001526,movie,Megamind,Megamind,2010,95.0,"Action,Adventure,Animation",7.3,333219,False,False,0,No Oscar
+tt1007029,movie,The Iron Lady,The Iron Lady,2011,105.0,"Biography,Drama",6.4,117804,True,False,2,Other Oscar winner
+tt1013743,movie,Knight and Day,Knight and Day,2010,109.0,"Action,Adventure,Comedy",6.3,227591,False,False,0,No Oscar
+tt1014759,movie,Alice in Wonderland,Alice in Wonderland,2010,108.0,"Adventure,Family,Fantasy",6.4,475347,True,False,2,Other Oscar winner
+tt1014763,movie,Child 44,Child 44,2015,137.0,"Crime,Drama,History",6.4,80718,False,False,0,No Oscar
+tt1017451,movie,The Runaways,The Runaways,2010,106.0,"Biography,Drama,Music",6.5,53124,False,False,0,No Oscar
+tt1020072,movie,Selma,Selma,2014,128.0,"Biography,Drama,History",7.5,100086,True,False,1,Other Oscar winner
+tt1020558,movie,Centurion,Centurion,2010,97.0,"Action,Drama,History",6.3,90524,False,False,0,No Oscar
+tt1020773,movie,Certified Copy,Copie conforme,2010,106.0,"Drama,Romance",7.2,29527,False,False,0,No Oscar
+tt1023114,movie,The Way Back,The Way Back,2010,133.0,"Adventure,Drama,History",7.3,128826,False,False,0,No Oscar
+tt1024648,movie,Argo,Argo,2012,120.0,"Biography,Drama,History",7.7,676755,True,True,3,Best Picture winner
+tt1027718,movie,Wall Street: Money Never Sleeps,Wall Street: Money Never Sleeps,2010,133.0,Drama,6.2,110771,False,False,0,No Oscar
+tt1028576,movie,Secretariat,Secretariat,2010,123.0,"Biography,Drama,Family",7.2,33291,False,False,0,No Oscar
+tt1029231,movie,Krrish 3,Krrish 3,2013,152.0,"Action,Adventure,Fantasy",5.4,29647,False,False,0,No Oscar
+tt1029360,movie,Poltergeist,Poltergeist,2015,93.0,"Fantasy,Horror,Thriller",4.9,65424,False,False,0,No Oscar
+tt1032751,movie,The Warrior's Way,The Warrior's Way,2010,100.0,"Action,Drama,Fantasy",6.3,28153,False,False,0,No Oscar
+tt1033575,movie,The Descendants,The Descendants,2011,115.0,"Comedy,Drama",7.3,261529,True,False,1,Other Oscar winner
+tt1034314,movie,Iron Sky,Iron Sky,2012,93.0,"Action,Adventure,Comedy",5.9,99576,False,False,0,No Oscar
+tt1034389,movie,The Eagle,The Eagle,2011,114.0,"Action,Adventure,Drama",6.2,78606,False,False,0,No Oscar
+tt1037705,movie,The Book of Eli,The Book of Eli,2010,118.0,"Action,Adventure,Drama",6.8,366211,False,False,0,No Oscar
+tt1038686,movie,Legion,Legion,2010,100.0,"Action,Fantasy,Horror",5.3,121919,False,False,0,No Oscar
+tt1038919,movie,The Bounty Hunter,The Bounty Hunter,2010,110.0,"Action,Comedy,Romance",5.6,142006,False,False,0,No Oscar
+tt1043726,movie,The Legend of Hercules,The Legend of Hercules,2014,99.0,"Action,Adventure,Fantasy",4.3,58119,False,False,0,No Oscar
+tt1045658,movie,Silver Linings Playbook,Silver Linings Playbook,2012,122.0,"Comedy,Drama,Romance",7.7,781390,True,False,1,Other Oscar winner
+tt1047540,movie,Parental Guidance,Parental Guidance,2012,105.0,"Comedy,Family",6.0,27790,False,False,0,No Oscar
+tt1051904,movie,Goosebumps,Goosebumps,2015,103.0,"Adventure,Animation,Comedy",6.3,104975,False,False,0,No Oscar
+tt1053424,movie,Repo Men,Repo Men,2010,111.0,"Action,Sci-Fi,Thriller",6.3,115198,False,False,0,No Oscar
+tt1053810,movie,The Big Year,The Big Year,2011,100.0,Comedy,6.2,51654,False,False,0,No Oscar
+tt1055292,movie,Life as We Know It,Life as We Know It,2010,114.0,"Comedy,Drama,Romance",6.5,147183,False,False,0,No Oscar
+tt1065073,movie,Boyhood,Boyhood,2014,165.0,"Comedy,Drama",7.9,385060,True,False,1,Other Oscar winner
+tt1067583,movie,Water for Elephants,Water for Elephants,2011,120.0,"Drama,Romance",6.9,125151,False,False,0,No Oscar
+tt1067774,movie,Monte Carlo,Monte Carlo,2011,109.0,"Adventure,Comedy,Family",5.8,53189,False,False,0,No Oscar
+tt1068242,movie,Footloose,Footloose,2011,113.0,"Comedy,Drama,Music",5.9,56304,False,False,0,No Oscar
+tt1071875,movie,Ghost Rider: Spirit of Vengeance,Ghost Rider: Spirit of Vengeance,2011,96.0,"Action,Fantasy,Thriller",4.4,137386,False,False,0,No Oscar
+tt1074638,movie,Skyfall,Skyfall,2012,143.0,"Action,Adventure,Thriller",7.8,785901,True,False,2,Other Oscar winner
+tt1075747,movie,Jonah Hex,Jonah Hex,2010,81.0,"Action,Drama,Fantasy",4.7,65597,False,False,0,No Oscar
+tt1077368,movie,Dark Shadows,Dark Shadows,2012,113.0,"Comedy,Fantasy,Horror",6.2,298778,False,False,0,No Oscar
+tt1083452,movie,Eddie the Eagle,Eddie the Eagle,2015,106.0,"Adventure,Biography,Comedy",7.3,109237,False,False,0,No Oscar
+tt1086772,movie,Blended,Blended,2014,117.0,"Comedy,Romance",6.5,161498,False,False,0,No Oscar
+tt1091191,movie,Lone Survivor,Lone Survivor,2013,121.0,"Action,Biography,Drama",7.4,328175,False,False,0,No Oscar
+tt1092026,movie,Paul,Paul,2011,104.0,"Adventure,Comedy,Sci-Fi",6.9,286700,False,False,0,No Oscar
+tt1093357,movie,The Darkest Hour,The Darkest Hour,2011,89.0,"Action,Adventure,Horror",4.9,66803,False,False,0,No Oscar
+tt1100089,movie,Foxcatcher,Foxcatcher,2014,134.0,"Biography,Drama,History",7.0,156434,False,False,0,No Oscar
+tt1103153,movie,Killers,Killers,2010,100.0,"Action,Comedy,Romance",5.5,100642,False,False,0,No Oscar
+tt1104001,movie,Tron: Legacy,Tron: Legacy,2010,125.0,"Action,Adventure,Sci-Fi",6.8,391460,False,False,0,No Oscar
+tt1109624,movie,Paddington,Paddington,2014,95.0,"Adventure,Comedy,Family",7.3,160603,False,False,0,No Oscar
+tt1116184,movie,Jackass 3D,Jackass 3D,2010,94.0,"Action,Comedy,Documentary",7.0,72081,False,False,0,No Oscar
+tt1120985,movie,Blue Valentine,Blue Valentine,2010,112.0,"Drama,Romance",7.3,229855,False,False,0,No Oscar
+tt1121096,movie,Seventh Son,Seventh Son,2014,102.0,"Action,Adventure,Fantasy",5.5,85498,False,False,0,No Oscar
+tt1124035,movie,The Ides of March,The Ides of March,2011,101.0,"Drama,Thriller",7.1,242257,False,False,0,No Oscar
+tt1126590,movie,Big Eyes,Big Eyes,2014,106.0,"Biography,Crime,Drama",6.9,105864,False,False,0,No Oscar
+tt1126591,movie,Burlesque,Burlesque,2010,119.0,"Drama,Music,Musical",6.4,100749,False,False,0,No Oscar
+tt1126618,movie,Morning Glory,Morning Glory,2010,107.0,"Comedy,Drama,Romance",6.5,88403,False,False,0,No Oscar
+tt1130884,movie,Shutter Island,Shutter Island,2010,138.0,"Mystery,Thriller",8.2,1701548,False,False,0,No Oscar
+tt1133985,movie,Green Lantern,Green Lantern,2011,114.0,"Action,Adventure,Sci-Fi",5.5,314750,False,False,0,No Oscar
+tt1135084,movie,Takers,Takers,2010,107.0,"Action,Crime,Drama",6.2,69140,False,False,0,No Oscar
+tt1139328,movie,The Ghost Writer,The Ghost Writer,2010,128.0,"Crime,Drama,Mystery",7.2,178240,False,False,0,No Oscar
+tt1142977,movie,Frankenweenie,Frankenweenie,2012,87.0,"Animation,Comedy,Drama",6.9,129368,False,False,0,No Oscar
+tt1152398,movie,Beastly,Beastly,2011,86.0,"Drama,Fantasy,Romance",5.5,82546,False,False,0,No Oscar
+tt1155076,movie,The Karate Kid,The Karate Kid,2010,140.0,"Action,Drama,Family",6.3,231786,False,False,0,No Oscar
+tt1156466,movie,Undisputed III: Redemption,Undisputed III: Redemption,2010,96.0,"Action,Crime,Drama",7.3,48671,False,False,0,No Oscar
+tt1160996,movie,The Colony,The Colony,2013,95.0,"Action,Horror,Sci-Fi",5.3,49958,False,False,0,No Oscar
+tt1161864,movie,The Rite,The Rite,2011,114.0,"Drama,Horror,Mystery",6.0,109128,False,False,0,No Oscar
+tt1164999,movie,Biutiful,Biutiful,2010,148.0,"Drama,Romance",7.4,99131,False,False,0,No Oscar
+tt1167638,movie,22 Bullets,L'immortel,2010,117.0,"Action,Crime,Drama",6.6,38498,False,False,0,No Oscar
+tt1170358,movie,The Hobbit: The Desolation of Smaug,The Hobbit: The Desolation of Smaug,2013,161.0,"Adventure,Fantasy",7.8,766364,False,False,0,No Oscar
+tt1172049,movie,Demolition,Demolition,2015,101.0,"Comedy,Drama",7.0,142351,False,False,0,No Oscar
+tt1172991,movie,The Company Men,The Company Men,2010,104.0,Drama,6.7,51632,False,False,0,No Oscar
+tt1175709,movie,All Good Things,All Good Things,2010,101.0,"Crime,Drama,Mystery",6.2,64677,False,False,0,No Oscar
+tt1178665,movie,A Walk in the Woods,A Walk in the Woods,2015,104.0,"Adventure,Biography,Comedy",6.4,32818,False,False,0,No Oscar
+tt1179025,movie,The Extraordinary Adventures of Adèle Blanc-Sec,Les aventures extraordinaires d'Adèle Blanc-Sec,2010,107.0,"Action,Adventure,Comedy",6.3,25035,False,False,0,No Oscar
+tt1179031,movie,Cold in July,Cold in July,2014,109.0,"Crime,Thriller",6.7,40165,False,False,0,No Oscar
+tt1179034,movie,From Paris with Love,From Paris with Love,2010,92.0,"Action,Crime,Thriller",6.4,128807,False,False,0,No Oscar
+tt1179056,movie,A Nightmare on Elm Street,A Nightmare on Elm Street,2010,95.0,"Crime,Drama,Horror",5.2,117197,False,False,0,No Oscar
+tt1179069,movie,6 Souls,6 Souls,2010,112.0,"Horror,Mystery,Thriller",6.0,39708,False,False,0,No Oscar
+tt1181791,movie,Black Death,Black Death,2010,102.0,"Action,Drama,History",6.4,55367,False,False,0,No Oscar
+tt1182350,movie,You Will Meet a Tall Dark Stranger,You Will Meet a Tall Dark Stranger,2010,98.0,"Comedy,Drama,Romance",6.3,49141,False,False,0,No Oscar
+tt1183923,movie,Welcome to the Rileys,Welcome to the Rileys,2010,110.0,Drama,6.9,26224,False,False,0,No Oscar
+tt1185416,movie,When in Rome,When in Rome,2010,91.0,"Comedy,Romance",5.5,67660,False,False,0,No Oscar
+tt1188996,movie,My Name Is Khan,My Name Is Khan,2010,165.0,"Drama,Romance",7.9,124957,False,False,0,No Oscar
+tt1189073,movie,The Skin I Live In,La piel que habito,2011,120.0,"Drama,Mystery,Thriller",7.6,183557,False,False,0,No Oscar
+tt1189340,movie,The Lincoln Lawyer,The Lincoln Lawyer,2011,118.0,"Crime,Drama,Mystery",7.3,274498,False,False,0,No Oscar
+tt1192628,movie,Rango,Rango,2011,107.0,"Action,Adventure,Animation",7.3,326790,True,False,1,Other Oscar winner
+tt1193631,movie,Step Up 3D,Step Up 3D,2010,107.0,"Drama,Music,Romance",6.2,63034,False,False,0,No Oscar
+tt1194173,movie,The Bourne Legacy,The Bourne Legacy,2012,135.0,"Action,Adventure,Thriller",6.6,331911,False,False,0,No Oscar
+tt1195478,movie,The Five-Year Engagement,The Five-Year Engagement,2012,124.0,"Comedy,Drama,Romance",6.2,106235,False,False,0,No Oscar
+tt1196141,movie,Diary of a Wimpy Kid,Diary of a Wimpy Kid,2010,94.0,"Comedy,Drama,Family",6.3,69710,False,False,0,No Oscar
+tt1196948,movie,Charlie Countryman,The Necessary Death of Charlie Countryman,2013,103.0,"Comedy,Drama,Romance",6.3,31036,False,False,0,No Oscar
+tt1198156,movie,You're Not You,You're Not You,2014,102.0,Drama,7.3,28983,False,False,0,No Oscar
+tt1201607,movie,Harry Potter and the Deathly Hallows: Part 2,Harry Potter and the Deathly Hallows: Part 2,2011,130.0,"Adventure,Family,Fantasy",8.1,1071929,False,False,0,No Oscar
+tt1204340,movie,Tyrannosaur,Tyrannosaur,2011,92.0,Drama,7.5,35967,False,False,0,No Oscar
+tt1204342,movie,The Muppets,The Muppets,2011,103.0,"Adventure,Comedy,Family",7.1,102012,True,False,1,Other Oscar winner
+tt1204975,movie,Last Vegas,Last Vegas,2013,105.0,Comedy,6.6,141360,False,False,0,No Oscar
+tt1204977,movie,Ouija,Ouija,2014,89.0,"Horror,Mystery,Thriller",4.5,63468,False,False,0,No Oscar
+tt1205537,movie,Jack Ryan: Shadow Recruit,Jack Ryan: Shadow Recruit,2014,105.0,"Action,Drama,Thriller",6.2,144990,False,False,0,No Oscar
+tt1206543,movie,Out of the Furnace,Out of the Furnace,2013,116.0,"Crime,Drama,Thriller",6.7,134244,False,False,0,No Oscar
+tt1210166,movie,Moneyball,Moneyball,2011,133.0,"Biography,Drama,Sport",7.6,521037,False,False,0,No Oscar
+tt1210819,movie,The Lone Ranger,The Lone Ranger,2013,150.0,"Action,Adventure,Drama",6.4,255646,False,False,0,No Oscar
+tt1211956,movie,Escape Plan,Escape Plan,2013,115.0,"Action,Thriller",6.7,273697,False,False,0,No Oscar
+tt1212419,movie,Hereafter,Hereafter,2010,129.0,"Drama,Fantasy,Romance",6.5,99137,False,False,0,No Oscar
+tt1212436,movie,The Back-up Plan,The Back-up Plan,2010,104.0,"Comedy,Romance",5.3,55393,False,False,0,No Oscar
+tt1212450,movie,Lawless,Lawless,2012,116.0,"Biography,Crime,Drama",7.2,265378,False,False,0,No Oscar
+tt1213648,movie,London Boulevard,London Boulevard,2010,103.0,"Crime,Drama",6.2,52454,False,False,0,No Oscar
+tt1213663,movie,The World's End,The World's End,2013,109.0,"Action,Comedy,Sci-Fi",6.9,316712,False,False,0,No Oscar
+tt1214962,movie,Seeking Justice,Seeking Justice,2011,105.0,"Action,Drama,Mystery",6.1,49720,False,False,0,No Oscar
+tt1216475,movie,Cars 2,Cars 2,2011,106.0,"Adventure,Animation,Comedy",6.2,267489,False,False,0,No Oscar
+tt1216491,movie,Kill the Messenger,Kill the Messenger,2014,112.0,"Biography,Crime,Drama",6.9,50613,False,False,0,No Oscar
+tt1216492,movie,Leap Year,Leap Year,2010,100.0,"Comedy,Romance",6.5,117993,False,False,0,No Oscar
+tt1217209,movie,Brave,Brave,2012,93.0,"Action,Adventure,Animation",7.1,488682,True,False,1,Other Oscar winner
+tt1217613,movie,Battle Los Angeles,Battle: Los Angeles,2011,116.0,"Action,Adventure,Sci-Fi",5.8,192163,False,False,0,No Oscar
+tt1219289,movie,Limitless,Limitless,2011,105.0,"Sci-Fi,Thriller",7.4,658269,False,False,0,No Oscar
+tt1219342,movie,Legend of the Guardians: The Owls of Ga'Hoole,Legend of the Guardians: The Owls of Ga'Hoole,2010,97.0,"Action,Adventure,Animation",6.9,93052,False,False,0,No Oscar
+tt1220634,movie,Resident Evil: Afterlife,Resident Evil: Afterlife,2010,96.0,"Action,Horror,Sci-Fi",5.8,192082,False,False,0,No Oscar
+tt1222817,movie,Zookeeper,Zookeeper,2011,102.0,"Comedy,Family,Fantasy",5.2,71182,False,False,0,No Oscar
+tt1226229,movie,Get Him to the Greek,Get Him to the Greek,2010,109.0,"Comedy,Music",6.3,191923,False,False,0,No Oscar
+tt1226273,movie,Edge of Darkness,Edge of Darkness,2010,117.0,"Action,Adventure,Drama",6.6,104599,False,False,0,No Oscar
+tt1226753,movie,The Debt,The Debt,2010,113.0,"Drama,Thriller",6.8,74912,False,False,0,No Oscar
+tt1228705,movie,Iron Man 2,Iron Man 2,2010,124.0,"Action,Sci-Fi",6.9,966315,False,False,0,No Oscar
+tt1228987,movie,Let Me In,Let Me In,2010,116.0,"Drama,Fantasy,Horror",7.1,134793,False,False,0,No Oscar
+tt1229238,movie,Mission: Impossible - Ghost Protocol,Mission: Impossible - Ghost Protocol,2011,132.0,"Action,Adventure,Thriller",7.4,572140,False,False,0,No Oscar
+tt1229340,movie,Anchorman 2: The Legend Continues,Anchorman 2: The Legend Continues,2013,119.0,Comedy,6.3,204442,False,False,0,No Oscar
+tt1229822,movie,Jane Eyre,Jane Eyre,2011,120.0,"Drama,Mystery,Romance",7.3,98916,False,False,0,No Oscar
+tt1230385,movie,The Yellow Sea,Hwanghae,2010,136.0,"Action,Crime,Drama",7.3,25893,False,False,0,No Oscar
+tt1231583,movie,Due Date,Due Date,2010,95.0,"Comedy,Drama",6.5,377664,False,False,0,No Oscar
+tt1231587,movie,Hot Tub Time Machine,Hot Tub Time Machine,2010,99.0,"Comedy,Sci-Fi",6.4,200904,False,False,0,No Oscar
+tt1232200,movie,That's My Boy,That's My Boy,2012,116.0,"Comedy,Drama",5.6,124566,False,False,0,No Oscar
+tt1232829,movie,21 Jump Street,21 Jump Street,2012,109.0,"Action,Comedy,Crime",7.2,659941,False,False,0,No Oscar
+tt1233301,movie,Ironclad,Ironclad,2011,121.0,"Action,Drama,History",6.1,45823,False,False,0,No Oscar
+tt1234654,movie,Greenberg,Greenberg,2010,107.0,"Comedy,Drama,Romance",6.1,40540,False,False,0,No Oscar
+tt1234719,movie,Red Dawn,Red Dawn,2012,93.0,"Action,War",5.3,84892,False,False,0,No Oscar
+tt1234721,movie,RoboCop,RoboCop,2014,117.0,"Action,Crime,Sci-Fi",6.1,251615,False,False,0,No Oscar
+tt1235189,movie,Wild Target,Wild Target,2010,98.0,"Action,Comedy,Crime",6.7,43209,False,False,0,No Oscar
+tt1235522,movie,Broken City,Broken City,2013,109.0,"Action,Crime,Drama",6.1,86615,False,False,0,No Oscar
+tt1240982,movie,Your Highness,Your Highness,2011,102.0,"Action,Adventure,Comedy",5.5,108706,False,False,0,No Oscar
+tt1242432,movie,I Spit on Your Grave,I Spit on Your Grave,2010,108.0,"Horror,Thriller",6.2,105399,False,False,0,No Oscar
+tt1242460,movie,We Need to Talk About Kevin,We Need to Talk About Kevin,2011,112.0,"Drama,Mystery,Thriller",7.4,184845,False,False,0,No Oscar
+tt1243957,movie,The Tourist,The Tourist,2010,103.0,"Action,Crime,Thriller",6.0,271422,False,False,0,No Oscar
+tt1243974,movie,Aloha,Aloha,2015,105.0,"Comedy,Drama,Romance",5.4,78918,False,False,0,No Oscar
+tt1244754,movie,Conviction,Conviction,2010,107.0,"Biography,Crime,Drama",7.2,48647,False,False,0,No Oscar
+tt1245492,movie,This Is the End,This Is the End,2013,107.0,"Comedy,Fantasy,Sci-Fi",6.6,460951,False,False,0,No Oscar
+tt1245526,movie,RED,RED,2010,111.0,"Action,Comedy,Crime",7.0,342297,False,False,0,No Oscar
+tt1247690,movie,Serena,Serena,2014,109.0,"Drama,History,Romance",5.5,32422,False,False,0,No Oscar
+tt1250777,movie,Kick-Ass,Kick-Ass,2010,117.0,"Action,Comedy,Crime",7.6,626950,False,False,0,No Oscar
+tt1253863,movie,300: Rise of an Empire,300: Rise of an Empire,2014,102.0,"Action,Adventure,Drama",6.2,333102,False,False,0,No Oscar
+tt1253864,movie,Immortals,Immortals,2011,110.0,"Action,Drama,Fantasy",6.0,185879,False,False,0,No Oscar
+tt1255953,movie,Incendies,Incendies,2010,131.0,"Drama,Mystery,War",8.3,264280,False,False,0,No Oscar
+tt1258972,movie,The Man with the Iron Fists,The Man with the Iron Fists,2012,95.0,Action,5.4,66031,False,False,0,No Oscar
+tt1259521,movie,The Cabin in the Woods,The Cabin in the Woods,2011,95.0,"Horror,Mystery,Thriller",7.0,500351,False,False,0,No Oscar
+tt1261945,movie,Sex and the City 2,Sex and the City 2,2010,146.0,"Comedy,Drama,Romance",4.6,89607,False,False,0,No Oscar
+tt1262416,movie,Scream 4,Scream 4,2011,111.0,"Horror,Mystery",6.3,196215,False,False,0,No Oscar
+tt1263750,movie,Room in Rome,Habitación en Roma,2010,107.0,"Drama,Romance",6.0,28559,False,False,0,No Oscar
+tt1265990,movie,The Roommate,The Roommate,2011,91.0,"Drama,Horror,Thriller",4.8,44692,False,False,0,No Oscar
+tt1267297,movie,Hercules,Hercules,2014,98.0,"Action,Adventure,Fantasy",6.0,175085,False,False,0,No Oscar
+tt1268799,movie,A Very Harold & Kumar Christmas,A Very Harold & Kumar 3D Christmas,2011,90.0,"Adventure,Comedy",6.2,75992,False,False,0,No Oscar
+tt1270262,movie,The Devil's Double,The Devil's Double,2011,109.0,"Biography,Drama,Thriller",7.0,65837,False,False,0,No Oscar
+tt1270761,movie,Don't Be Afraid of the Dark,Don't Be Afraid of the Dark,2010,99.0,"Fantasy,Horror,Thriller",5.5,52829,False,False,0,No Oscar
+tt1270798,movie,X-Men: First Class,X: First Class,2011,131.0,"Action,Sci-Fi",7.7,779064,False,False,0,No Oscar
+tt1272878,movie,2 Guns,2 Guns,2013,109.0,"Action,Comedy,Crime",6.7,240356,False,False,0,No Oscar
+tt1273235,movie,A Serbian Film,Srpski film,2010,104.0,"Horror,Mystery,Thriller",4.9,82417,False,False,0,No Oscar
+tt1273678,movie,The Spy Next Door,The Spy Next Door,2010,94.0,"Action,Comedy,Family",5.5,50536,False,False,0,No Oscar
+tt1276104,movie,Looper,Looper,2012,119.0,"Action,Drama,Sci-Fi",7.4,635759,False,False,0,No Oscar
+tt1276419,movie,A Royal Affair,En kongelig affære,2012,137.0,"Biography,Drama,History",7.5,54741,False,False,0,No Oscar
+tt1277953,movie,Madagascar 3: Europe's Most Wanted,Madagascar 3: Europe's Most Wanted,2012,93.0,"Adventure,Animation,Comedy",6.8,223199,False,False,0,No Oscar
+tt1279935,movie,Date Night,Date Night,2010,88.0,"Comedy,Crime,Romance",6.3,181589,False,False,0,No Oscar
+tt1282140,movie,Easy A,Easy A,2010,92.0,"Comedy,Drama,Romance",7.0,450257,False,False,0,No Oscar
+tt1284575,movie,Bad Teacher,Bad Teacher,2011,92.0,"Comedy,Romance",5.7,225648,False,False,0,No Oscar
+tt1285016,movie,The Social Network,The Social Network,2010,120.0,"Biography,Drama",7.8,836182,True,False,3,Other Oscar winner
+tt1285241,movie,Don 2,Don 2,2011,148.0,"Action,Crime,Thriller",7.1,62756,False,False,0,No Oscar
+tt1288558,movie,Evil Dead,Evil Dead,2013,91.0,"Horror,Thriller",6.5,221881,False,False,0,No Oscar
+tt1291150,movie,Teenage Mutant Ninja Turtles,Teenage Mutant Ninja Turtles,2014,101.0,"Action,Adventure,Animation",5.8,233129,False,False,0,No Oscar
+tt1291570,movie,Solace,Solace,2015,101.0,"Crime,Drama,Mystery",6.4,75646,False,False,0,No Oscar
+tt1291580,movie,Behind the Candelabra,Behind the Candelabra,2013,118.0,"Biography,Drama,Music",7.0,47952,False,False,0,No Oscar
+tt1291584,movie,Warrior,Warrior,2011,140.0,"Action,Drama,Sport",8.1,536368,False,False,0,No Oscar
+tt1294226,movie,The Last Song,The Last Song,2010,107.0,"Drama,Music,Romance",6.0,97585,False,False,0,No Oscar
+tt1294688,movie,Last Night,Last Night,2010,93.0,"Drama,Romance",6.5,53112,False,False,0,No Oscar
+tt1294970,movie,The Angriest Man in Brooklyn,The Angriest Man in Brooklyn,2014,83.0,"Comedy,Drama",5.7,25791,False,False,0,No Oscar
+tt1297919,movie,Blitz,Blitz,2011,97.0,"Action,Adventure,Crime",6.2,97588,False,False,0,No Oscar
+tt1298649,movie,The Watch,The Watch,2012,102.0,"Comedy,Sci-Fi",5.7,139253,False,False,0,No Oscar
+tt1298650,movie,Pirates of the Caribbean: On Stranger Tides,Pirates of the Caribbean: On Stranger Tides,2011,136.0,"Action,Adventure,Fantasy",6.6,618506,False,False,0,No Oscar
+tt1300854,movie,Iron Man 3,Iron Man Three,2013,130.0,"Action,Adventure",7.1,992331,False,False,0,No Oscar
+tt1302011,movie,Kung Fu Panda 2,Kung Fu Panda 2,2011,90.0,"Action,Adventure,Animation",7.3,366804,False,False,0,No Oscar
+tt1302067,movie,Yogi Bear,Yogi Bear,2010,80.0,"Adventure,Animation,Comedy",4.6,25087,False,False,0,No Oscar
+tt1305591,movie,Mars Needs Moms,Mars Needs Moms,2011,88.0,"Adventure,Animation,Family",5.4,25888,False,False,0,No Oscar
+tt1305797,movie,Enthiran,Enthiran,2010,174.0,"Action,Sci-Fi,Thriller",7.2,34552,False,False,0,No Oscar
+tt1306980,movie,50/50,50/50,2011,100.0,"Comedy,Drama,Romance",7.6,358249,False,False,0,No Oscar
+tt1307068,movie,Seeking a Friend for the End of the World,Seeking a Friend for the End of the World,2012,101.0,"Adventure,Comedy,Drama",6.7,124226,False,False,0,No Oscar
+tt1308729,movie,Bullet to the Head,Bullet to the Head,2012,92.0,"Action,Crime,Thriller",5.7,54866,False,False,0,No Oscar
+tt1311071,movie,Kill Your Darlings,Kill Your Darlings,2013,104.0,"Biography,Drama,Romance",6.4,43832,False,False,0,No Oscar
+tt1313092,movie,Animal Kingdom,Animal Kingdom,2010,113.0,"Crime,Drama,Thriller",7.2,64112,False,False,0,No Oscar
+tt1314655,movie,Devil,Devil,2010,80.0,"Horror,Mystery,Thriller",6.3,168782,False,False,0,No Oscar
+tt1316037,movie,Birdemic: Shock and Terror,Birdemic: Shock and Terror,2010,105.0,"Horror,Thriller",1.7,27438,False,False,0,No Oscar
+tt1318514,movie,Rise of the Planet of the Apes,Rise of the Planet of the Apes,2011,105.0,"Action,Drama,Sci-Fi",7.6,612836,False,False,0,No Oscar
+tt1320244,movie,The Last Exorcism,The Last Exorcism,2010,87.0,"Horror,Mystery,Thriller",5.7,55106,False,False,0,No Oscar
+tt1320253,movie,The Expendables,The Expendables,2010,103.0,"Action,Adventure,Thriller",6.4,384462,False,False,0,No Oscar
+tt1320261,movie,Gulliver's Travels,Gulliver's Travels,2010,85.0,"Adventure,Comedy,Family",4.9,79112,False,False,0,No Oscar
+tt1321509,movie,Death at a Funeral,Death at a Funeral,2010,92.0,"Comedy,Drama",5.7,57819,False,False,0,No Oscar
+tt1321511,movie,Oldboy,Oldboy,2013,104.0,"Action,Drama,Mystery",5.8,86239,False,False,0,No Oscar
+tt1321860,movie,The Beaver,The Beaver,2011,91.0,Drama,6.6,52628,False,False,0,No Oscar
+tt1321870,movie,Gangster Squad,Gangster Squad,2013,113.0,"Action,Crime,Drama",6.7,230937,False,False,0,No Oscar
+tt1322269,movie,August: Osage County,August: Osage County,2013,121.0,"Comedy,Drama",7.2,100925,False,False,0,No Oscar
+tt1322312,movie,Going the Distance,Going the Distance,2010,102.0,"Comedy,Romance",6.3,62076,False,False,0,No Oscar
+tt1323045,movie,Frozen,Frozen,2010,93.0,"Adventure,Thriller",6.2,88836,False,False,0,No Oscar
+tt1323594,movie,Despicable Me,Despicable Me,2010,95.0,"Adventure,Animation,Comedy",7.6,644306,False,False,0,No Oscar
+tt1324999,movie,The Twilight Saga: Breaking Dawn - Part 1,The Twilight Saga: Breaking Dawn - Part 1,2011,117.0,"Adventure,Drama,Fantasy",5.0,279670,False,False,0,No Oscar
+tt1325004,movie,The Twilight Saga: Eclipse,The Twilight Saga: Eclipse,2010,124.0,"Action,Adventure,Drama",5.1,288920,False,False,0,No Oscar
+tt1327194,movie,The Lucky One,The Lucky One,2012,101.0,"Drama,Mystery,Romance",6.4,119591,False,False,0,No Oscar
+tt1327773,movie,The Butler,The Butler,2013,132.0,"Biography,Drama",7.2,124867,False,False,0,No Oscar
+tt1333125,movie,Movie 43,Movie 43,2013,94.0,Comedy,4.4,122314,False,False,0,No Oscar
+tt1334102,movie,The Resident,The Resident,2011,91.0,"Crime,Drama,Horror",5.3,30861,False,False,0,No Oscar
+tt1334260,movie,Never Let Me Go,Never Let Me Go,2010,103.0,"Drama,Romance,Sci-Fi",7.1,162068,False,False,0,No Oscar
+tt1334512,movie,Arthur,Arthur,2011,110.0,"Comedy,Romance",5.7,54272,False,False,0,No Oscar
+tt1334553,movie,The Perfect Host,The Perfect Host,2010,93.0,"Comedy,Crime,Thriller",6.7,31323,False,False,0,No Oscar
+tt1335975,movie,47 Ronin,47 Ronin,2013,128.0,"Action,Drama,Fantasy",6.3,181862,False,False,0,No Oscar
+tt1336608,movie,Rock of Ages,Rock of Ages,2012,123.0,"Comedy,Drama,Musical",5.9,85587,False,False,0,No Oscar
+tt1336617,movie,Cyrus,Cyrus,2010,91.0,"Comedy,Drama,Romance",6.3,37690,False,False,0,No Oscar
+tt1340107,movie,In a Better World,Hævnen,2010,118.0,"Drama,Romance",7.6,43377,True,False,1,Other Oscar winner
+tt1340138,movie,Terminator Genisys,Terminator Genisys,2015,126.0,"Action,Adventure,Sci-Fi",6.3,311560,False,False,0,No Oscar
+tt1340800,movie,Tinker Tailor Soldier Spy,Tinker Tailor Soldier Spy,2011,127.0,"Drama,Mystery,Thriller",7.0,229568,False,False,0,No Oscar
+tt1341167,movie,Four Lions,Four Lions,2010,97.0,"Comedy,Crime,Drama",7.2,92575,False,False,0,No Oscar
+tt1341188,movie,How Do You Know,How Do You Know,2010,121.0,"Comedy,Drama,Romance",5.4,58354,False,False,0,No Oscar
+tt1343092,movie,The Great Gatsby,The Great Gatsby,2013,143.0,"Drama,Romance",7.2,653418,True,False,2,Other Oscar winner
+tt1343727,movie,Dredd,Dredd,2012,95.0,"Action,Crime,Sci-Fi",7.1,316289,False,False,0,No Oscar
+tt1345836,movie,The Dark Knight Rises,The Dark Knight Rises,2012,164.0,"Crime,Thriller",8.4,2041425,False,False,0,No Oscar
+tt1351685,movie,Jack the Giant Slayer,Jack the Giant Slayer,2013,114.0,"Action,Adventure,Fantasy",6.3,157730,False,False,0,No Oscar
+tt1355630,movie,If I Stay,If I Stay,2014,107.0,"Comedy,Drama,Fantasy",6.7,132272,False,False,0,No Oscar
+tt1355683,movie,Black Mass,Black Mass,2015,123.0,"Biography,Crime,Drama",6.8,205306,False,False,0,No Oscar
+tt1356864,movie,I'm Still Here,I'm Still Here,2010,108.0,"Comedy,Drama,Music",6.1,25176,False,False,0,No Oscar
+tt1365050,movie,Beasts of No Nation,Beasts of No Nation,2015,137.0,"Drama,War",7.7,92798,False,False,0,No Oscar
+tt1366344,movie,The Sitter,The Sitter,2011,81.0,Comedy,5.6,75562,False,False,0,No Oscar
+tt1366365,movie,The Cold Light of Day,The Cold Light of Day,2012,93.0,"Action,Adventure,Thriller",4.9,41658,False,False,0,No Oscar
+tt1369706,movie,The Ward,The Ward,2010,89.0,"Horror,Mystery,Thriller",5.5,48126,False,False,0,No Oscar
+tt1371111,movie,Cloud Atlas,Cloud Atlas,2012,172.0,"Drama,Mystery,Sci-Fi",7.3,389698,False,False,0,No Oscar
+tt1371150,movie,This Is Where I Leave You,This Is Where I Leave You,2014,103.0,"Comedy,Drama",6.7,97301,False,False,0,No Oscar
+tt1372686,movie,Coriolanus,Coriolanus,2011,123.0,"Drama,Thriller,War",6.1,35183,False,False,0,No Oscar
+tt1374992,movie,Upside Down,Upside Down,2012,109.0,"Drama,Romance,Sci-Fi",6.3,76331,False,False,0,No Oscar
+tt1375666,movie,Inception,Inception,2010,148.0,"Adventure,Sci-Fi,Thriller",8.8,2894617,True,False,4,Other Oscar winner
+tt1375670,movie,Grown Ups,Grown Ups,2010,102.0,Comedy,6.0,322101,False,False,0,No Oscar
+tt1381404,movie,The Company You Keep,The Company You Keep,2012,125.0,"Drama,Thriller",6.4,37822,False,False,0,No Oscar
+tt1385826,movie,The Adjustment Bureau,The Adjustment Bureau,2011,106.0,"Crime,Drama,Mystery",7.0,286297,False,False,0,No Oscar
+tt1385867,movie,Cop Out,Cop Out,2010,107.0,"Action,Comedy,Crime",5.5,93142,False,False,0,No Oscar
+tt1386588,movie,The Other Guys,The Other Guys,2010,107.0,"Action,Comedy,Crime",6.7,315421,False,False,0,No Oscar
+tt1386703,movie,Total Recall,Total Recall,2012,118.0,"Action,Adventure,Sci-Fi",6.2,278939,False,False,0,No Oscar
+tt1386932,movie,Ip Man 2,Yip Man 2,2010,108.0,"Action,Biography,Drama",7.5,118358,False,False,0,No Oscar
+tt1389096,movie,Stand Up Guys,Stand Up Guys,2012,95.0,"Comedy,Crime,Thriller",6.4,60201,False,False,0,No Oscar
+tt1389137,movie,We Bought a Zoo,We Bought a Zoo,2011,124.0,"Comedy,Drama,Family",7.0,163235,False,False,0,No Oscar
+tt1390411,movie,In the Heart of the Sea,In the Heart of the Sea,2015,122.0,"Action,Adventure,Biography",6.9,162536,False,False,0,No Oscar
+tt1392170,movie,The Hunger Games,The Hunger Games,2012,142.0,"Action,Adventure,Sci-Fi",7.2,1111445,False,False,0,No Oscar
+tt1392190,movie,Mad Max: Fury Road,Mad Max: Fury Road,2015,120.0,"Action,Adventure,Sci-Fi",8.1,1229150,True,False,6,Other Oscar winner
+tt1392214,movie,Prisoners,Prisoners,2013,153.0,"Crime,Drama,Mystery",8.2,971993,False,False,0,No Oscar
+tt1396218,movie,Mr. Popper's Penguins,Mr. Popper's Penguins,2011,94.0,"Comedy,Family,Fantasy",6.0,114615,False,False,0,No Oscar
+tt1397280,movie,Taken 2,Taken 2,2012,92.0,"Action,Crime,Thriller",6.2,340641,False,False,0,No Oscar
+tt1397514,movie,Journey 2: The Mysterious Island,Journey 2: The Mysterious Island,2012,94.0,"Action,Adventure,Comedy",5.7,123528,False,False,0,No Oscar
+tt1398426,movie,Straight Outta Compton,Straight Outta Compton,2015,147.0,"Biography,Drama,History",7.8,237479,False,False,0,No Oscar
+tt1399103,movie,Transformers: Dark of the Moon,Transformers: Dark of the Moon,2011,154.0,"Action,Adventure,Comedy",6.2,462960,False,False,0,No Oscar
+tt1399683,movie,Winter's Bone,Winter's Bone,2010,100.0,"Crime,Drama,Mystery",7.1,159963,False,False,0,No Oscar
+tt1401143,movie,Rare Exports,Rare Exports,2010,84.0,"Adventure,Fantasy,Horror",6.6,35867,False,False,0,No Oscar
+tt1401152,movie,Unknown,Unknown,2011,113.0,"Action,Mystery,Thriller",6.8,278657,False,False,0,No Oscar
+tt1402488,movie,Happy Feet Two,Happy Feet Two,2011,100.0,"Adventure,Animation,Comedy",5.8,51845,False,False,0,No Oscar
+tt1403177,movie,Hesher,Hesher,2010,106.0,"Comedy,Drama",6.9,56033,False,False,0,No Oscar
+tt1403865,movie,True Grit,True Grit,2010,110.0,"Drama,Western",7.6,380988,False,False,0,No Oscar
+tt1403981,movie,Remember Me,Remember Me,2010,113.0,"Drama,Romance",7.1,167834,False,False,0,No Oscar
+tt1405365,movie,Celeste & Jesse Forever,Celeste & Jesse Forever,2012,92.0,"Comedy,Drama,Romance",6.6,35431,False,False,0,No Oscar
+tt1408101,movie,Star Trek Into Darkness,Star Trek Into Darkness,2013,132.0,"Action,Adventure,Sci-Fi",7.7,514211,False,False,0,No Oscar
+tt1408253,movie,Ride Along,Ride Along,2014,99.0,"Action,Comedy,Crime",6.2,131096,False,False,0,No Oscar
+tt1409024,movie,Men in Black 3,Men in Black³,2012,106.0,"Action,Adventure,Comedy",6.8,418357,False,False,0,No Oscar
+tt1410063,movie,The Flowers of War,Jin ling shi san chai,2011,146.0,"Drama,History,Romance",7.5,59023,False,False,0,No Oscar
+tt1411238,movie,No Strings Attached,No Strings Attached,2011,108.0,"Comedy,Romance",6.2,257968,False,False,0,No Oscar
+tt1411250,movie,Riddick,Riddick,2013,119.0,"Action,Adventure,Sci-Fi",6.4,188822,False,False,0,No Oscar
+tt1411697,movie,The Hangover Part II,The Hangover Part II,2011,102.0,Comedy,6.5,590332,False,False,0,No Oscar
+tt1411704,movie,Hop,Hop,2011,95.0,"Adventure,Animation,Comedy",5.4,41918,False,False,0,No Oscar
+tt1412386,movie,The Best Exotic Marigold Hotel,The Best Exotic Marigold Hotel,2011,124.0,"Comedy,Drama,Romance",7.2,104861,False,False,0,No Oscar
+tt1413495,movie,Paranoia,Paranoia,2013,106.0,"Drama,Thriller",5.6,40587,False,False,0,No Oscar
+tt1414382,movie,You Again,You Again,2010,105.0,"Comedy,Romance",5.8,57374,False,False,0,No Oscar
+tt1415283,movie,Nanny McPhee and the Big Bang,Nanny McPhee and the Big Bang,2010,109.0,"Comedy,Family,Fantasy",6.1,40839,False,False,0,No Oscar
+tt1416801,movie,Kill the Irishman,Kill the Irishman,2011,106.0,"Action,Biography,Crime",7.0,55321,False,False,0,No Oscar
+tt1418377,movie,"I, Frankenstein","I, Frankenstein",2014,92.0,"Action,Fantasy,Sci-Fi",5.1,86968,False,False,0,No Oscar
+tt1421051,movie,Somewhere,Somewhere,2010,97.0,"Comedy,Drama,Romance",6.3,49188,False,False,0,No Oscar
+tt1422136,movie,A Lonely Place to Die,A Lonely Place to Die,2011,99.0,"Crime,Thriller",6.2,32552,False,False,0,No Oscar
+tt1423894,movie,Barney's Version,Barney's Version,2010,134.0,"Comedy,Drama",7.3,27599,False,False,0,No Oscar
+tt1423995,movie,Stone,Stone,2010,105.0,"Drama,Mystery,Thriller",5.4,44351,False,False,0,No Oscar
+tt1424310,movie,Chinese Zodiac,Shi er shengxiao,2012,109.0,"Action,Adventure,Comedy",6.0,26744,False,False,0,No Oscar
+tt1424381,movie,Predators,Predators,2010,107.0,"Action,Adventure,Sci-Fi",6.4,265993,False,False,0,No Oscar
+tt1424432,movie,Senna,Senna,2010,106.0,"Biography,Documentary,Sport",8.4,84768,False,False,0,No Oscar
+tt1426329,movie,Lovelace,Lovelace,2013,93.0,"Biography,Drama",6.2,45118,False,False,0,No Oscar
+tt1428538,movie,Hansel & Gretel: Witch Hunters,Hansel & Gretel: Witch Hunters,2013,88.0,"Action,Fantasy,Horror",6.1,229478,False,False,0,No Oscar
+tt1430132,movie,The Wolverine,The Wolverine,2013,126.0,"Action,Sci-Fi,Thriller",6.7,534667,False,False,0,No Oscar
+tt1430607,movie,Arthur Christmas,Arthur Christmas,2011,97.0,"Adventure,Animation,Comedy",7.1,74788,False,False,0,No Oscar
+tt1430612,movie,Brick Mansions,Brick Mansions,2014,90.0,"Action,Crime,Thriller",5.6,46221,False,False,0,No Oscar
+tt1430626,movie,The Pirates! Band of Misfits,The Pirates! In an Adventure with Scientists!,2012,88.0,"Action,Adventure,Animation",6.7,55178,False,False,0,No Oscar
+tt1431181,movie,Another Year,Another Year,2010,129.0,"Comedy,Drama",7.4,32515,False,False,0,No Oscar
+tt1433108,movie,Faster,Faster,2010,98.0,"Action,Crime,Drama",6.4,118267,False,False,0,No Oscar
+tt1433811,movie,Disconnect,Disconnect,2012,115.0,"Crime,Drama,Mystery",7.5,81067,False,False,0,No Oscar
+tt1435513,movie,Hysteria,Hysteria,2011,100.0,"Biography,Comedy,Romance",6.7,34355,False,False,0,No Oscar
+tt1436045,movie,13 Assassins,Jûsannin no shikaku,2010,141.0,"Action,Adventure,Drama",7.5,72592,False,False,0,No Oscar
+tt1436562,movie,Rio,Rio,2011,96.0,"Adventure,Animation,Comedy",6.9,279862,False,False,0,No Oscar
+tt1437358,movie,Sleep Tight,Mientras duermes,2011,102.0,"Crime,Drama,Horror",7.2,50818,False,False,0,No Oscar
+tt1438176,movie,Fright Night,Fright Night,2011,106.0,"Action,Comedy,Drama",6.4,121611,False,False,0,No Oscar
+tt1438254,movie,Charlie St. Cloud,Charlie St. Cloud,2010,99.0,"Drama,Fantasy,Romance",6.4,66977,False,False,0,No Oscar
+tt1439572,movie,Perfect Sense,Perfect Sense,2011,92.0,"Drama,Romance,Sci-Fi",7.0,68079,False,False,0,No Oscar
+tt1440129,movie,Battleship,Battleship,2012,131.0,"Action,Adventure,Sci-Fi",5.8,272989,False,False,0,No Oscar
+tt1440161,movie,A Little Bit of Heaven,A Little Bit of Heaven,2011,106.0,"Comedy,Drama,Fantasy",6.3,30997,False,False,0,No Oscar
+tt1440232,movie,Little White Lies,Les petits mouchoirs,2010,154.0,"Comedy,Drama",7.1,28686,False,False,0,No Oscar
+tt1440292,movie,Submarine,Submarine,2010,97.0,"Comedy,Drama,Romance",7.3,102158,False,False,0,No Oscar
+tt1440345,movie,This Must Be the Place,This Must Be the Place,2011,118.0,"Adventure,Comedy,Drama",6.7,39257,False,False,0,No Oscar
+tt1440728,movie,The American,The American,2010,105.0,"Crime,Drama,Thriller",6.3,107755,False,False,0,No Oscar
+tt1441326,movie,Martha Marcy May Marlene,Martha Marcy May Marlene,2011,102.0,"Drama,Mystery,Thriller",6.8,59214,False,False,0,No Oscar
+tt1441395,movie,Under the Skin,Under the Skin,2013,108.0,"Drama,Horror,Mystery",6.3,175024,False,False,0,No Oscar
+tt1441912,movie,The Way,The Way,2010,123.0,"Comedy,Drama",7.3,39015,False,False,0,No Oscar
+tt1441952,movie,Salmon Fishing in the Yemen,Salmon Fishing in the Yemen,2011,107.0,"Comedy,Drama,Romance",6.8,69490,False,False,0,No Oscar
+tt1441953,movie,Testament of Youth,Testament of Youth,2014,129.0,"Biography,Drama,History",7.2,32295,False,False,0,No Oscar
+tt1446192,movie,Rise of the Guardians,Rise of the Guardians,2012,97.0,"Action,Adventure,Animation",7.2,213165,False,False,0,No Oscar
+tt1446714,movie,Prometheus,Prometheus,2012,124.0,"Adventure,Sci-Fi",7.0,710833,False,False,0,No Oscar
+tt1448755,movie,Killer Elite,Killer Elite,2011,116.0,"Action,Crime,Thriller",6.4,142668,False,False,0,No Oscar
+tt1449283,movie,Winnie the Pooh,Winnie the Pooh,2011,63.0,"Adventure,Animation,Comedy",7.1,31699,False,False,0,No Oscar
+tt1450321,movie,Filth,Filth,2013,97.0,"Action,Comedy,Crime",7.0,123803,False,False,0,No Oscar
+tt1452628,movie,Vanishing on 7th Street,Vanishing on 7th Street,2010,92.0,"Horror,Mystery,Thriller",4.9,28729,False,False,0,No Oscar
+tt1453405,movie,Monsters University,Monsters University,2013,104.0,"Adventure,Animation,Comedy",7.2,434286,False,False,0,No Oscar
+tt1454029,movie,The Help,The Help,2011,146.0,Drama,8.1,535682,True,False,1,Other Oscar winner
+tt1454468,movie,Gravity,Gravity,2013,91.0,"Drama,Sci-Fi,Thriller",7.6,910302,True,False,7,Other Oscar winner
+tt1456635,movie,Goon,Goon,2011,92.0,"Comedy,Drama,Sport",6.8,95060,False,False,0,No Oscar
+tt1456941,movie,"Tomorrow, When the War Began","Tomorrow, When the War Began",2010,104.0,"Action,Adventure,Drama",6.1,32943,False,False,0,No Oscar
+tt1457767,movie,The Conjuring,The Conjuring,2013,112.0,"Horror,Mystery,Thriller",7.5,639786,False,False,0,No Oscar
+tt1458175,movie,The Next Three Days,The Next Three Days,2010,133.0,"Action,Crime,Drama",7.3,217720,False,False,0,No Oscar
+tt1462041,movie,Dream House,Dream House,2011,92.0,"Drama,Mystery,Thriller",6.0,71509,False,False,0,No Oscar
+tt1462758,movie,Buried,Buried,2010,95.0,"Drama,Mystery,Thriller",6.9,178219,False,False,0,No Oscar
+tt1462769,movie,The Odd Life of Timothy Green,The Odd Life of Timothy Green,2012,105.0,"Comedy,Drama,Family",6.6,50759,False,False,0,No Oscar
+tt1462900,movie,The Grandmaster,Yi dai zong shi,2013,130.0,"Action,Biography,Drama",6.6,39223,False,False,0,No Oscar
+tt1464174,movie,"Big Mommas: Like Father, Like Son","Big Mommas: Like Father, Like Son",2011,107.0,"Action,Comedy,Crime",4.5,31901,False,False,0,No Oscar
+tt1464540,movie,I Am Number Four,I Am Number Four,2011,111.0,"Action,Adventure,Sci-Fi",6.1,254725,False,False,0,No Oscar
+tt1464580,movie,Stake Land,Stake Land,2010,98.0,"Drama,Horror",6.4,46252,False,False,0,No Oscar
+tt1465487,movie,Heartbreaker,L'arnacoeur,2010,105.0,"Comedy,Romance",6.7,28766,False,False,0,No Oscar
+tt1465522,movie,Tucker and Dale vs Evil,Tucker and Dale vs Evil,2010,89.0,"Comedy,Horror",7.5,213008,False,False,0,No Oscar
+tt1470023,movie,MacGruber,MacGruber,2010,90.0,"Action,Comedy",5.6,50842,False,False,0,No Oscar
+tt1470827,movie,Monsters,Monsters,2010,94.0,"Adventure,Drama,Romance",6.3,102698,False,False,0,No Oscar
+tt1477076,movie,Saw 3D,Saw 3D,2010,90.0,"Horror,Mystery",5.5,120909,False,False,0,No Oscar
+tt1477837,movie,Cedar Rapids,Cedar Rapids,2011,87.0,Comedy,6.3,41197,False,False,0,No Oscar
+tt1478338,movie,Bridesmaids,Bridesmaids,2011,125.0,Comedy,6.8,329991,False,False,0,No Oscar
+tt1478964,movie,Attack the Block,Attack the Block,2011,88.0,"Action,Adventure,Comedy",6.6,116820,False,False,0,No Oscar
+tt1480295,movie,Killing Season,Killing Season,2013,91.0,"Action,Drama,Thriller",5.4,40471,False,False,0,No Oscar
+tt1480656,movie,Cosmopolis,Cosmopolis,2012,109.0,"Crime,Drama,Mystery",5.1,52768,False,False,0,No Oscar
+tt1481572,movie,Happythankyoumoreplease,Happythankyoumoreplease,2010,100.0,"Comedy,Drama,Romance",6.7,31099,False,False,0,No Oscar
+tt1482459,movie,The Lorax,The Lorax,2012,86.0,"Adventure,Animation,Comedy",6.4,147790,False,False,0,No Oscar
+tt1483013,movie,Oblivion,Oblivion,2013,124.0,"Action,Adventure,Sci-Fi",7.0,594481,False,False,0,No Oscar
+tt1486185,movie,Red Riding Hood,Red Riding Hood,2011,100.0,"Fantasy,Horror,Mystery",5.4,120784,False,False,0,No Oscar
+tt1486192,movie,The Raven,The Raven,2012,110.0,"Crime,Drama,Mystery",6.4,90895,False,False,0,No Oscar
+tt1486834,movie,What If,The F Word,2013,98.0,"Comedy,Romance",6.8,85188,False,False,0,No Oscar
+tt1487118,movie,Chalet Girl,Chalet Girl,2011,97.0,"Comedy,Romance,Sport",6.3,28178,False,False,0,No Oscar
+tt1488555,movie,The Change-Up,The Change-Up,2011,112.0,"Comedy,Fantasy",6.3,208381,False,False,0,No Oscar
+tt1490017,movie,The Lego Movie,The LEGO Movie,2014,100.0,"Action,Adventure,Animation",7.7,423909,False,False,0,No Oscar
+tt1491044,movie,The Iceman,The Iceman,2012,106.0,"Biography,Crime,Drama",6.8,84723,False,False,0,No Oscar
+tt1496025,movie,Underworld: Awakening,Underworld: Awakening,2012,88.0,"Action,Fantasy,Thriller",6.3,169414,False,False,0,No Oscar
+tt1496422,movie,The Paperboy,The Paperboy,2012,107.0,"Crime,Drama,Mystery",5.7,42292,False,False,0,No Oscar
+tt1499658,movie,Horrible Bosses,Horrible Bosses,2011,98.0,"Comedy,Crime",6.9,494066,False,False,0,No Oscar
+tt1502404,movie,Drive Angry,Drive Angry,2011,104.0,"Action,Comedy,Crime",5.4,107832,False,False,0,No Oscar
+tt1502712,movie,Fantastic Four,Fantastic Four,2015,100.0,"Action,Adventure,Fantasy",4.3,197230,False,False,0,No Oscar
+tt1504320,movie,The King's Speech,The King's Speech,2010,119.0,"Biography,Drama,History",8.0,739291,True,True,4,Best Picture winner
+tt1506999,movie,Haywire,Haywire,2011,93.0,"Action,Drama,Thriller",5.8,93803,False,False,0,No Oscar
+tt1508675,movie,Le Havre,Le Havre,2011,93.0,"Comedy,Drama",7.2,25756,False,False,0,No Oscar
+tt1509767,movie,The Three Musketeers,The Three Musketeers,2011,110.0,"Action,Adventure,Fantasy",5.7,116826,False,False,0,No Oscar
+tt1512235,movie,Super,Super,2010,96.0,"Action,Comedy,Crime",6.7,88153,False,False,0,No Oscar
+tt1512685,movie,Julia's Eyes,Los ojos de Julia,2010,118.0,"Horror,Mystery,Thriller",6.7,39680,False,False,0,No Oscar
+tt1515091,movie,Sherlock Holmes: A Game of Shadows,Sherlock Holmes: A Game of Shadows,2011,129.0,"Action,Adventure,Mystery",7.4,507476,False,False,0,No Oscar
+tt1517260,movie,The Host,The Host,2013,125.0,"Action,Adventure,Drama",5.8,122791,False,False,0,No Oscar
+tt1517489,movie,Spy Kids 4: All the Time in the World,Spy Kids: All the Time in the World,2011,89.0,"Action,Adventure,Comedy",3.6,31314,False,False,0,No Oscar
+tt1521197,movie,Anonymous,Anonymous,2011,130.0,"Drama,Thriller",6.8,43670,False,False,0,No Oscar
+tt1524137,movie,Contraband,Contraband,2012,109.0,"Action,Adventure,Crime",6.4,130319,False,False,0,No Oscar
+tt1524930,movie,Vacation,Vacation,2015,99.0,"Adventure,Comedy",6.2,137580,False,False,0,No Oscar
+tt1527186,movie,Melancholia,Melancholia,2011,135.0,"Drama,Sci-Fi",7.1,211159,False,False,0,No Oscar
+tt1527788,movie,The Man from Nowhere,Ajeossi,2010,119.0,"Action,Crime,Drama",7.7,82137,False,False,0,No Oscar
+tt1528071,movie,Horns,Horns,2013,120.0,"Comedy,Fantasy,Horror",6.4,92922,False,False,0,No Oscar
+tt1528100,movie,Exodus: Gods and Kings,Exodus: Gods and Kings,2014,150.0,"Action,Adventure,Drama",6.0,189139,False,False,0,No Oscar
+tt1528854,movie,Daddy's Home,Daddy's Home,2015,96.0,"Comedy,Family",6.2,141635,False,False,0,No Oscar
+tt1529572,movie,Trust,Trust,2010,106.0,"Crime,Drama,Mystery",6.8,46562,False,False,0,No Oscar
+tt1530509,movie,The Human Centipede 2 (Full Sequence),The Human Centipede II (Full Sequence),2011,91.0,Horror,3.8,49086,False,False,0,No Oscar
+tt1531663,movie,Everything Must Go,Everything Must Go,2010,97.0,"Comedy,Drama",6.4,55655,False,False,0,No Oscar
+tt1531901,movie,Byzantium,Byzantium,2012,118.0,"Drama,Fantasy,Horror",6.5,49377,False,False,0,No Oscar
+tt1532503,movie,Beginners,Beginners,2010,105.0,"Comedy,Drama,Romance",7.2,98190,True,False,1,Other Oscar winner
+tt1535108,movie,Elysium,Elysium,2013,109.0,"Action,Drama,Sci-Fi",6.6,497430,False,False,0,No Oscar
+tt1535109,movie,Captain Phillips,Captain Phillips,2013,134.0,"Action,Biography,Crime",7.8,525252,False,False,0,No Oscar
+tt1535438,movie,Hope Springs,Hope Springs,2012,100.0,"Comedy,Drama,Romance",6.3,46435,False,False,0,No Oscar
+tt1535616,movie,The Divide,The Divide,2011,112.0,"Drama,Horror,Sci-Fi",5.7,40817,False,False,0,No Oscar
+tt1536044,movie,Paranormal Activity 2,Paranormal Activity 2,2010,91.0,"Horror,Mystery",5.7,117488,False,False,0,No Oscar
+tt1538403,movie,The Mortal Instruments: City of Bones,The Mortal Instruments: City of Bones,2013,130.0,"Action,Adventure,Fantasy",5.8,145085,False,False,0,No Oscar
+tt1540128,movie,Playing for Keeps,Playing for Keeps,2012,105.0,"Comedy,Romance,Sport",5.7,32588,False,False,0,No Oscar
+tt1540133,movie,The Guard,The Guard,2011,96.0,"Comedy,Crime,Thriller",7.3,103047,False,False,0,No Oscar
+tt1541160,movie,Flypaper,Flypaper,2011,87.0,"Comedy,Crime,Mystery",6.3,35262,False,False,0,No Oscar
+tt1542344,movie,127 Hours,127 Hours,2010,94.0,"Biography,Drama",7.5,430170,False,False,0,No Oscar
+tt1547234,movie,Premium Rush,Premium Rush,2012,91.0,"Action,Thriller",6.5,123486,False,False,0,No Oscar
+tt1549572,movie,Another Earth,Another Earth,2011,92.0,"Drama,Romance,Sci-Fi",6.9,105384,False,False,0,No Oscar
+tt1549920,movie,The Last Stand,The Last Stand,2013,107.0,"Action,Crime,Drama",6.3,151680,False,False,0,No Oscar
+tt1555149,movie,Elite Squad 2: The Enemy Within,Tropa de Elite 2: O Inimigo Agora é Outro,2010,115.0,"Crime,Drama,Thriller",8.0,93748,False,False,0,No Oscar
+tt1559547,movie,Beautiful Creatures,Beautiful Creatures,2013,124.0,"Drama,Fantasy,Romance",6.1,94240,False,False,0,No Oscar
+tt1560139,movie,Boy,Boy,2010,87.0,"Comedy,Drama",7.5,32052,False,False,0,No Oscar
+tt1560747,movie,The Master,The Master,2012,138.0,Drama,7.1,204757,False,False,0,No Oscar
+tt1560985,movie,The Devil Inside,The Devil Inside,2012,83.0,"Drama,Horror,Thriller",4.2,38762,False,False,0,No Oscar
+tt1562871,movie,Ra.One,Ra.One,2011,156.0,"Action,Sci-Fi,Thriller",5.0,53408,False,False,0,No Oscar
+tt1562872,movie,Zindagi Na Milegi Dobara,Zindagi Na Milegi Dobara,2011,155.0,"Adventure,Comedy,Drama",8.2,98510,False,False,0,No Oscar
+tt1563738,movie,One Day,One Day,2011,107.0,"Drama,Romance",7.0,182384,False,False,0,No Oscar
+tt1564349,movie,Dolphin Tale,Dolphin Tale,2011,113.0,"Drama,Family",6.8,27215,False,False,0,No Oscar
+tt1564367,movie,Just Go with It,Just Go with It,2011,117.0,"Comedy,Romance",6.4,296391,False,False,0,No Oscar
+tt1564585,movie,Skyline,Skyline,2010,92.0,"Action,Sci-Fi,Thriller",4.5,94925,False,False,0,No Oscar
+tt1567437,movie,The Voices,The Voices,2014,103.0,"Comedy,Crime,Horror",6.3,67695,False,False,0,No Oscar
+tt1567609,movie,Get the Gringo,Get the Gringo,2012,96.0,"Action,Drama,Thriller",6.9,115616,False,False,0,No Oscar
+tt1568338,movie,Man on a Ledge,Man on a Ledge,2012,102.0,"Action,Crime,Thriller",6.6,163323,False,False,0,No Oscar
+tt1568346,movie,The Girl with the Dragon Tattoo,The Girl with the Dragon Tattoo,2011,158.0,"Crime,Drama,Mystery",7.8,537475,True,False,1,Other Oscar winner
+tt1568911,movie,War Horse,War Horse,2011,146.0,"Adventure,Drama,History",7.2,175483,False,False,0,No Oscar
+tt1568921,movie,The Secret World of Arrietty,Karigurashi no Arietti,2010,94.0,"Adventure,Animation,Drama",7.6,120279,False,False,0,No Oscar
+tt1570728,movie,"Crazy, Stupid, Love.","Crazy, Stupid, Love.",2011,118.0,"Comedy,Drama,Romance",7.4,634736,False,False,0,No Oscar
+tt1571222,movie,A Dangerous Method,A Dangerous Method,2011,99.0,"Biography,Drama,Romance",6.4,112982,False,False,0,No Oscar
+tt1571249,movie,The Skeleton Twins,The Skeleton Twins,2014,93.0,"Comedy,Drama,Romance",6.8,47337,False,False,0,No Oscar
+tt1572315,movie,Texas Chainsaw,Texas Chainsaw 3D,2013,92.0,"Horror,Mystery,Thriller",4.8,61907,False,False,0,No Oscar
+tt1578275,movie,The Dilemma,The Dilemma,2011,111.0,"Comedy,Drama",5.3,60008,False,False,0,No Oscar
+tt1582248,movie,Puncture,Puncture,2011,100.0,"Biography,Drama,Mystery",6.8,25828,False,False,0,No Oscar
+tt1582507,movie,House at the End of the Street,House at the End of the Street,2012,101.0,"Drama,Horror,Mystery",5.5,86058,False,False,0,No Oscar
+tt1583420,movie,Larry Crowne,Larry Crowne,2011,98.0,"Comedy,Drama,Romance",6.1,78176,False,False,0,No Oscar
+tt1583421,movie,G.I. Joe: Retaliation,G.I. Joe: Retaliation,2013,110.0,"Action,Adventure,Sci-Fi",5.7,194740,False,False,0,No Oscar
+tt1584016,movie,Catfish,Catfish,2010,87.0,"Documentary,Drama,Mystery",7.1,44025,False,False,0,No Oscar
+tt1586265,movie,What to Expect When You're Expecting,What to Expect When You're Expecting,2012,110.0,"Comedy,Drama,Romance",5.7,78820,False,False,0,No Oscar
+tt1586752,movie,Machine Gun Preacher,Machine Gun Preacher,2011,129.0,"Action,Biography,Crime",6.7,71995,False,False,0,No Oscar
+tt1587310,movie,Maleficent,Maleficent,2014,97.0,"Adventure,Drama,Family",6.9,430262,False,False,0,No Oscar
+tt1587707,movie,Exit Through the Gift Shop,Exit Through the Gift Shop,2010,87.0,"Comedy,Crime,Documentary",7.9,70928,False,False,0,No Oscar
+tt1588170,movie,I Saw the Devil,Angmareul boatda,2010,144.0,"Action,Thriller",7.8,170666,False,False,0,No Oscar
+tt1588173,movie,Warm Bodies,Warm Bodies,2013,98.0,"Action,Adventure,Comedy",6.8,258453,False,False,0,No Oscar
+tt1588334,movie,"Jeff, Who Lives at Home","Jeff, Who Lives at Home",2011,83.0,"Comedy,Drama",6.4,66840,False,False,0,No Oscar
+tt1588398,movie,Sleeping Beauty,Sleeping Beauty,2011,101.0,"Drama,Mystery,Romance",5.3,36987,False,False,0,No Oscar
+tt1590089,movie,Confessions,Kokuhaku,2010,106.0,"Drama,Thriller",7.6,45971,False,False,0,No Oscar
+tt1591095,movie,Insidious,Insidious,2010,103.0,"Horror,Mystery,Thriller",6.8,377709,False,False,0,No Oscar
+tt1591479,movie,Act of Valor,Act of Valor,2012,110.0,"Action,Adventure,Thriller",6.4,74754,False,False,0,No Oscar
+tt1592281,movie,Take This Waltz,Take This Waltz,2011,116.0,"Comedy,Drama",6.5,31648,False,False,0,No Oscar
+tt1592525,movie,Lockout,Lockout,2012,95.0,"Action,Sci-Fi,Thriller",6.1,104232,False,False,0,No Oscar
+tt1592873,movie,LOL,LOL,2012,97.0,"Comedy,Drama,Romance",4.4,60359,False,False,0,No Oscar
+tt1594562,movie,The Innkeepers,The Innkeepers,2011,101.0,"Drama,Horror,Mystery",5.5,40199,False,False,0,No Oscar
+tt1595656,movie,To the Wonder,To the Wonder,2012,112.0,"Drama,Romance",5.8,31130,False,False,0,No Oscar
+tt1596343,movie,Fast Five,Fast Five,2011,130.0,"Action,Crime,Thriller",7.3,441175,False,False,0,No Oscar
+tt1596345,movie,Pawn Sacrifice,Pawn Sacrifice,2014,115.0,"Biography,Drama,History",7.0,55563,False,False,0,No Oscar
+tt1596346,movie,Soul Surfer,Soul Surfer,2011,106.0,"Biography,Drama,Family",7.0,56591,False,False,0,No Oscar
+tt1596350,movie,This Means War,This Means War,2012,103.0,"Action,Comedy,Romance",6.3,202348,False,False,0,No Oscar
+tt1596363,movie,The Big Short,The Big Short,2015,130.0,"Biography,Comedy,Drama",7.8,552515,True,False,1,Other Oscar winner
+tt1596365,movie,The Woman in Black,The Woman in Black,2012,95.0,"Drama,Fantasy,Horror",6.4,201615,False,False,0,No Oscar
+tt1598642,movie,Z for Zachariah,Z for Zachariah,2015,98.0,"Drama,Romance,Sci-Fi",6.0,35089,False,False,0,No Oscar
+tt1598778,movie,Contagion,Contagion,2011,106.0,"Drama,Thriller",6.8,336089,False,False,0,No Oscar
+tt1598822,movie,New Year's Eve,New Year's Eve,2011,118.0,"Comedy,Romance",5.6,93439,False,False,0,No Oscar
+tt1598828,movie,One for the Money,One for the Money,2012,91.0,"Action,Comedy,Crime",5.3,45827,False,False,0,No Oscar
+tt1599348,movie,Safe House,Safe House,2012,115.0,"Action,Thriller",6.7,252123,False,False,0,No Oscar
+tt1600195,movie,Abduction,Abduction,2011,106.0,"Action,Drama,Mystery",5.1,86890,False,False,0,No Oscar
+tt1600196,movie,The Drop,The Drop,2014,106.0,"Crime,Drama,Mystery",7.0,172569,False,False,0,No Oscar
+tt1600524,movie,Heartbeats,Les amours imaginaires,2010,101.0,"Comedy,Drama,Romance",7.0,31328,False,False,0,No Oscar
+tt1601913,movie,The Grey,The Grey,2011,117.0,"Action,Adventure,Drama",6.7,277180,False,False,0,No Oscar
+tt1602098,movie,Albert Nobbs,Albert Nobbs,2011,113.0,"Drama,Romance",6.7,26841,False,False,0,No Oscar
+tt1602613,movie,Only God Forgives,Only God Forgives,2013,90.0,"Action,Crime,Drama",5.7,124388,False,False,0,No Oscar
+tt1602620,movie,Amour,Amour,2012,127.0,Drama,7.9,111793,True,False,1,Other Oscar winner
+tt1603257,movie,ATM,ATM,2012,90.0,"Horror,Mystery,Thriller",4.7,27139,False,False,0,No Oscar
+tt1605630,movie,American Reunion,American Reunion,2012,113.0,Comedy,6.7,236458,False,False,0,No Oscar
+tt1605717,movie,Frank,Frank,2014,95.0,"Comedy,Drama,Music",6.9,85149,False,False,0,No Oscar
+tt1605783,movie,Midnight in Paris,Midnight in Paris,2011,94.0,"Comedy,Fantasy,Romance",7.6,475990,True,False,1,Other Oscar winner
+tt1606378,movie,A Good Day to Die Hard,A Good Day to Die Hard,2013,98.0,"Action,Thriller",5.2,225247,False,False,0,No Oscar
+tt1606389,movie,The Vow,The Vow,2012,104.0,"Drama,Romance",6.8,216516,False,False,0,No Oscar
+tt1606392,movie,Win Win,Win Win,2011,106.0,"Comedy,Drama,Sport",7.1,56560,False,False,0,No Oscar
+tt1611224,movie,Abraham Lincoln: Vampire Hunter,Abraham Lincoln: Vampire Hunter,2012,105.0,"Action,Fantasy,Horror",5.9,170177,False,False,0,No Oscar
+tt1612774,movie,Rubber,Rubber,2010,82.0,"Comedy,Fantasy,Horror",5.7,43544,False,False,0,No Oscar
+tt1613750,movie,Kon-Tiki,Kon-Tiki,2012,118.0,"Adventure,Biography,Drama",7.1,55122,False,False,0,No Oscar
+tt1614989,movie,Headhunters,Hodejegerne,2011,100.0,"Action,Crime,Thriller",7.5,112935,False,False,0,No Oscar
+tt1615065,movie,Savages,Savages,2012,131.0,"Crime,Drama,Mystery",6.4,139781,False,False,0,No Oscar
+tt1615147,movie,Margin Call,Margin Call,2011,107.0,"Drama,Thriller",7.1,167182,False,False,0,No Oscar
+tt1615918,movie,Alvin and the Chipmunks: Chipwrecked,Alvin and the Chipmunks: Chipwrecked,2011,87.0,"Adventure,Animation,Comedy",4.5,46148,False,False,0,No Oscar
+tt1616195,movie,J. Edgar,J. Edgar,2011,137.0,"Biography,Drama,Romance",6.5,139534,False,False,0,No Oscar
+tt1617661,movie,Jupiter Ascending,Jupiter Ascending,2015,127.0,"Action,Adventure,Romance",5.3,203756,False,False,0,No Oscar
+tt1618442,movie,The Last Witch Hunter,The Last Witch Hunter,2015,106.0,"Action,Adventure,Fantasy",5.9,118349,False,False,0,No Oscar
+tt1620719,movie,Dabangg,Dabangg,2010,126.0,"Action,Comedy,Crime",6.3,37872,False,False,0,No Oscar
+tt1620933,movie,Paan Singh Tomar,Paan Singh Tomar,2012,135.0,"Action,Biography,Crime",8.2,40756,False,False,0,No Oscar
+tt1621039,movie,Free Birds,Free Birds,2013,91.0,"Adventure,Animation,Comedy",5.8,29198,False,False,0,No Oscar
+tt1621045,movie,Think Like a Man,Think Like a Man,2012,122.0,"Comedy,Romance",6.5,53414,False,False,0,No Oscar
+tt1622547,movie,30 Minutes or Less,30 Minutes or Less,2011,83.0,"Action,Comedy,Crime",6.0,112332,False,False,0,No Oscar
+tt1622979,movie,Final Destination 5,Final Destination 5,2011,92.0,"Horror,Thriller",5.9,155720,False,False,0,No Oscar
+tt1623205,movie,Oz the Great and Powerful,Oz the Great and Powerful,2013,130.0,"Adventure,Family,Fantasy",6.3,222804,False,False,0,No Oscar
+tt1623288,movie,ParaNorman,ParaNorman,2012,92.0,"Adventure,Animation,Comedy",7.0,121650,False,False,0,No Oscar
+tt1625346,movie,Young Adult,Young Adult,2011,94.0,"Comedy,Drama",6.3,90736,False,False,0,No Oscar
+tt1626146,movie,Hector and the Search for Happiness,Hector and the Search for Happiness,2014,114.0,"Adventure,Comedy,Drama",6.9,53379,False,False,0,No Oscar
+tt1629757,movie,Chasing Mavericks,Chasing Mavericks,2012,116.0,"Biography,Drama,Sport",7.1,36616,False,False,0,No Oscar
+tt1631867,movie,Edge of Tomorrow,Edge of Tomorrow,2014,113.0,"Action,Adventure,Sci-Fi",7.9,822690,False,False,0,No Oscar
+tt1632708,movie,Friends with Benefits,Friends with Benefits,2011,109.0,"Comedy,Romance",6.5,425689,False,False,0,No Oscar
+tt1633356,movie,Shark Night,Shark Night 3D,2011,90.0,"Action,Horror,Thriller",4.1,28636,False,False,0,No Oscar
+tt1634122,movie,Johnny English Reborn,Johnny English Reborn,2011,101.0,"Action,Adventure,Comedy",6.3,151410,False,False,0,No Oscar
+tt1636826,movie,Project X,Project X,2012,88.0,"Comedy,Thriller",6.7,264713,False,False,0,No Oscar
+tt1637688,movie,In Time,In Time,2011,109.0,"Action,Sci-Fi,Thriller",6.7,491853,False,False,0,No Oscar
+tt1637706,movie,Our Idiot Brother,Our Idiot Brother,2011,90.0,"Comedy,Drama",6.4,92967,False,False,0,No Oscar
+tt1637725,movie,Ted,Ted,2012,106.0,Comedy,6.9,724320,False,False,0,No Oscar
+tt1638002,movie,"Love, Rosie","Love, Rosie",2014,102.0,"Comedy,Romance",7.1,171705,False,False,0,No Oscar
+tt1638355,movie,The Man from U.N.C.L.E.,The Man from U.N.C.L.E.,2015,116.0,"Action,Adventure,Comedy",7.2,363131,False,False,0,No Oscar
+tt1639426,movie,Udaan,Udaan,2010,134.0,Drama,8.1,50699,False,False,0,No Oscar
+tt1640459,movie,Hobo with a Shotgun,Hobo with a Shotgun,2011,86.0,"Action,Adventure,Comedy",6.1,51078,False,False,0,No Oscar
+tt1640548,movie,Rampart,Rampart,2011,108.0,"Crime,Drama",5.8,26349,False,False,0,No Oscar
+tt1641638,movie,The Legend Is Born: Ip Man,Yip Man chin chyun,2010,100.0,"Action,Biography,Drama",7.0,33401,False,False,0,No Oscar
+tt1645080,movie,The Art of Getting By,The Art of Getting By,2011,83.0,"Comedy,Drama,Family",6.5,62638,False,False,0,No Oscar
+tt1645089,movie,Inside Job,Inside Job,2010,109.0,"Crime,Documentary",8.2,83202,True,False,1,Other Oscar winner
+tt1645155,movie,Erased,Erased,2012,100.0,"Action,Thriller",6.0,34729,False,False,0,No Oscar
+tt1645170,movie,The Dictator,The Dictator,2012,83.0,Comedy,6.5,375899,False,False,0,No Oscar
+tt1646971,movie,How to Train Your Dragon 2,How to Train Your Dragon 2,2014,102.0,"Action,Adventure,Animation",7.8,409986,False,False,0,No Oscar
+tt1646980,movie,The Double,The Double,2011,98.0,"Action,Adventure,Crime",5.9,32850,False,False,0,No Oscar
+tt1646987,movie,Wrath of the Titans,Wrath of the Titans,2012,99.0,"Action,Adventure,Fantasy",5.7,205855,False,False,0,No Oscar
+tt1647668,movie,Million Dollar Arm,Million Dollar Arm,2014,124.0,"Biography,Drama,Family",7.0,49797,False,False,0,No Oscar
+tt1648179,movie,Here Comes the Boom,Here Comes the Boom,2012,105.0,"Action,Comedy,Sport",6.4,100511,False,False,0,No Oscar
+tt1648216,movie,Three Steps Above Heaven,Tres metros sobre el cielo,2010,118.0,"Action,Drama,Romance",6.7,31842,False,False,0,No Oscar
+tt1649419,movie,The Impossible,Lo imposible,2012,114.0,"Drama,History,Thriller",7.5,269622,False,False,0,No Oscar
+tt1649444,movie,[REC] 3: Genesis,[Rec]³: Génesis,2012,80.0,"Action,Adventure,Fantasy",5.0,42298,False,False,0,No Oscar
+tt1650043,movie,Diary of a Wimpy Kid: Rodrick Rules,Diary of a Wimpy Kid: Rodrick Rules,2011,99.0,"Comedy,Family",6.7,45085,False,False,0,No Oscar
+tt1650062,movie,Super 8,Super 8,2011,112.0,"Action,Sci-Fi,Thriller",7.0,385396,False,False,0,No Oscar
+tt1650554,movie,Kick-Ass 2,Kick-Ass 2,2013,103.0,"Action,Comedy,Crime",6.5,303286,False,False,0,No Oscar
+tt1655420,movie,My Week with Marilyn,My Week with Marilyn,2011,99.0,"Biography,Drama",6.9,91957,False,False,0,No Oscar
+tt1655441,movie,The Age of Adaline,The Age of Adaline,2015,112.0,"Drama,Fantasy,Romance",7.2,233846,False,False,0,No Oscar
+tt1655442,movie,The Artist,The Artist,2011,100.0,"Comedy,Drama,Romance",7.8,257086,True,True,5,Best Picture winner
+tt1655460,movie,Wanderlust,Wanderlust,2012,98.0,"Comedy,Romance",5.6,83881,False,False,0,No Oscar
+tt1656186,movie,Stolen,Stolen,2012,96.0,"Action,Crime,Thriller",5.5,48050,False,False,0,No Oscar
+tt1656190,movie,Safe,Safe,2012,94.0,"Action,Crime,Thriller",6.5,126592,False,False,0,No Oscar
+tt1657507,movie,Colombiana,Colombiana,2011,108.0,"Action,Crime,Drama",6.4,116264,False,False,0,No Oscar
+tt1658837,movie,The Tall Man,The Tall Man,2012,106.0,"Horror,Mystery,Thriller",5.9,45417,False,False,0,No Oscar
+tt1659337,movie,The Perks of Being a Wallflower,The Perks of Being a Wallflower,2012,103.0,Drama,7.9,611148,False,False,0,No Oscar
+tt1661199,movie,Cinderella,Cinderella,2015,105.0,"Adventure,Drama,Family",6.9,207948,False,False,0,No Oscar
+tt1661382,movie,Grudge Match,Grudge Match,2013,113.0,"Comedy,Drama,Sport",6.4,65778,False,False,0,No Oscar
+tt1663202,movie,The Revenant,The Revenant,2015,156.0,"Action,Drama,Western",8.0,970354,True,False,3,Other Oscar winner
+tt1663662,movie,Pacific Rim,Pacific Rim,2013,131.0,"Action,Adventure,Sci-Fi",6.9,567490,False,False,0,No Oscar
+tt1666186,movie,Vampires Suck,Vampires Suck,2010,82.0,"Comedy,Horror",3.5,55697,False,False,0,No Oscar
+tt1666801,movie,The DUFF,The DUFF,2015,101.0,"Comedy,Romance",6.4,108567,False,False,0,No Oscar
+tt1667310,movie,Deadfall,Deadfall,2012,95.0,"Action,Adventure,Crime",6.2,42712,False,False,0,No Oscar
+tt1667353,movie,Mirror Mirror,Mirror Mirror,2012,106.0,"Adventure,Comedy,Drama",5.6,95872,False,False,0,No Oscar
+tt1667889,movie,Ice Age: Continental Drift,Ice Age: Continental Drift,2012,88.0,"Adventure,Animation,Comedy",6.5,248706,False,False,0,No Oscar
+tt1668191,movie,Hunting Season,Av Mevsimi,2010,140.0,"Crime,Drama,Mystery",7.4,40163,False,False,0,No Oscar
+tt1670345,movie,Now You See Me,Now You See Me,2013,115.0,"Crime,Mystery,Thriller",7.2,782600,False,False,0,No Oscar
+tt1673434,movie,The Twilight Saga: Breaking Dawn - Part 2,The Twilight Saga: Breaking Dawn - Part 2,2012,115.0,"Adventure,Drama,Fantasy",5.6,288626,False,False,0,No Oscar
+tt1674771,movie,Entourage,Entourage,2015,104.0,"Comedy,Drama",6.5,86809,False,False,0,No Oscar
+tt1674784,movie,Trespass,Trespass,2011,91.0,"Crime,Drama,Mystery",5.3,48131,False,False,0,No Oscar
+tt1675192,movie,Take Shelter,Take Shelter,2011,120.0,"Drama,Thriller",7.3,118581,False,False,0,No Oscar
+tt1675434,movie,The Intouchables,Intouchables,2011,112.0,"Comedy,Drama",8.5,1050512,False,False,0,No Oscar
+tt1682180,movie,Stoker,Stoker,2013,99.0,"Drama,Mystery,Thriller",6.7,122388,False,False,0,No Oscar
+tt1683526,movie,Detachment,Detachment,2011,98.0,Drama,7.7,115178,False,False,0,No Oscar
+tt1684233,movie,Welcome to the Punch,Welcome to the Punch,2013,99.0,"Action,Crime,Thriller",6.1,35871,False,False,0,No Oscar
+tt1686821,movie,Vampire Academy,Vampire Academy,2014,104.0,"Action,Comedy,Drama",5.4,59133,False,False,0,No Oscar
+tt1687901,movie,The Awakening,The Awakening,2011,102.0,"Drama,Horror,Mystery",6.5,73233,False,False,0,No Oscar
+tt1690953,movie,Despicable Me 2,Despicable Me 2,2013,98.0,"Adventure,Animation,Comedy",7.3,468090,False,False,0,No Oscar
+tt1691917,movie,Planes,Planes,2013,92.0,"Adventure,Animation,Comedy",5.7,53956,False,False,0,No Oscar
+tt1692486,movie,Carnage,Carnage,2011,80.0,"Comedy,Drama",7.1,139998,False,False,0,No Oscar
+tt1694020,movie,The Guilt Trip,The Guilt Trip,2012,95.0,"Comedy,Drama",5.8,41986,False,False,0,No Oscar
+tt1698641,movie,"Alexander and the Terrible, Horrible, No Good, Very Bad Day","Alexander and the Terrible, Horrible, No Good, Very Bad Day",2014,81.0,"Comedy,Drama,Family",6.2,49570,False,False,0,No Oscar
+tt1702014,movie,The Way He Looks,Hoje Eu Quero Voltar Sozinho,2014,96.0,"Drama,Romance",7.9,30105,False,False,0,No Oscar
+tt1702439,movie,Safe Haven,Safe Haven,2013,115.0,"Drama,Romance,Thriller",6.7,122901,False,False,0,No Oscar
+tt1702443,movie,Justin Bieber: Never Say Never,Justin Bieber: Never Say Never,2011,105.0,"Documentary,Music",1.7,76094,False,False,0,No Oscar
+tt1703148,movie,The Hunter,The Hunter,2011,100.0,"Adventure,Drama,Thriller",6.7,43130,False,False,0,No Oscar
+tt1703199,movie,Grave Encounters,Grave Encounters,2011,92.0,"Fantasy,Horror,Mystery",6.1,73265,False,False,0,No Oscar
+tt1704573,movie,Bernie,Bernie,2011,104.0,"Biography,Comedy,Crime",6.8,67983,False,False,0,No Oscar
+tt1706593,movie,Chronicle,Chronicle,2012,84.0,"Adventure,Crime,Drama",7.0,281305,False,False,0,No Oscar
+tt1706620,movie,Snowpiercer,Snowpiercer,2013,126.0,"Action,Drama,Sci-Fi",7.1,428123,False,False,0,No Oscar
+tt1707386,movie,Les Misérables,Les Misérables,2012,158.0,"Drama,Musical,Romance",7.5,366539,True,False,3,Other Oscar winner
+tt1709143,movie,The Last Days on Mars,The Last Days on Mars,2013,98.0,"Adventure,Horror,Sci-Fi",5.5,41110,False,False,0,No Oscar
+tt1711425,movie,21 & Over,21 & Over,2013,93.0,Comedy,5.8,80733,False,False,0,No Oscar
+tt1712170,movie,Alex Cross,Alex Cross,2012,101.0,"Action,Crime,Mystery",5.2,37137,False,False,0,No Oscar
+tt1713476,movie,The Bay,The Bay,2012,85.0,"Horror,Sci-Fi,Thriller",5.7,34028,False,False,0,No Oscar
+tt1714203,movie,Piranha 3DD,Piranha 3DD,2012,83.0,"Comedy,Horror,Sci-Fi",3.8,48817,False,False,0,No Oscar
+tt1714206,movie,The Spectacular Now,The Spectacular Now,2013,95.0,"Drama,Romance",7.0,170225,False,False,0,No Oscar
+tt1714208,movie,The Woman,The Woman,2011,103.0,"Drama,Horror,Thriller",6.0,28097,False,False,0,No Oscar
+tt1714209,movie,In the Land of Blood and Honey,In the Land of Blood and Honey,2011,127.0,"Drama,Romance,War",4.7,35045,False,False,0,No Oscar
+tt1714210,movie,Weekend,Weekend,2011,97.0,"Drama,Romance",7.6,35044,False,False,0,No Oscar
+tt1714915,movie,Only Lovers Left Alive,Only Lovers Left Alive,2013,123.0,"Comedy,Drama,Fantasy",7.2,117455,False,False,0,No Oscar
+tt1715336,movie,Anna,Anna,2013,99.0,"Drama,Mystery,Sci-Fi",6.4,27014,False,False,0,No Oscar
+tt1715873,movie,10 Years,10 Years,2011,100.0,"Comedy,Drama,Romance",6.1,28891,False,False,0,No Oscar
+tt1716772,movie,The Inbetweeners,The Inbetweeners Movie,2011,97.0,Comedy,6.7,92236,False,False,0,No Oscar
+tt1716777,movie,People Like Us,People Like Us,2012,114.0,"Comedy,Drama",7.0,45315,False,False,0,No Oscar
+tt1720616,movie,Friends with Kids,Friends with Kids,2011,107.0,"Comedy,Drama,Romance",6.1,44310,False,False,0,No Oscar
+tt1723121,movie,We're the Millers,We're the Millers,2013,110.0,"Comedy,Crime",7.0,534203,False,False,0,No Oscar
+tt1723811,movie,Shame,Shame,2011,101.0,Drama,7.2,219761,False,False,0,No Oscar
+tt1726592,movie,Before I Go to Sleep,Before I Go to Sleep,2014,92.0,"Drama,Mystery,Thriller",6.3,91581,False,False,0,No Oscar
+tt1726669,movie,Killer Joe,Killer Joe,2011,102.0,"Crime,Drama,Thriller",6.6,90294,False,False,0,No Oscar
+tt1727388,movie,The Way Way Back,"The Way, Way Back",2013,103.0,"Comedy,Drama",7.4,165649,False,False,0,No Oscar
+tt1727770,movie,Absolutely Anything,Absolutely Anything,2015,85.0,"Comedy,Sci-Fi",6.0,55966,False,False,0,No Oscar
+tt1727776,movie,Scouts Guide to the Zombie Apocalypse,Scouts Guide to the Zombie Apocalypse,2015,93.0,"Action,Comedy,Horror",6.3,63113,False,False,0,No Oscar
+tt1729637,movie,Bodyguard,Bodyguard,2011,130.0,"Action,Comedy,Drama",4.8,31296,False,False,0,No Oscar
+tt1731141,movie,Ender's Game,Ender's Game,2013,114.0,"Action,Adventure,Sci-Fi",6.6,267561,False,False,0,No Oscar
+tt1731697,movie,The Lords of Salem,The Lords of Salem,2012,101.0,"Horror,Thriller",5.2,34814,False,False,0,No Oscar
+tt1735485,movie,The Tunnel,The Tunnel,2011,94.0,"Horror,Mystery,Thriller",5.8,26640,False,False,0,No Oscar
+tt1735898,movie,Snow White and the Huntsman,Snow White and the Huntsman,2012,127.0,"Action,Adventure,Drama",6.1,318140,False,False,0,No Oscar
+tt1736633,movie,"Oslo, August 31st","Oslo, 31. august",2011,95.0,Drama,7.6,35366,False,False,0,No Oscar
+tt1740707,movie,Troll Hunter,Trolljegeren,2010,103.0,"Drama,Fantasy,Thriller",6.9,84204,False,False,0,No Oscar
+tt1741273,movie,Secret in Their Eyes,Secret in Their Eyes,2015,111.0,"Crime,Drama,Mystery",6.3,55696,False,False,0,No Oscar
+tt1742044,movie,Jersey Boys,Jersey Boys,2014,134.0,"Biography,Drama,Music",6.8,38805,False,False,0,No Oscar
+tt1742334,movie,Sabotage,Sabotage,2014,109.0,"Action,Crime,Drama",5.7,69703,False,False,0,No Oscar
+tt1742336,movie,Your Sister's Sister,Your Sister's Sister,2011,90.0,"Comedy,Drama,Romance",6.7,29323,False,False,0,No Oscar
+tt1748122,movie,Moonrise Kingdom,Moonrise Kingdom,2012,94.0,"Adventure,Comedy,Drama",7.7,386361,False,False,0,No Oscar
+tt1748179,movie,Red Lights,Red Lights,2012,114.0,"Drama,Fantasy,Mystery",6.1,72286,False,False,0,No Oscar
+tt1748227,movie,The Collection,The Collection,2012,82.0,"Horror,Thriller",6.1,58727,False,False,0,No Oscar
+tt1754656,movie,The Little Prince,Le petit prince,2015,108.0,"Adventure,Animation,Comedy",7.6,72885,False,False,0,No Oscar
+tt1758692,movie,Like Crazy,Like Crazy,2011,86.0,"Drama,Romance",6.6,65002,False,False,0,No Oscar
+tt1758795,movie,The To-Do List,The To Do List,2013,104.0,"Comedy,Romance",5.8,44859,False,False,0,No Oscar
+tt1758830,movie,This Is 40,This Is 40,2012,134.0,"Comedy,Drama,Romance",6.2,161636,False,False,0,No Oscar
+tt1763264,movie,No One Lives,No One Lives,2012,86.0,"Action,Adventure,Crime",6.0,27632,False,False,0,No Oscar
+tt1763303,movie,The First Time,The First Time,2012,95.0,"Comedy,Drama,Romance",6.8,76263,False,False,0,No Oscar
+tt1764183,movie,Arbitrage,Arbitrage,2012,107.0,"Drama,Thriller",6.6,58476,False,False,0,No Oscar
+tt1764234,movie,Killing Them Softly,Killing Them Softly,2012,97.0,"Crime,Drama,Thriller",6.2,162473,False,False,0,No Oscar
+tt1764651,movie,The Expendables 2,The Expendables 2,2012,103.0,"Action,Adventure,Thriller",6.6,337659,False,False,0,No Oscar
+tt1767354,movie,Odd Thomas,Odd Thomas,2013,97.0,"Comedy,Fantasy,Horror",6.8,63397,False,False,0,No Oscar
+tt1767372,movie,She's Funny That Way,She's Funny That Way,2014,93.0,"Comedy,Drama",6.2,31127,False,False,0,No Oscar
+tt1767382,movie,Silent House,Silent House,2011,86.0,"Horror,Thriller",5.2,26059,False,False,0,No Oscar
+tt1772240,movie,Apollo 18,Apollo 18,2011,86.0,"Horror,Mystery,Sci-Fi",5.2,60860,False,False,0,No Oscar
+tt1772250,movie,The Hidden Face,La cara oculta,2011,97.0,"Drama,Mystery,Thriller",7.3,50423,False,False,0,No Oscar
+tt1772264,movie,Stonehearst Asylum,Stonehearst Asylum,2014,112.0,"Drama,Horror,Mystery",6.8,65923,False,False,0,No Oscar
+tt1772288,movie,Danny Collins,Danny Collins,2015,106.0,"Comedy,Drama,Music",7.0,35339,False,False,0,No Oscar
+tt1772341,movie,Wreck-It Ralph,Wreck-It Ralph,2012,101.0,"Adventure,Animation,Comedy",7.7,508988,False,False,0,No Oscar
+tt1772925,movie,Jiro Dreams of Sushi,Jiro Dreams of Sushi,2011,81.0,Documentary,7.8,40271,False,False,0,No Oscar
+tt1778304,movie,Paranormal Activity 3,Paranormal Activity 3,2011,83.0,"Horror,Mystery,Thriller",5.8,106169,False,False,0,No Oscar
+tt1780798,movie,Clown,Clown,2014,100.0,"Fantasy,Horror,Thriller",5.7,30196,False,False,0,No Oscar
+tt1781769,movie,Anna Karenina,Anna Karenina,2012,129.0,"Drama,Romance",6.6,113708,True,False,1,Other Oscar winner
+tt1781922,movie,No Escape,No Escape,2015,103.0,"Action,Adventure,Drama",6.8,100177,False,False,0,No Oscar
+tt1783232,movie,Conquest 1453,Fetih 1453,2012,162.0,"Action,Drama,History",6.4,60138,False,False,0,No Oscar
+tt1783732,movie,John Dies at the End,John Dies at the End,2012,99.0,"Comedy,Fantasy,Horror",6.3,42229,False,False,0,No Oscar
+tt1787988,movie,Talaash: The Answer Lies Within,Talaash,2012,140.0,"Crime,Drama,Mystery",7.3,49516,False,False,0,No Oscar
+tt1788391,movie,Kill List,Kill List,2011,95.0,"Crime,Drama,Horror",6.3,51134,False,False,0,No Oscar
+tt1790864,movie,The Maze Runner,The Maze Runner,2014,113.0,"Action,Mystery,Sci-Fi",6.8,577364,False,False,0,No Oscar
+tt1790885,movie,Zero Dark Thirty,Zero Dark Thirty,2012,157.0,"Drama,History,Thriller",7.4,347027,True,False,1,Other Oscar winner
+tt1790886,movie,The Campaign,The Campaign,2012,85.0,Comedy,6.1,144718,False,False,0,No Oscar
+tt1791528,movie,Inherent Vice,Inherent Vice,2014,148.0,"Comedy,Crime,Drama",6.6,121273,False,False,0,No Oscar
+tt1791682,movie,While We're Young,While We're Young,2014,97.0,"Comedy,Drama,Mystery",6.3,56587,False,False,0,No Oscar
+tt1798188,movie,From Up on Poppy Hill,Kokurikozaka kara,2011,90.0,"Animation,Comedy,Drama",7.4,61055,False,False,0,No Oscar
+tt1798684,movie,Southpaw,Southpaw,2015,124.0,"Action,Drama,Sport",7.3,284424,False,False,0,No Oscar
+tt1798709,movie,Her,Her,2013,126.0,"Drama,Romance,Sci-Fi",7.9,738583,True,False,1,Other Oscar winner
+tt1800241,movie,American Hustle,American Hustle,2013,138.0,"Crime,Drama",7.2,523731,False,False,0,No Oscar
+tt1800246,movie,That Awkward Moment,That Awkward Moment,2014,94.0,"Comedy,Romance",6.1,111330,False,False,0,No Oscar
+tt1800741,movie,Step Up: Revolution,Step Up Revolution,2012,99.0,"Drama,Music,Romance",6.4,60519,False,False,0,No Oscar
+tt1808223,movie,Losers' Club,Kaybedenler Kulübü,2011,105.0,"Drama,Romance",7.4,27367,False,False,0,No Oscar
+tt1809398,movie,Unbroken,Unbroken,2014,137.0,"Biography,Drama,Sport",7.2,201406,False,False,0,No Oscar
+tt1810683,movie,Little Boy,Little Boy,2015,106.0,"Drama,History,War",7.3,25220,False,False,0,No Oscar
+tt1814621,movie,Admission,Admission,2013,107.0,"Comedy,Drama,Romance",5.7,37374,False,False,0,No Oscar
+tt1815862,movie,After Earth,After Earth,2013,100.0,"Action,Adventure,Drama",4.8,218705,False,False,0,No Oscar
+tt1817273,movie,The Place Beyond the Pines,The Place Beyond the Pines,2012,140.0,"Crime,Drama,Thriller",7.3,314994,False,False,0,No Oscar
+tt1821480,movie,Kahaani,Kahaani,2012,122.0,"Mystery,Thriller",8.1,70906,False,False,0,No Oscar
+tt1821549,movie,Nebraska,Nebraska,2013,115.0,Drama,7.7,130031,False,False,0,No Oscar
+tt1821593,movie,Bullhead,Rundskop,2011,129.0,"Crime,Drama",7.3,25350,False,False,0,No Oscar
+tt1821658,movie,The Nut Job,The Nut Job,2014,85.0,"Adventure,Animation,Comedy",5.7,33091,False,False,0,No Oscar
+tt1821694,movie,RED 2,RED 2,2013,116.0,"Action,Comedy,Crime",6.6,190773,False,False,0,No Oscar
+tt1821700,movie,To Strike,Waar,2013,130.0,"Action,Crime,Drama",7.4,30040,False,False,0,No Oscar
+tt1823664,movie,Annie,Annie,2014,118.0,"Comedy,Drama,Family",5.4,44264,False,False,0,No Oscar
+tt1823672,movie,Chappie,Chappie,2015,120.0,"Action,Crime,Drama",6.8,287269,False,False,0,No Oscar
+tt1825157,movie,The Double,The Double,2013,93.0,"Comedy,Drama,Mystery",6.4,56318,False,False,0,No Oscar
+tt1826590,movie,About Last Night,About Last Night,2014,100.0,"Comedy,Romance",6.0,26201,False,False,0,No Oscar
+tt1827487,movie,Once Upon a Time in Anatolia,Bir Zamanlar Anadolu'da,2011,157.0,"Crime,Drama,Thriller",7.8,55777,False,False,0,No Oscar
+tt1827512,movie,The Kid with a Bike,Le gamin au vélo,2011,87.0,Drama,7.4,29722,False,False,0,No Oscar
+tt1829012,movie,Passion,Passion,2012,102.0,"Drama,Mystery,Thriller",5.3,25637,False,False,0,No Oscar
+tt1832382,movie,A Separation,Jodaeiye Nader az Simin,2011,123.0,Drama,8.3,282024,True,False,1,Other Oscar winner
+tt1833673,movie,Dhoom 3,Dhoom:3,2013,172.0,"Action,Crime,Thriller",5.5,54407,False,False,0,No Oscar
+tt1837703,movie,The Fifth Estate,The Fifth Estate,2013,128.0,"Biography,Crime,Drama",6.2,44456,False,False,0,No Oscar
+tt1837709,movie,Winter's Tale,Winter's Tale,2014,118.0,"Drama,Fantasy,Mystery",6.2,59638,False,False,0,No Oscar
+tt1838544,movie,Gone,Gone,2012,94.0,"Action,Adventure,Mystery",5.9,48937,False,False,0,No Oscar
+tt1839492,movie,Ruby Sparks,Ruby Sparks,2012,104.0,"Comedy,Drama,Fantasy",7.2,110290,False,False,0,No Oscar
+tt1839596,movie,Rockstar,Rockstar,2011,159.0,"Drama,Music,Romance",7.8,57030,False,False,0,No Oscar
+tt1840309,movie,Divergent,Divergent,2014,139.0,"Action,Adventure,Drama",6.6,525980,False,False,0,No Oscar
+tt1840417,movie,The Words,The Words,2012,102.0,"Drama,Mystery,Romance",7.0,85495,False,False,0,No Oscar
+tt1843866,movie,Captain America: The Winter Soldier,Captain America: The Winter Soldier,2014,136.0,"Action,Adventure,Sci-Fi",7.7,998637,False,False,0,No Oscar
+tt1849718,movie,Agneepath,Agneepath,2012,174.0,"Action,Crime,Drama",6.9,29281,False,False,0,No Oscar
+tt1850397,movie,The Loft,The Loft,2014,108.0,"Mystery,Romance,Thriller",6.3,65148,False,False,0,No Oscar
+tt1850457,movie,Sisters,Sisters,2015,118.0,Comedy,6.0,74281,False,False,0,No Oscar
+tt1853728,movie,Django Unchained,Django Unchained,2012,165.0,"Drama,Western",8.5,1929490,True,False,2,Other Oscar winner
+tt1853739,movie,You're Next,You're Next,2011,95.0,"Drama,Horror,Mystery",6.6,121852,False,False,0,No Oscar
+tt1854564,movie,Percy Jackson: Sea of Monsters,Percy Jackson: Sea of Monsters,2013,106.0,"Adventure,Family,Fantasy",5.7,136734,False,False,0,No Oscar
+tt1855199,movie,End of Watch,End of Watch,2012,109.0,"Action,Crime,Drama",7.6,298720,False,False,0,No Oscar
+tt1855325,movie,Resident Evil: Retribution,Resident Evil: Retribution,2012,95.0,"Action,Horror,Sci-Fi",5.3,162904,False,False,0,No Oscar
+tt1859650,movie,To Rome with Love,To Rome with Love,2012,112.0,"Comedy,Music,Romance",6.3,93827,False,False,0,No Oscar
+tt1860353,movie,Turbo,Turbo,2013,96.0,"Adventure,Animation,Comedy",6.4,129340,False,False,0,No Oscar
+tt1862079,movie,Safety Not Guaranteed,Safety Not Guaranteed,2012,86.0,"Adventure,Comedy,Drama",6.9,136313,False,False,0,No Oscar
+tt1865505,movie,Song of the Sea,Song of the Sea,2014,93.0,"Adventure,Animation,Drama",8.0,69474,False,False,0,No Oscar
+tt1866249,movie,The Sessions,The Sessions,2012,95.0,"Biography,Comedy,Drama",7.2,45276,False,False,0,No Oscar
+tt1869716,movie,The East,The East,2013,116.0,"Adventure,Crime,Drama",6.8,54451,False,False,0,No Oscar
+tt1872181,movie,The Amazing Spider-Man 2,The Amazing Spider-Man 2,2014,142.0,"Action,Adventure,Sci-Fi",6.6,614403,False,False,0,No Oscar
+tt1872194,movie,The Judge,The Judge,2014,141.0,"Crime,Drama,Mystery",7.4,225575,False,False,0,No Oscar
+tt1872818,movie,Liberal Arts,Liberal Arts,2012,97.0,"Comedy,Drama,Romance",6.7,42527,False,False,0,No Oscar
+tt1877832,movie,X-Men: Days of Future Past,X-Men: Days of Future Past,2014,132.0,"Action,Adventure,Sci-Fi",7.9,803369,False,False,0,No Oscar
+tt1881002,movie,Maggie,Maggie,2015,95.0,"Drama,Horror,Sci-Fi",5.6,49330,False,False,0,No Oscar
+tt1893256,movie,Redemption,Hummingbird,2013,100.0,"Action,Crime,Drama",6.2,83320,False,False,0,No Oscar
+tt1894476,movie,How I Live Now,How I Live Now,2013,101.0,"Action,Adventure,Drama",6.4,34049,False,False,0,No Oscar
+tt1895587,movie,Spotlight,Spotlight,2015,129.0,"Biography,Crime,Drama",8.1,544177,True,True,2,Best Picture winner
+tt1899353,movie,The Raid: Redemption,Serbuan maut,2011,101.0,"Action,Crime,Thriller",7.6,234493,False,False,0,No Oscar
+tt1904996,movie,Parker,Parker,2013,118.0,"Action,Crime,Thriller",6.2,137673,False,False,0,No Oscar
+tt1905040,movie,Devil's Pass,The Dyatlov Pass Incident,2013,100.0,"Horror,Mystery,Thriller",5.7,31188,False,False,0,No Oscar
+tt1905041,movie,Fast & Furious 6,Furious 6,2013,130.0,"Action,Thriller",7.0,446978,False,False,0,No Oscar
+tt1907668,movie,Flight,Flight,2012,138.0,"Action,Drama,Thriller",7.3,403245,False,False,0,No Oscar
+tt1911644,movie,The Call,The Call,2013,94.0,"Crime,Drama,Horror",6.7,136452,False,False,0,No Oscar
+tt1911658,movie,Penguins of Madagascar,Penguins of Madagascar,2014,92.0,"Action,Adventure,Animation",6.7,119467,False,False,0,No Oscar
+tt1912398,movie,God Bless America,God Bless America,2011,105.0,"Comedy,Crime,Drama",7.1,74992,False,False,0,No Oscar
+tt1915581,movie,Magic Mike,Magic Mike,2012,110.0,"Comedy,Drama,Music",6.1,154068,False,False,0,No Oscar
+tt1920849,movie,Bachelorette,Bachelorette,2012,87.0,"Comedy,Romance",5.3,50721,False,False,0,No Oscar
+tt1921064,movie,Pompeii,Pompeii,2014,105.0,"Action,Adventure,Drama",5.5,124059,False,False,0,No Oscar
+tt1922777,movie,Sinister,Sinister,2012,110.0,"Horror,Mystery,Thriller",6.8,328598,False,False,0,No Oscar
+tt1924394,movie,The Angels' Share,The Angels' Share,2012,101.0,"Comedy,Crime,Drama",7.0,28557,False,False,0,No Oscar
+tt1924396,movie,The Best Offer,La migliore offerta,2013,131.0,"Crime,Drama,Mystery",7.7,139569,False,False,0,No Oscar
+tt1924429,movie,Trance,Trance,2013,101.0,"Crime,Drama,Mystery",6.9,121899,False,False,0,No Oscar
+tt1924435,movie,Let's Be Cops,Let's Be Cops,2014,104.0,"Action,Comedy,Crime",6.4,145711,False,False,0,No Oscar
+tt1925431,movie,Fire with Fire,Fire with Fire,2012,97.0,"Action,Crime,Mystery",5.6,28868,False,False,0,No Oscar
+tt1929263,movie,Heaven Is for Real,Heaven Is for Real,2014,99.0,"Biography,Drama,Family",5.9,30616,False,False,0,No Oscar
+tt1931435,movie,The Big Wedding,The Big Wedding,2013,89.0,"Comedy,Drama,Romance",5.6,54193,False,False,0,No Oscar
+tt1931533,movie,Seven Psychopaths,Seven Psychopaths,2012,110.0,"Comedy,Crime,Drama",7.1,292997,False,False,0,No Oscar
+tt1932718,movie,Thanks for Sharing,Thanks for Sharing,2012,112.0,"Comedy,Drama,Romance",6.4,30738,False,False,0,No Oscar
+tt1932767,movie,What Maisie Knew,What Maisie Knew,2012,99.0,Drama,7.4,29627,False,False,0,No Oscar
+tt1934231,movie,Delhi Belly,Delhi Belly,2011,103.0,"Action,Comedy,Crime",7.6,35580,False,False,0,No Oscar
+tt1935156,movie,Jodorowsky's Dune,Jodorowsky's Dune,2013,90.0,Documentary,8.0,29711,False,False,0,No Oscar
+tt1935179,movie,Mud,Mud,2012,130.0,"Adventure,Drama",7.3,202852,False,False,0,No Oscar
+tt1937149,movie,The Body,El cuerpo,2012,112.0,"Crime,Drama,Mystery",7.5,81634,False,False,0,No Oscar
+tt1937264,movie,Now Is Good,Now Is Good,2012,103.0,"Drama,Romance",7.0,35893,False,False,0,No Oscar
+tt1937390,movie,Nymphomaniac: Vol. I,Nymphomaniac: Vol. I,2013,117.0,Drama,6.9,140762,False,False,0,No Oscar
+tt1939659,movie,Carrie,Carrie,2013,100.0,"Drama,Horror,Thriller",5.8,160193,False,False,0,No Oscar
+tt1951181,movie,The Immigrant,The Immigrant,2013,120.0,"Drama,Romance",6.6,35580,False,False,0,No Oscar
+tt1951261,movie,The Hangover Part III,The Hangover Part III,2013,100.0,"Comedy,Crime",5.9,372112,False,False,0,No Oscar
+tt1951264,movie,The Hunger Games: Catching Fire,The Hunger Games: Catching Fire,2013,146.0,"Action,Adventure,Romance",7.5,795870,False,False,0,No Oscar
+tt1951265,movie,The Hunger Games: Mockingjay - Part 1,The Hunger Games: Mockingjay - Part 1,2014,123.0,"Action,Adventure,Sci-Fi",6.6,564522,False,False,0,No Oscar
+tt1951266,movie,The Hunger Games: Mockingjay - Part 2,The Hunger Games: Mockingjay - Part 2,2015,137.0,"Action,Adventure,Sci-Fi",6.6,431522,False,False,0,No Oscar
+tt1954470,movie,Gangs of Wasseypur,Gangs of Wasseypur,2012,321.0,"Action,Comedy,Crime",8.2,116649,False,False,0,No Oscar
+tt1956620,movie,Sex Tape,Sex Tape,2014,94.0,"Comedy,Romance",5.1,124535,False,False,0,No Oscar
+tt1959332,movie,American Mary,American Mary,2012,103.0,"Drama,Horror",6.2,31548,False,False,0,No Oscar
+tt1959490,movie,Noah,Noah,2014,138.0,"Action,Adventure,Drama",5.8,279808,False,False,0,No Oscar
+tt1964418,movie,Tomorrowland,Tomorrowland,2015,130.0,"Action,Adventure,Family",6.4,201981,False,False,0,No Oscar
+tt1964624,movie,In the House,Dans la maison,2012,105.0,"Drama,Mystery,Thriller",7.3,36383,False,False,0,No Oscar
+tt1966604,movie,The Imposter,The Imposter,2012,99.0,"Biography,Crime,Documentary",7.4,53889,False,False,0,No Oscar
+tt1967545,movie,Labor Day,Labor Day,2013,111.0,"Crime,Drama,Romance",6.9,58179,False,False,0,No Oscar
+tt1971325,movie,Automata,Autómata,2014,109.0,"Action,Drama,Sci-Fi",6.0,62516,False,False,0,No Oscar
+tt1971352,movie,Compliance,Compliance,2012,90.0,"Crime,Drama,Thriller",6.4,41646,False,False,0,No Oscar
+tt1972571,movie,A Most Wanted Man,A Most Wanted Man,2014,122.0,"Crime,Drama,Thriller",6.7,85735,False,False,0,No Oscar
+tt1972779,movie,The Best of Me,The Best of Me,2014,118.0,"Drama,Romance",6.7,82288,False,False,0,No Oscar
+tt1976000,movie,The Two Faces of January,The Two Faces of January,2014,96.0,"Crime,Drama,Romance",6.2,35430,False,False,0,No Oscar
+tt1976009,movie,Victor Frankenstein,Victor Frankenstein,2015,110.0,"Drama,Horror,Sci-Fi",6.0,64516,False,False,0,No Oscar
+tt1979319,movie,Rurouni Kenshin Part I: Origins,Rurôni Kenshin: Meiji kenkaku romantan,2012,134.0,"Action,Adventure,Drama",7.3,31971,False,False,0,No Oscar
+tt1979320,movie,Rush,Rush,2013,123.0,"Biography,Drama,Sport",8.1,570947,False,False,0,No Oscar
+tt1979388,movie,The Good Dinosaur,The Good Dinosaur,2015,93.0,"Action,Adventure,Animation",6.7,143827,False,False,0,No Oscar
+tt1980209,movie,Pain & Gain,Pain & Gain,2013,129.0,"Action,Biography,Comedy",6.4,244202,False,False,0,No Oscar
+tt1980929,movie,Begin Again,Can a Song Save Your Life?,2013,104.0,"Comedy,Drama,Music",7.4,179270,False,False,0,No Oscar
+tt1981115,movie,Thor: The Dark World,Thor: The Dark World,2013,112.0,"Action,Adventure,Fantasy",6.7,799433,False,False,0,No Oscar
+tt1981677,movie,Pitch Perfect,Pitch Perfect,2012,112.0,"Comedy,Music,Romance",7.1,355564,False,False,0,No Oscar
+tt1984153,movie,Excision,Excision,2012,81.0,"Comedy,Drama,Horror",6.1,27195,False,False,0,No Oscar
+tt1985019,movie,Austenland,Austenland,2013,97.0,"Comedy,Romance",6.3,25779,False,False,0,No Oscar
+tt1985966,movie,Cloudy with a Chance of Meatballs 2,Cloudy with a Chance of Meatballs 2,2013,95.0,"Adventure,Animation,Comedy",6.3,128655,False,False,0,No Oscar
+tt1990314,movie,Robot & Frank,Robot & Frank,2012,89.0,"Comedy,Crime,Drama",7.0,67728,False,False,0,No Oscar
+tt1991245,movie,Chernobyl Diaries,Chernobyl Diaries,2012,86.0,"Horror,Mystery,Thriller",5.1,71321,False,False,0,No Oscar
+tt1999995,movie,Would You Rather,Would You Rather,2012,93.0,"Horror,Thriller",5.7,51354,False,False,0,No Oscar
+tt2002718,movie,Machete Kills,Machete Kills,2013,107.0,"Action,Comedy,Crime",5.6,86371,False,False,0,No Oscar
+tt2004420,movie,Neighbors,Neighbors,2014,97.0,Comedy,6.3,350733,False,False,0,No Oscar
+tt2004432,movie,Wolf Creek 2,Wolf Creek 2,2013,106.0,"Horror,Thriller",6.2,25956,False,False,0,No Oscar
+tt2005374,movie,The Frozen Ground,The Frozen Ground,2013,105.0,"Biography,Crime,Drama",6.4,73714,False,False,0,No Oscar
+tt2006295,movie,The 33,The 33,2015,127.0,"Biography,Drama,History",6.9,42301,False,False,0,No Oscar
+tt2011159,movie,No Good Deed,No Good Deed,2014,84.0,"Crime,Drama,Horror",5.6,25153,False,False,0,No Oscar
+tt2013293,movie,The Wind Rises,Kaze tachinu,2013,126.0,"Animation,Biography,Drama",7.8,116414,False,False,0,No Oscar
+tt2015381,movie,Guardians of the Galaxy,Guardians of the Galaxy,2014,121.0,"Action,Adventure,Comedy",8.0,1394999,False,False,0,No Oscar
+tt2016894,movie,Ek Tha Tiger,Ek Tha Tiger,2012,132.0,"Action,Adventure,Drama",5.7,43570,False,False,0,No Oscar
+tt2016940,movie,Man of Tai Chi,Man of Tai Chi,2013,105.0,"Action,Drama",6.0,42743,False,False,0,No Oscar
+tt2017020,movie,The Smurfs 2,The Smurfs 2,2013,105.0,"Adventure,Animation,Comedy",5.3,51843,False,False,0,No Oscar
+tt2017038,movie,All Is Lost,All Is Lost,2013,106.0,"Action,Adventure,Drama",6.9,88788,False,False,0,No Oscar
+tt2023453,movie,Diary of a Wimpy Kid: Dog Days,Diary of a Wimpy Kid: Dog Days,2012,94.0,"Comedy,Family",6.3,35886,False,False,0,No Oscar
+tt2023587,movie,Mama,Mama,2013,100.0,"Fantasy,Horror,Thriller",6.2,203328,False,False,0,No Oscar
+tt2023690,movie,Sightseers,Sightseers,2012,88.0,"Adventure,Comedy,Crime",6.5,31993,False,False,0,No Oscar
+tt2024432,movie,Identity Thief,Identity Thief,2013,111.0,"Comedy,Crime,Drama",5.7,151010,False,False,0,No Oscar
+tt2024469,movie,Non-Stop,Non-Stop,2014,106.0,"Action,Mystery,Thriller",6.9,290359,False,False,0,No Oscar
+tt2024519,movie,The Broken Circle Breakdown,The Broken Circle Breakdown,2012,111.0,"Drama,Music,Romance",7.7,45739,False,False,0,No Oscar
+tt2024544,movie,12 Years a Slave,12 Years a Slave,2013,134.0,"Biography,Drama,History",8.1,799095,True,True,3,Best Picture winner
+tt2034031,movie,Laggies,Laggies,2014,99.0,"Comedy,Drama,Romance",6.4,47812,False,False,0,No Oscar
+tt2039393,movie,The Gambler,The Gambler,2014,111.0,"Crime,Drama,Thriller",6.0,79033,False,False,0,No Oscar
+tt2040560,movie,The Pact,The Pact,2012,89.0,"Horror,Mystery,Thriller",5.7,26726,False,False,0,No Oscar
+tt2042568,movie,Inside Llewyn Davis,Inside Llewyn Davis,2013,104.0,"Drama,Music",7.4,174069,False,False,0,No Oscar
+tt2051879,movie,Europa Report,Europa Report,2013,90.0,"Drama,Mystery,Sci-Fi",6.4,80515,False,False,0,No Oscar
+tt2053425,movie,Rust and Bone,De rouille et d'os,2012,120.0,"Drama,Romance",7.4,73537,False,False,0,No Oscar
+tt2053463,movie,Side Effects,Side Effects,2013,106.0,"Crime,Drama,Mystery",7.0,207692,False,False,0,No Oscar
+tt2056771,movie,A Bigger Splash,A Bigger Splash,2015,125.0,"Drama,Music,Thriller",6.4,37269,False,False,0,No Oscar
+tt2057392,movie,Eye in the Sky,Eye in the Sky,2015,102.0,"Drama,Thriller,War",7.3,97217,False,False,0,No Oscar
+tt2058107,movie,The Railway Man,The Railway Man,2013,116.0,"Biography,Drama,Romance",7.1,44875,False,False,0,No Oscar
+tt2058673,movie,Point Break,Point Break,2015,114.0,"Action,Adventure,Crime",5.3,70061,False,False,0,No Oscar
+tt2059171,movie,13 Sins,13 Sins,2014,93.0,"Horror,Thriller",6.3,42902,False,False,0,No Oscar
+tt2059255,movie,No,No,2012,118.0,"Drama,History",7.4,27408,False,False,0,No Oscar
+tt2061702,movie,To the Forest of Firefly Lights,Hotarubi no mori e,2011,45.0,"Animation,Drama,Fantasy",7.8,26107,False,False,0,No Oscar
+tt2070649,movie,Silenced,Do-ga-ni,2011,125.0,"Crime,Drama,Thriller",8.0,28953,False,False,0,No Oscar
+tt2071550,movie,Open Grave,Open Grave,2013,102.0,"Horror,Mystery,Sci-Fi",6.1,33112,False,False,0,No Oscar
+tt2076220,movie,Holy Motors,Holy Motors,2012,115.0,"Drama,Fantasy",7.0,51929,False,False,0,No Oscar
+tt2077833,movie,Rowdy Rathore,Rowdy Rathore,2012,140.0,"Action,Comedy,Crime",5.9,27552,False,False,0,No Oscar
+tt2080374,movie,Steve Jobs,Steve Jobs,2015,122.0,"Biography,Drama",7.2,189316,False,False,0,No Oscar
+tt2082197,movie,Barfi!,Barfi!,2012,151.0,"Comedy,Drama,Romance",8.1,95591,False,False,0,No Oscar
+tt2083383,movie,Trouble with the Curve,Trouble with the Curve,2012,111.0,"Drama,Romance,Sport",6.8,73195,False,False,0,No Oscar
+tt2084970,movie,The Imitation Game,The Imitation Game,2014,114.0,"Biography,Drama,Thriller",8.0,889643,True,False,1,Other Oscar winner
+tt2084989,movie,Upstream Color,Upstream Color,2013,96.0,"Drama,Mystery,Sci-Fi",6.5,36456,False,False,0,No Oscar
+tt2088003,movie,Big Game,Big Game,2014,110.0,"Action,Adventure,Comedy",5.4,37460,False,False,0,No Oscar
+tt2091473,movie,Promised Land,Promised Land,2012,106.0,Drama,6.6,41365,False,False,0,No Oscar
+tt2091935,movie,Mr. Right,Mr. Right,2015,95.0,"Action,Comedy,Crime",6.3,66714,False,False,0,No Oscar
+tt2094018,movie,Hours,Hours,2013,97.0,"Drama,Thriller",6.3,32187,False,False,0,No Oscar
+tt2096672,movie,Dumb and Dumber To,Dumb and Dumber To,2014,109.0,Comedy,5.6,156196,False,False,0,No Oscar
+tt2096673,movie,Inside Out,Inside Out,2015,95.0,"Adventure,Animation,Comedy",8.1,940595,True,False,1,Other Oscar winner
+tt2097298,movie,"McFarland, USA","McFarland, USA",2015,129.0,"Biography,Drama,Sport",7.4,47528,False,False,0,No Oscar
+tt2097307,movie,Hit and Run,Hit and Run,2012,100.0,"Action,Adventure,Comedy",6.1,39357,False,False,0,No Oscar
+tt2101341,movie,Dead Man Down,Dead Man Down,2013,118.0,"Action,Adventure,Crime",6.4,72315,False,False,0,No Oscar
+tt2101383,movie,Knight of Cups,Knight of Cups,2015,118.0,"Drama,Fantasy,Romance",5.6,32346,False,False,0,No Oscar
+tt2101441,movie,Spring Breakers,Spring Breakers,2012,94.0,"Crime,Drama,Thriller",5.3,156227,False,False,0,No Oscar
+tt2101473,movie,The Physician,The Physician,2013,155.0,"Adventure,Drama,History",7.2,46216,False,False,0,No Oscar
+tt2101569,movie,In Your Eyes,In Your Eyes,2014,106.0,"Fantasy,Romance",6.9,33203,False,False,0,No Oscar
+tt2103217,movie,Maniac,Maniac,2012,89.0,"Crime,Horror,Thriller",6.1,43372,False,False,0,No Oscar
+tt2103254,movie,Tammy,Tammy,2014,97.0,"Comedy,Romance",4.9,57850,False,False,0,No Oscar
+tt2103267,movie,Adore,Adoration,2013,112.0,"Drama,Romance",6.2,39244,False,False,0,No Oscar
+tt2103281,movie,Dawn of the Planet of the Apes,Dawn of the Planet of the Apes,2014,130.0,"Action,Adventure,Drama",7.6,517584,False,False,0,No Oscar
+tt2105044,movie,V/H/S,V/H/S,2012,116.0,"Fantasy,Horror,Mystery",5.8,77264,False,False,0,No Oscar
+tt2106361,movie,Into the Storm,Into the Storm,2014,89.0,"Action,Adventure,Drama",5.8,75549,False,False,0,No Oscar
+tt2106476,movie,The Hunt,Jagten,2012,115.0,Drama,8.3,423847,False,False,0,No Oscar
+tt2109184,movie,Paranormal Activity 4,Paranormal Activity 4,2012,88.0,"Horror,Mystery",4.7,75331,False,False,0,No Oscar
+tt2109248,movie,Transformers: Age of Extinction,Transformers: Age of Extinction,2014,165.0,"Action,Adventure,Comedy",5.6,355649,False,False,0,No Oscar
+tt2112124,movie,Chennai Express,Chennai Express,2013,141.0,"Action,Comedy,Romance",6.3,74641,False,False,0,No Oscar
+tt2113681,movie,The 100 Year-Old Man Who Climbed Out the Window and Disappeared,Hundraåringen som klev ut genom fönstret och försvann,2013,114.0,"Adventure,Comedy",7.0,44633,False,False,0,No Oscar
+tt2118624,movie,The Final Girls,The Final Girls,2015,91.0,"Comedy,Fantasy,Horror",6.5,58692,False,False,0,No Oscar
+tt2120120,movie,Pixels,Pixels,2015,105.0,"Action,Adventure,Animation",5.6,185137,False,False,0,No Oscar
+tt2121382,movie,Force Majeure,Turist,2014,120.0,"Comedy,Drama",7.2,74006,False,False,0,No Oscar
+tt2125435,movie,Beasts of the Southern Wild,Beasts of the Southern Wild,2012,93.0,"Adventure,Drama,Fantasy",7.2,87238,False,False,0,No Oscar
+tt2125608,movie,Searching for Sugar Man,Searching for Sugar Man,2012,86.0,"Biography,Documentary,Music",8.2,77263,True,False,1,Other Oscar winner
+tt2126355,movie,San Andreas,San Andreas,2015,114.0,"Action,Adventure,Sci-Fi",6.1,280684,False,False,0,No Oscar
+tt2131532,movie,Hidden,Hidden,2015,84.0,"Horror,Sci-Fi,Thriller",6.3,30354,False,False,0,No Oscar
+tt2132285,movie,The Bling Ring,The Bling Ring,2013,90.0,"Biography,Crime,Drama",5.6,96801,False,False,0,No Oscar
+tt2139555,movie,Playing It Cool,Playing It Cool,2014,94.0,"Comedy,Romance",5.9,32265,False,False,0,No Oscar
+tt2140037,movie,Jane Got a Gun,Jane Got a Gun,2015,98.0,"Action,Crime,Drama",5.9,25657,False,False,0,No Oscar
+tt2140203,movie,Wolf Children,Ôkami kodomo no Ame to Yuki,2012,117.0,"Animation,Drama,Family",8.1,56264,False,False,0,No Oscar
+tt2140373,movie,Saving Mr. Banks,Saving Mr. Banks,2013,125.0,"Biography,Comedy,Drama",7.5,177283,False,False,0,No Oscar
+tt2140379,movie,Self/less,Self/less,2015,117.0,"Action,Mystery,Sci-Fi",6.5,109119,False,False,0,No Oscar
+tt2140465,movie,Tanu Weds Manu Returns,Tanu Weds Manu Returns,2015,128.0,"Comedy,Drama,Romance",7.6,30998,False,False,0,No Oscar
+tt2140619,movie,Two Night Stand,Two Night Stand,2014,86.0,"Comedy,Romance",6.3,77120,False,False,0,No Oscar
+tt2167202,movie,Getaway,Getaway,2013,90.0,"Action,Thriller",4.4,26233,False,False,0,No Oscar
+tt2167266,movie,Tracks,Tracks,2013,112.0,"Adventure,Biography,Drama",7.1,33470,False,False,0,No Oscar
+tt2170299,movie,Bad Words,Bad Words,2013,89.0,"Comedy,Drama",6.7,58788,False,False,0,No Oscar
+tt2170439,movie,Horrible Bosses 2,Horrible Bosses 2,2014,108.0,"Comedy,Crime",6.3,196691,False,False,0,No Oscar
+tt2170593,movie,St. Vincent,St. Vincent,2014,102.0,"Comedy,Drama",7.2,115034,False,False,0,No Oscar
+tt2172584,movie,Maps to the Stars,Maps to the Stars,2014,111.0,"Comedy,Drama,Mystery",6.2,45200,False,False,0,No Oscar
+tt2172934,movie,3 Days to Kill,3 Days to Kill,2014,117.0,"Action,Drama,Thriller",6.2,102457,False,False,0,No Oscar
+tt2172985,movie,The Art of the Steal,The Art of the Steal,2013,90.0,"Comedy,Crime,Thriller",6.3,27507,False,False,0,No Oscar
+tt2176013,movie,Jab Tak Hai Jaan,Jab Tak Hai Jaan,2012,176.0,"Drama,Romance",6.7,63450,False,False,0,No Oscar
+tt2177771,movie,The Monuments Men,The Monuments Men,2014,118.0,"Biography,Comedy,Drama",6.1,150265,False,False,0,No Oscar
+tt2178470,movie,Yeh Jawaani Hai Deewani,Yeh Jawaani Hai Deewani,2013,160.0,"Comedy,Drama,Musical",7.3,59669,False,False,0,No Oscar
+tt2179116,movie,The Kings of Summer,The Kings of Summer,2013,95.0,"Adventure,Comedy,Drama",7.1,88384,False,False,0,No Oscar
+tt2179136,movie,American Sniper,American Sniper,2014,133.0,"Action,Biography,Drama",7.3,579790,True,False,1,Other Oscar winner
+tt2180411,movie,Into the Woods,Into the Woods,2014,125.0,"Adventure,Comedy,Drama",5.9,155500,False,False,0,No Oscar
+tt2181931,movie,English Vinglish,English Vinglish,2012,134.0,"Comedy,Drama,Family",7.8,46108,False,False,0,No Oscar
+tt2184339,movie,The Purge,The Purge,2013,85.0,"Horror,Sci-Fi,Thriller",5.8,268128,False,False,0,No Oscar
+tt2187153,movie,Thuppakki,Thuppakki,2012,165.0,"Action,Crime,Musical",8.1,42062,False,False,0,No Oscar
+tt2191701,movie,Grown Ups 2,Grown Ups 2,2013,101.0,Comedy,5.4,196708,False,False,0,No Oscar
+tt2193215,movie,The Counselor,The Counselor,2013,117.0,"Action,Adventure,Crime",5.4,111377,False,False,0,No Oscar
+tt2194499,movie,About Time,About Time,2013,123.0,"Comedy,Drama,Fantasy",7.8,447330,False,False,0,No Oscar
+tt2199571,movie,Run All Night,Run All Night,2015,114.0,"Action,Crime,Thriller",6.6,121012,False,False,0,No Oscar
+tt2199711,movie,Vishwaroopam,Vishwaroopam,2013,148.0,"Action,Thriller",7.9,43772,False,False,0,No Oscar
+tt2203308,movie,Aashiqui 2,Aashiqui 2,2013,132.0,"Drama,Music,Musical",7.1,39370,False,False,0,No Oscar
+tt2203939,movie,The Other Woman,The Other Woman,2014,109.0,"Comedy,Romance",6.0,162757,False,False,0,No Oscar
+tt2205697,movie,Stuck in Love.,Stuck in Love,2012,97.0,"Comedy,Drama,Romance",7.2,96574,False,False,0,No Oscar
+tt2209418,movie,Before Midnight,Before Midnight,2013,109.0,"Drama,Romance",7.9,189618,False,False,0,No Oscar
+tt2209764,movie,Transcendence,Transcendence,2014,119.0,"Drama,Sci-Fi,Thriller",6.2,249601,False,False,0,No Oscar
+tt2213054,movie,Kai Po Che,Kai po che!,2013,120.0,"Drama,Sport",7.8,40488,False,False,0,No Oscar
+tt2223990,movie,Draft Day,Draft Day,2014,110.0,"Drama,Sport",6.8,74505,False,False,0,No Oscar
+tt2224026,movie,Home,Home,2015,94.0,"Adventure,Animation,Comedy",6.5,123751,False,False,0,No Oscar
+tt2226417,movie,Insidious: Chapter 2,Insidious: Chapter 2,2013,106.0,"Horror,Mystery,Thriller",6.6,208579,False,False,0,No Oscar
+tt2229499,movie,Don Jon,Don Jon,2013,90.0,"Comedy,Drama,Romance",6.5,257043,False,False,0,No Oscar
+tt2230358,movie,Curse of Chucky,Curse of Chucky,2013,97.0,"Horror,Thriller",5.6,49179,False,False,0,No Oscar
+tt2231253,movie,Wild Card,Wild Card,2015,92.0,"Action,Crime,Drama",5.6,65833,False,False,0,No Oscar
+tt2231554,movie,Grave Encounters 2,Grave Encounters 2,2012,98.0,"Horror,Mystery",5.1,31080,False,False,0,No Oscar
+tt2234003,movie,Calvary,Calvary,2014,102.0,"Crime,Drama,Mystery",7.4,69075,False,False,0,No Oscar
+tt2234155,movie,The Internship,The Internship,2013,119.0,Comedy,6.3,230051,False,False,0,No Oscar
+tt2235108,movie,Dear White People,Dear White People,2014,108.0,"Comedy,Drama,Romance",6.1,27362,False,False,0,No Oscar
+tt2238050,movie,White Bird in a Blizzard,White Bird in a Blizzard,2014,91.0,"Drama,Mystery,Thriller",6.3,31523,False,False,0,No Oscar
+tt2243389,movie,I'm So Excited!,Los amantes pasajeros,2013,90.0,"Comedy,Musical",5.6,25781,False,False,0,No Oscar
+tt2243537,movie,A Haunted House,A Haunted House,2013,86.0,"Comedy,Fantasy,Horror",5.1,56593,False,False,0,No Oscar
+tt2244901,movie,I Give It a Year,I Give It a Year,2013,97.0,"Comedy,Romance",5.7,41381,False,False,0,No Oscar
+tt2245084,movie,Big Hero 6,Big Hero 6,2014,102.0,"Action,Adventure,Animation",7.8,565852,True,False,1,Other Oscar winner
+tt2258337,movie,Eega,Eega,2012,145.0,"Action,Comedy,Drama",7.7,31486,False,False,0,No Oscar
+tt2258345,movie,Fading Gigolo,Fading Gigolo,2013,90.0,"Comedy,Romance",6.2,26435,False,False,0,No Oscar
+tt2261331,movie,Black Sea,Black Sea,2014,114.0,"Adventure,Drama,Thriller",6.4,43555,False,False,0,No Oscar
+tt2262227,movie,The Book of Life,The Book of Life,2014,95.0,"Adventure,Animation,Comedy",7.2,86588,False,False,0,No Oscar
+tt2263944,movie,Dragon Ball Z: Battle of Gods,Doragon Bôru Zetto Kami to Kami,2013,85.0,"Action,Adventure,Animation",7.1,32857,False,False,0,No Oscar
+tt2265171,movie,The Raid 2,Serbuan maut 2: Berandal,2014,150.0,"Action,Crime,Thriller",7.9,141361,False,False,0,No Oscar
+tt2265398,movie,Drinking Buddies,Drinking Buddies,2013,90.0,"Comedy,Drama,Romance",6.1,62962,False,False,0,No Oscar
+tt2267998,movie,Gone Girl,Gone Girl,2014,149.0,"Drama,Mystery,Thriller",8.1,1197881,False,False,0,No Oscar
+tt2268016,movie,Magic Mike XXL,Magic Mike XXL,2015,115.0,"Comedy,Drama,Music",5.6,64270,False,False,0,No Oscar
+tt2273657,movie,True Story,True Story,2015,99.0,"Biography,Crime,Drama",6.3,76442,False,False,0,No Oscar
+tt2275946,movie,Redirected,Redirected,2014,99.0,"Action,Comedy,Crime",6.4,35115,False,False,0,No Oscar
+tt2278388,movie,The Grand Budapest Hotel,The Grand Budapest Hotel,2014,99.0,"Comedy,Drama",8.1,993784,True,False,4,Other Oscar winner
+tt2278871,movie,Blue Is the Warmest Colour,La Vie d'Adèle: Chapitres 1 et 2,2013,180.0,"Drama,Romance",7.6,175531,False,False,0,No Oscar
+tt2279339,movie,Love the Coopers,Love the Coopers,2015,107.0,"Comedy,Fantasy,Romance",5.8,30832,False,False,0,No Oscar
+tt2279373,movie,The SpongeBob Movie: Sponge Out of Water,The SpongeBob Movie: Sponge Out of Water,2015,92.0,"Adventure,Animation,Comedy",6.0,69325,False,False,0,No Oscar
+tt2281587,movie,Muppets Most Wanted,Muppets Most Wanted,2014,107.0,"Adventure,Comedy,Crime",6.4,39978,False,False,0,No Oscar
+tt2283748,movie,OMG: Oh My God!,OMG: Oh My God!,2012,125.0,"Comedy,Drama,Fantasy",8.1,72569,False,False,0,No Oscar
+tt2293640,movie,Minions,Minions,2015,91.0,"Adventure,Animation,Comedy",6.4,292339,False,False,0,No Oscar
+tt2294449,movie,22 Jump Street,22 Jump Street,2014,112.0,"Action,Comedy,Crime",7.0,449293,False,False,0,No Oscar
+tt2294629,movie,Frozen,Frozen,2013,102.0,"Adventure,Animation,Comedy",7.4,725436,True,False,2,Other Oscar winner
+tt2294677,movie,In a World...,In a World...,2013,93.0,Comedy,6.6,34051,False,False,0,No Oscar
+tt2300975,movie,Jessabelle,Jessabelle,2014,90.0,"Drama,Horror,Mystery",5.4,27618,False,False,0,No Oscar
+tt2302755,movie,Olympus Has Fallen,Olympus Has Fallen,2013,119.0,"Action,Thriller",6.5,310348,False,False,0,No Oscar
+tt2302966,movie,I,I,2015,188.0,"Action,Drama,Romance",7.4,26192,False,False,0,No Oscar
+tt2304771,movie,Mandela: Long Walk to Freedom,Mandela: Long Walk to Freedom,2013,141.0,"Biography,Drama,History",7.1,30306,False,False,0,No Oscar
+tt2305051,movie,Wild,Wild,2014,115.0,"Adventure,Biography,Drama",7.1,148120,False,False,0,No Oscar
+tt2309961,movie,Afflicted,Afflicted,2013,85.0,"Horror,Mystery,Sci-Fi",6.2,28212,False,False,0,No Oscar
+tt2310332,movie,The Hobbit: The Battle of the Five Armies,The Hobbit: The Battle of the Five Armies,2014,144.0,"Adventure,Fantasy",7.4,630177,False,False,0,No Oscar
+tt2312718,movie,Homefront,Homefront,2013,100.0,"Action,Crime,Thriller",6.5,146052,False,False,0,No Oscar
+tt2316411,movie,Enemy,Enemy,2013,91.0,"Drama,Mystery,Thriller",6.8,247040,False,False,0,No Oscar
+tt2317225,movie,The Machine,The Machine,2013,91.0,"Action,Drama,Sci-Fi",6.0,33117,False,False,0,No Oscar
+tt2317337,movie,Vicky Donor,Vicky Donor,2012,126.0,"Comedy,Drama,Romance",7.7,48476,False,False,0,No Oscar
+tt2318092,movie,Endless Love,Endless Love,2014,104.0,"Drama,Mystery,Romance",6.2,49672,False,False,0,No Oscar
+tt2321549,movie,The Babadook,The Babadook,2014,94.0,"Drama,Horror,Mystery",6.8,275507,False,False,0,No Oscar
+tt2322441,movie,Fifty Shades of Grey,Fifty Shades of Grey,2015,125.0,"Drama,Romance,Thriller",4.2,361508,False,False,0,No Oscar
+tt2326554,movie,A Girl Walks Home Alone at Night,A Girl Walks Home Alone at Night,2014,101.0,"Drama,Horror,Romance",6.9,42010,False,False,0,No Oscar
+tt2326612,movie,The Captive,The Captive,2014,112.0,"Crime,Drama,Mystery",5.9,38417,False,False,0,No Oscar
+tt2331143,movie,"Like Father, Like Son",Soshite chichi ni naru,2013,121.0,Drama,7.8,31597,False,False,0,No Oscar
+tt2333784,movie,The Expendables 3,The Expendables 3,2014,126.0,"Action,Adventure,Thriller",6.1,208784,False,False,0,No Oscar
+tt2333804,movie,The Zero Theorem,The Zero Theorem,2013,107.0,"Comedy,Drama,Fantasy",6.0,52300,False,False,0,No Oscar
+tt2334649,movie,Fruitvale Station,Fruitvale Station,2013,85.0,"Biography,Crime,Drama",7.5,93649,False,False,0,No Oscar
+tt2334873,movie,Blue Jasmine,Blue Jasmine,2013,98.0,"Comedy,Drama,Romance",7.3,221701,True,False,1,Other Oscar winner
+tt2334879,movie,White House Down,White House Down,2013,131.0,"Action,Drama,Thriller",6.3,251793,False,False,0,No Oscar
+tt2338151,movie,PK,PK,2014,153.0,"Comedy,Drama,Musical",8.1,227931,False,False,0,No Oscar
+tt2339741,movie,The Woman in Black 2: Angel of Death,The Woman in Black 2: Angel of Death,2014,98.0,"Drama,Horror,Thriller",4.8,30748,False,False,0,No Oscar
+tt2343793,movie,Third Person,Third Person,2013,137.0,"Drama,Romance",6.3,30512,False,False,0,No Oscar
+tt2345737,movie,The Rover,The Rover,2014,103.0,"Action,Crime,Drama",6.4,55511,False,False,0,No Oscar
+tt2347569,movie,Frances Ha,Frances Ha,2012,86.0,"Comedy,Drama,Romance",7.4,104084,False,False,0,No Oscar
+tt2349144,movie,Mississippi Grind,Mississippi Grind,2015,108.0,"Comedy,Drama",6.4,28681,False,False,0,No Oscar
+tt2350496,movie,The Lunchbox,The Lunchbox,2013,104.0,"Drama,Romance",7.8,70789,False,False,0,No Oscar
+tt2355495,movie,Barefoot,Barefoot,2014,90.0,"Comedy,Drama,Romance",6.5,29466,False,False,0,No Oscar
+tt2356180,movie,Bhaag Milkha Bhaag,Bhaag Milkha Bhaag,2013,186.0,"Biography,Drama,Sport",8.2,80578,False,False,0,No Oscar
+tt2357129,movie,Jobs,Jobs,2013,128.0,"Biography,Drama",6.0,108590,False,False,0,No Oscar
+tt2357291,movie,Rio 2,Rio 2,2014,101.0,"Adventure,Animation,Comedy",6.3,114556,False,False,0,No Oscar
+tt2358891,movie,The Great Beauty,La grande bellezza,2013,141.0,Drama,7.7,107876,True,False,1,Other Oscar winner
+tt2358925,movie,Unfinished Business,Unfinished Business,2015,91.0,"Comedy,Drama",5.4,38418,False,False,0,No Oscar
+tt2359024,movie,Blue Ruin,Blue Ruin,2013,90.0,"Crime,Drama,Thriller",7.1,88567,False,False,0,No Oscar
+tt2359810,movie,Raanjhanaa,Raanjhanaa,2013,140.0,"Drama,Romance",7.6,38825,False,False,0,No Oscar
+tt2361509,movie,The Intern,The Intern,2015,121.0,"Comedy,Drama",7.1,317721,False,False,0,No Oscar
+tt2364841,movie,Runner Runner,Runner Runner,2013,88.0,"Crime,Mystery,Thriller",5.6,67815,False,False,0,No Oscar
+tt2369135,movie,Need for Speed,Need for Speed,2014,132.0,"Action,Crime,Drama",6.4,189339,False,False,0,No Oscar
+tt2370248,movie,Short Term 12,Short Term 12,2013,96.0,Drama,7.9,96551,False,False,0,No Oscar
+tt2372222,movie,Kick,Kick,2014,146.0,"Action,Comedy,Crime",5.9,77600,False,False,0,No Oscar
+tt2372678,movie,2 States,2 States,2014,149.0,"Comedy,Drama,Romance",6.9,28857,False,False,0,No Oscar
+tt2375559,movie,1: Nenokkadine,1 - Nenokkadine,2014,170.0,"Action,Thriller",7.9,48143,False,False,0,No Oscar
+tt2375605,movie,The Act of Killing,The Act of Killing,2012,117.0,"Biography,Crime,Documentary",8.2,45163,False,False,0,No Oscar
+tt2377322,movie,Deliver Us from Evil,Deliver Us from Evil,2014,118.0,"Crime,Horror,Mystery",6.2,92483,False,False,0,No Oscar
+tt2377938,movie,Special 26,Special Chabbis,2013,144.0,"Crime,Drama,History",8.0,63347,False,False,0,No Oscar
+tt2378281,movie,Instructions Not Included,No se aceptan devoluciones,2013,122.0,"Comedy,Drama",7.5,34974,False,False,0,No Oscar
+tt2379713,movie,Spectre,Spectre,2015,148.0,"Action,Adventure,Thriller",6.8,505644,True,False,1,Other Oscar winner
+tt2381111,movie,Brooklyn,Brooklyn,2015,117.0,"Drama,Romance",7.5,160435,False,False,0,No Oscar
+tt2381249,movie,Mission: Impossible - Rogue Nation,Mission: Impossible - Rogue Nation,2015,131.0,"Action,Adventure,Thriller",7.4,452487,False,False,0,No Oscar
+tt2381941,movie,Focus,Focus,2015,105.0,"Comedy,Crime,Drama",6.6,298903,False,False,0,No Oscar
+tt2382009,movie,Nymphomaniac: Vol. II,Nymphomaniac: Vol. II,2013,124.0,Drama,6.6,105191,False,False,0,No Oscar
+tt2382396,movie,Joe,Joe,2013,117.0,"Crime,Drama,Thriller",6.8,54061,False,False,0,No Oscar
+tt2387433,movie,Dark Skies,Dark Skies,2013,97.0,"Horror,Sci-Fi,Thriller",6.3,86300,False,False,0,No Oscar
+tt2387559,movie,Delivery Man,Delivery Man,2013,105.0,"Comedy,Drama",6.3,86583,False,False,0,No Oscar
+tt2388715,movie,Oculus,Oculus,2013,104.0,"Horror,Mystery,Thriller",6.6,154253,False,False,0,No Oscar
+tt2390361,movie,Enough Said,Enough Said,2013,93.0,"Comedy,Drama,Romance",7.0,70965,False,False,0,No Oscar
+tt2393845,movie,Kill Me Three Times,Kill Me Three Times,2014,90.0,"Action,Adventure,Comedy",5.8,25223,False,False,0,No Oscar
+tt2395427,movie,Avengers: Age of Ultron,Avengers: Age of Ultron,2015,141.0,"Action,Adventure,Sci-Fi",7.3,1033182,False,False,0,No Oscar
+tt2397535,movie,Predestination,Predestination,2014,97.0,"Action,Drama,Sci-Fi",7.4,344426,False,False,0,No Oscar
+tt2398231,movie,The Homesman,The Homesman,2014,122.0,"Drama,Western",6.6,39193,False,False,0,No Oscar
+tt2398249,movie,They Came Together,They Came Together,2014,83.0,"Comedy,Romance",5.7,26997,False,False,0,No Oscar
+tt2400463,movie,The Invitation,The Invitation,2015,100.0,"Drama,Horror,Mystery",6.6,132740,False,False,0,No Oscar
+tt2401807,movie,Rage,Tokarev,2014,92.0,"Action,Thriller",5.0,26650,False,False,0,No Oscar
+tt2401878,movie,Anomalisa,Anomalisa,2015,90.0,"Animation,Comedy,Drama",7.2,79456,False,False,0,No Oscar
+tt2402101,movie,Dark Places,Dark Places,2015,113.0,"Crime,Drama,Mystery",6.2,50680,False,False,0,No Oscar
+tt2402105,movie,Dom Hemingway,Dom Hemingway,2013,93.0,"Comedy,Crime,Drama",6.1,28336,False,False,0,No Oscar
+tt2402157,movie,The November Man,The November Man,2014,108.0,"Action,Adventure,Crime",6.3,74058,False,False,0,No Oscar
+tt2402927,movie,Carol,Carol,2015,118.0,"Drama,Romance",7.3,155891,False,False,0,No Oscar
+tt2403021,movie,The Green Inferno,The Green Inferno,2013,100.0,"Adventure,Horror",5.4,56327,False,False,0,No Oscar
+tt2404181,movie,Belle,Belle,2013,100.0,"Biography,Drama,Romance",7.3,35286,False,False,0,No Oscar
+tt2404311,movie,The Family,The Family,2013,111.0,"Comedy,Crime,Thriller",6.3,129641,False,False,0,No Oscar
+tt2404425,movie,Woman in Gold,Woman in Gold,2015,109.0,"Biography,Drama,History",7.3,66716,False,False,0,No Oscar
+tt2404461,movie,The Past,Le Passé,2013,130.0,"Drama,Mystery",7.7,52843,False,False,0,No Oscar
+tt2404463,movie,The Heat,The Heat,2013,117.0,"Action,Comedy,Crime",6.6,192013,False,False,0,No Oscar
+tt2424988,movie,Gabbar Is Back,Gabbar Is Back,2015,128.0,"Action,Crime,Drama",7.0,30072,False,False,0,No Oscar
+tt2428170,movie,Creep,Creep,2014,77.0,"Horror,Thriller",6.3,89488,False,False,0,No Oscar
+tt2431286,movie,Philomena,Philomena,2013,98.0,"Biography,Comedy,Drama",7.6,108103,False,False,0,No Oscar
+tt2436386,movie,Project Almanac,Project Almanac,2015,106.0,"Drama,Mystery,Sci-Fi",6.4,89902,False,False,0,No Oscar
+tt2438644,movie,Department Q: The Keeper of Lost Causes,Kvinden i buret,2013,96.0,"Crime,Drama,Mystery",7.2,36954,False,False,0,No Oscar
+tt2446042,movie,Taken 3,Taken 3,2014,108.0,"Action,Crime,Thriller",6.0,217715,False,False,0,No Oscar
+tt2446980,movie,Joy,Joy,2015,124.0,"Biography,Drama",6.6,153992,False,False,0,No Oscar
+tt2450186,movie,V/H/S/2,V/H/S/2,2013,96.0,"Horror,Thriller",6.0,49702,False,False,0,No Oscar
+tt2452042,movie,The Peanuts Movie,The Peanuts Movie,2015,88.0,"Adventure,Animation,Comedy",7.0,54494,False,False,0,No Oscar
+tt2452200,movie,Son of a Gun,Son of a Gun,2014,108.0,"Action,Crime,Drama",6.4,31427,False,False,0,No Oscar
+tt2452254,movie,Clouds of Sils Maria,Clouds of Sils Maria,2014,124.0,Drama,6.7,32854,False,False,0,No Oscar
+tt2461132,movie,Happy New Year,Happy New Year,2014,180.0,"Action,Comedy,Drama",5.1,45532,False,False,0,No Oscar
+tt2463288,movie,Walk of Shame,Walk of Shame,2014,95.0,Comedy,6.0,59837,False,False,0,No Oscar
+tt2467046,movie,Left Behind,Left Behind,2014,110.0,"Action,Fantasy,Sci-Fi",3.2,45036,False,False,0,No Oscar
+tt2471640,movie,The Mountain,Dag,2012,90.0,"Adventure,Drama,Thriller",7.5,26621,False,False,0,No Oscar
+tt2473510,movie,Paranormal Activity: The Ghost Dimension,Paranormal Activity: The Ghost Dimension,2015,88.0,"Horror,Mystery",4.6,34268,False,False,0,No Oscar
+tt2473602,movie,Get on Up,Get on Up,2014,139.0,"Biography,Drama,Music",6.9,27581,False,False,0,No Oscar
+tt2473682,movie,Paranormal Activity: The Marked Ones,Paranormal Activity: The Marked Ones,2014,84.0,"Horror,Mystery",5.1,49006,False,False,0,No Oscar
+tt2473794,movie,Mr. Turner,Mr. Turner,2014,150.0,"Biography,Drama,History",6.8,28977,False,False,0,No Oscar
+tt2479478,movie,The Ridiculous 6,The Ridiculous 6,2015,119.0,"Action,Adventure,Comedy",4.9,59870,False,False,0,No Oscar
+tt2479800,movie,Palo Alto,Palo Alto,2013,100.0,Drama,6.1,34024,False,False,0,No Oscar
+tt2488496,movie,Star Wars: Episode VII - The Force Awakens,Star Wars: Episode VII - The Force Awakens,2015,138.0,"Action,Adventure,Sci-Fi",7.7,1040113,False,False,0,No Oscar
+tt2490326,movie,Cooties,Cooties,2014,88.0,"Action,Comedy,Horror",5.7,31532,False,False,0,No Oscar
+tt2493486,movie,Last Knights,Last Knights,2015,115.0,"Action,Drama",6.2,48393,False,False,0,No Oscar
+tt2494280,movie,Stretch,Stretch,2014,94.0,"Comedy,Crime",6.5,33270,False,False,0,No Oscar
+tt2494362,movie,Bone Tomahawk,Bone Tomahawk,2015,132.0,"Drama,Horror,Western",7.1,143872,False,False,0,No Oscar
+tt2503944,movie,Burnt,Burnt,2015,101.0,"Comedy,Drama",6.6,145594,False,False,0,No Oscar
+tt2510894,movie,Hotel Transylvania 2,Hotel Transylvania 2,2015,89.0,"Adventure,Animation,Comedy",6.6,167901,False,False,0,No Oscar
+tt2515034,movie,The Gunman,The Gunman,2015,115.0,"Action,Crime,Mystery",5.8,46057,False,False,0,No Oscar
+tt2515086,movie,One Direction: This Is Us,One Direction: This Is Us,2013,92.0,"Biography,Documentary,Music",4.5,25641,False,False,0,No Oscar
+tt2528814,movie,God's Not Dead,God's Not Dead,2014,113.0,"Drama,Romance",4.6,47142,False,False,0,No Oscar
+tt2537176,movie,I Spit on Your Grave 2,I Spit on Your Grave 2,2013,106.0,"Horror,Thriller",5.7,37267,False,False,0,No Oscar
+tt2545118,movie,Blackfish,Blackfish,2013,83.0,"Documentary,Drama,Thriller",8.1,77373,False,False,0,No Oscar
+tt2554274,movie,Crimson Peak,Crimson Peak,2015,119.0,"Drama,Horror,Mystery",6.5,173065,False,False,0,No Oscar
+tt2555736,movie,The Second Best Exotic Marigold Hotel,The Second Best Exotic Marigold Hotel,2015,122.0,"Comedy,Drama,Romance",6.5,38148,False,False,0,No Oscar
+tt2556308,movie,Holiday,Holiday,2014,160.0,"Action,Crime,Thriller",7.2,32447,False,False,0,No Oscar
+tt2557490,movie,A Million Ways to Die in the West,A Million Ways to Die in the West,2014,116.0,"Comedy,Western",6.1,213282,False,False,0,No Oscar
+tt2561572,movie,Get Hard,Get Hard,2015,100.0,"Comedy,Crime,Drama",6.0,157981,False,False,0,No Oscar
+tt2562232,movie,Birdman or (The Unexpected Virtue of Ignorance),Birdman or (The Unexpected Virtue of Ignorance),2014,119.0,"Comedy,Drama",7.7,706892,True,True,4,Best Picture winner
+tt2567712,movie,Starred Up,Starred Up,2013,106.0,"Crime,Drama,Thriller",7.3,52136,False,False,0,No Oscar
+tt2574698,movie,Gunday,Gunday,2014,152.0,"Action,Crime,Drama",2.8,61636,False,False,0,No Oscar
+tt2576852,movie,The Tale of The Princess Kaguya,Kaguya-hime no monogatari,2013,137.0,"Animation,Drama,Family",8.0,63821,False,False,0,No Oscar
+tt2581244,movie,Life After Beth,Life After Beth,2014,89.0,"Comedy,Fantasy,Horror",5.7,26579,False,False,0,No Oscar
+tt2582496,movie,Me and Earl and the Dying Girl,Me and Earl and the Dying Girl,2015,105.0,"Comedy,Drama",7.7,145866,False,False,0,No Oscar
+tt2582502,movie,Fathers & Daughters,Fathers & Daughters,2015,116.0,Drama,7.0,31465,False,False,0,No Oscar
+tt2582802,movie,Whiplash,Whiplash,2014,106.0,"Drama,Music",8.5,1195637,True,False,3,Other Oscar winner
+tt2582846,movie,The Fault in Our Stars,The Fault in Our Stars,2014,126.0,"Drama,Romance",7.6,430078,False,False,0,No Oscar
+tt2591814,movie,The Garden of Words,Kotonoha no niwa,2013,46.0,"Animation,Drama,Romance",7.4,62211,False,False,0,No Oscar
+tt2608224,movie,The Butterfly's Dream,Kelebegin Rüyasi,2013,138.0,"Biography,Drama,History",7.6,27652,False,False,0,No Oscar
+tt2610768,movie,Celal and Ceren,Celal ile Ceren,2013,114.0,"Comedy,Romance",3.3,45038,False,False,0,No Oscar
+tt2614684,movie,'71,'71,2014,99.0,"Action,Crime,Drama",7.2,65617,False,False,0,No Oscar
+tt2621000,movie,Jolly LLB,Jolly LLB,2013,135.0,"Comedy,Crime,Drama",7.5,25824,False,False,0,No Oscar
+tt2625030,movie,New World,Sinsegye,2013,135.0,"Action,Crime,Drama",7.5,29526,False,False,0,No Oscar
+tt2626350,movie,Step Up All In,Step Up All In,2014,112.0,"Drama,Music,Romance",5.9,37931,False,False,0,No Oscar
+tt2631186,movie,Baahubali: The Beginning,Bãhubali: The Beginning,2015,159.0,"Action,Drama",8.0,158297,False,False,0,No Oscar
+tt2637276,movie,Ted 2,Ted 2,2015,115.0,Comedy,6.3,268656,False,False,0,No Oscar
+tt2637294,movie,Hot Tub Time Machine 2,Hot Tub Time Machine 2,2015,93.0,"Comedy,Mystery,Sci-Fi",5.0,45845,False,False,0,No Oscar
+tt2639254,movie,A Little Chaos,A Little Chaos,2014,117.0,"Drama,Romance",6.5,27201,False,False,0,No Oscar
+tt2652092,movie,The Good Lie,The Good Lie,2014,110.0,"Biography,Drama",7.4,36522,False,False,0,No Oscar
+tt2659414,movie,Miracle in Cell No. 7,7-beon-bang-ui seon-mul,2013,127.0,"Comedy,Drama",8.1,26662,False,False,0,No Oscar
+tt2669336,movie,Time Lapse,Time Lapse,2014,104.0,"Mystery,Sci-Fi,Thriller",6.5,54002,False,False,0,No Oscar
+tt2675914,movie,In Order of Disappearance,Kraftidioten,2014,116.0,"Action,Comedy,Crime",7.1,31352,False,False,0,No Oscar
+tt2679042,movie,Hitman: Agent 47,Hitman: Agent 47,2015,96.0,"Action,Adventure,Crime",5.7,102901,False,False,0,No Oscar
+tt2692250,movie,Night at the Museum: Secret of the Tomb,Night at the Museum: Secret of the Tomb,2014,98.0,"Adventure,Comedy,Family",6.2,153691,False,False,0,No Oscar
+tt2692904,movie,Locke,Locke,2013,85.0,Drama,7.1,171813,False,False,0,No Oscar
+tt2713180,movie,Fury,Fury,2014,134.0,"Action,Drama,War",7.6,624416,False,False,0,No Oscar
+tt2717822,movie,Blackhat,Blackhat,2015,133.0,"Action,Crime,Thriller",5.5,68275,False,False,0,No Oscar
+tt2717860,movie,The Riot Club,The Riot Club,2014,107.0,"Drama,Thriller",6.0,25312,False,False,0,No Oscar
+tt2718492,movie,Ida,Ida,2013,82.0,Drama,7.4,63924,True,False,1,Other Oscar winner
+tt2719848,movie,Everest,Everest,2015,121.0,"Adventure,Biography,Drama",7.1,250948,False,False,0,No Oscar
+tt2720680,movie,The Salvation,The Salvation,2014,92.0,"Action,Drama,Thriller",6.7,47179,False,False,0,No Oscar
+tt2725962,movie,What We Did on Our Holiday,What We Did on Our Holiday,2014,95.0,"Comedy,Drama",6.9,26528,False,False,0,No Oscar
+tt2726560,movie,The Longest Ride,The Longest Ride,2015,123.0,"Drama,Romance",7.0,96157,False,False,0,No Oscar
+tt2737050,movie,"Two Days, One Night","Deux jours, une nuit",2014,95.0,Drama,7.3,52688,False,False,0,No Oscar
+tt2752200,movie,Young & Beautiful,Jeune et jolie,2013,95.0,"Drama,Romance",6.7,41537,False,False,0,No Oscar
+tt2752772,movie,Sinister 2,Sinister 2,2015,97.0,"Horror,Mystery,Thriller",5.3,69548,False,False,0,No Oscar
+tt2756032,movie,The One I Love,The One I Love,2014,91.0,"Comedy,Drama,Fantasy",7.0,48660,False,False,0,No Oscar
+tt2758880,movie,Winter Sleep,Kis Uykusu,2014,196.0,Drama,8.0,60247,False,False,0,No Oscar
+tt2771372,movie,Veronica Mars,Veronica Mars,2014,107.0,"Crime,Drama,Mystery",6.7,57482,False,False,0,No Oscar
+tt2784678,movie,Top Five,Top Five,2014,102.0,"Comedy,Romance",6.4,28537,False,False,0,No Oscar
+tt2785032,movie,The Little Death,The Little Death,2014,96.0,"Comedy,Drama,Romance",7.0,28883,False,False,0,No Oscar
+tt2788710,movie,The Interview,The Interview,2014,112.0,"Action,Adventure,Comedy",6.5,381506,False,False,0,No Oscar
+tt2799166,movie,The Pyramid,The Pyramid,2014,89.0,"Adventure,Horror,Mystery",4.7,29701,False,False,0,No Oscar
+tt2800240,movie,Serial Bad Weddings,Qu'est-ce qu'on a fait au bon Dieu?,2014,97.0,Comedy,7.0,49157,False,False,0,No Oscar
+tt2802144,movie,Kingsman: The Secret Service,Kingsman: The Secret Service,2014,129.0,"Action,Adventure,Comedy",7.7,788263,False,False,0,No Oscar
+tt2802154,movie,Leviathan,Leviathan,2014,140.0,"Crime,Drama",7.6,61088,False,False,0,No Oscar
+tt2820852,movie,Furious 7,Fast & Furious 7,2015,137.0,"Action,Adventure,Thriller",7.1,447418,False,False,0,No Oscar
+tt2828996,movie,A Haunted House 2,A Haunted House 2,2014,86.0,"Comedy,Fantasy,Horror",4.8,27050,False,False,0,No Oscar
+tt2832470,movie,Dead Snow 2: Red vs. Dead,Død snø 2,2014,100.0,"Action,Comedy,Horror",6.8,28999,False,False,0,No Oscar
+tt2848292,movie,Pitch Perfect 2,Pitch Perfect 2,2015,115.0,"Comedy,Music",6.4,182713,False,False,0,No Oscar
+tt2855648,movie,Madras Cafe,Madras Cafe,2013,130.0,"Action,Drama,Thriller",7.6,26881,False,False,0,No Oscar
+tt2866360,movie,Coherence,Coherence,2013,89.0,"Mystery,Sci-Fi,Thriller",7.1,182018,False,False,0,No Oscar
+tt2870612,movie,"As Above, So Below","As Above, So Below",2014,93.0,"Adventure,Horror,Mystery",6.3,135734,False,False,0,No Oscar
+tt2870648,movie,Amy,Amy,2015,128.0,"Biography,Documentary,Music",7.8,58419,True,False,1,Other Oscar winner
+tt2870708,movie,Wish I Was Here,Wish I Was Here,2014,106.0,"Comedy,Drama",6.6,39984,False,False,0,No Oscar
+tt2870756,movie,Magic in the Moonlight,Magic in the Moonlight,2014,97.0,"Comedy,Drama,Romance",6.5,74236,False,False,0,No Oscar
+tt2872462,movie,Mistress America,Mistress America,2015,84.0,"Comedy,Drama",6.7,29886,False,False,0,No Oscar
+tt2872718,movie,Nightcrawler,Nightcrawler,2014,117.0,"Crime,Drama,Thriller",7.8,688522,False,False,0,No Oscar
+tt2872732,movie,Lucy,Lucy,2014,89.0,"Action,Sci-Fi,Thriller",6.4,588758,False,False,0,No Oscar
+tt2872750,movie,Shaun the Sheep Movie,Shaun the Sheep Movie,2015,85.0,"Adventure,Animation,Comedy",7.3,47970,False,False,0,No Oscar
+tt2882328,movie,Ugly,Ugly,2013,128.0,"Crime,Drama,Mystery",7.9,25833,False,False,0,No Oscar
+tt2883512,movie,Chef,Chef,2014,114.0,"Adventure,Comedy,Drama",7.3,255603,False,False,0,No Oscar
+tt2884018,movie,Macbeth,Macbeth,2015,113.0,"Drama,History,War",6.6,62352,False,False,0,No Oscar
+tt2884206,movie,I Origins,I Origins,2014,106.0,"Drama,Mystery,Romance",7.3,143392,False,False,0,No Oscar
+tt2888046,movie,Ip Man 3,Yip Man 3,2015,105.0,"Action,Biography,Crime",7.0,65898,False,False,0,No Oscar
+tt2891174,movie,99 Homes,99 Homes,2014,112.0,"Crime,Drama",7.1,42286,False,False,0,No Oscar
+tt2905838,movie,Bang Bang,Bang Bang!,2014,153.0,"Action,Adventure,Comedy",5.7,28536,False,False,0,No Oscar
+tt2908446,movie,The Divergent Series: Insurgent,The Divergent Series: Insurgent,2015,119.0,"Action,Adventure,Romance",6.2,276022,False,False,0,No Oscar
+tt2910274,movie,Obvious Child,Obvious Child,2014,84.0,"Comedy,Drama,Romance",6.7,27359,False,False,0,No Oscar
+tt2910814,movie,The Signal,The Signal,2014,97.0,"Drama,Mystery,Sci-Fi",6.0,73963,False,False,0,No Oscar
+tt2910904,movie,The Dressmaker,The Dressmaker,2015,119.0,"Comedy,Drama",7.0,71895,False,False,0,No Oscar
+tt2911666,movie,John Wick,John Wick,2014,101.0,"Action,Crime,Thriller",7.5,847463,False,False,0,No Oscar
+tt2918436,movie,The Lazarus Effect,The Lazarus Effect,2015,83.0,"Horror,Mystery,Sci-Fi",5.2,49498,False,False,0,No Oscar
+tt2935476,movie,Far from the Madding Crowd,Far from the Madding Crowd,2015,119.0,"Drama,Romance",7.1,58423,False,False,0,No Oscar
+tt2937898,movie,A Most Violent Year,A Most Violent Year,2014,125.0,"Crime,Drama,Thriller",6.9,82835,False,False,0,No Oscar
+tt2938956,movie,The Transporter Refueled,The Transporter Refueled,2015,96.0,"Action,Thriller",5.2,48222,False,False,0,No Oscar
+tt2944198,movie,Backcountry,Backcountry,2014,92.0,"Adventure,Drama,Horror",6.0,27829,False,False,0,No Oscar
+tt2965466,movie,Last Shift,Last Shift,2014,88.0,"Horror,Mystery",5.8,28933,False,False,0,No Oscar
+tt2967224,movie,Hot Pursuit,Hot Pursuit,2015,87.0,"Action,Comedy,Crime",5.2,58928,False,False,0,No Oscar
+tt2974918,movie,Alvin and the Chipmunks: The Road Chip,Alvin and the Chipmunks: The Road Chip,2015,92.0,"Adventure,Comedy,Family",5.0,26789,False,False,0,No Oscar
+tt2975578,movie,The Purge: Anarchy,The Purge: Anarchy,2014,103.0,"Action,Horror,Sci-Fi",6.4,176628,False,False,0,No Oscar
+tt2980516,movie,The Theory of Everything,The Theory of Everything,2014,123.0,"Biography,Drama,Romance",7.7,512465,True,False,1,Other Oscar winner
+tt2980592,movie,The Guest,The Guest,2014,100.0,"Action,Horror,Mystery",6.7,116914,False,False,0,No Oscar
+tt2980648,movie,The Hundred-Foot Journey,The Hundred-Foot Journey,2014,122.0,"Comedy,Drama",7.3,92418,False,False,0,No Oscar
+tt2980794,movie,Highway,Highway,2014,133.0,"Crime,Drama,Romance",7.6,33374,False,False,0,No Oscar
+tt2987732,movie,Suck Me Shakespeer,Fack ju Göhte,2013,119.0,Comedy,6.9,35519,False,False,0,No Oscar
+tt2991224,movie,Tangerines,Mandariinid,2013,87.0,"Drama,War",8.1,52313,False,False,0,No Oscar
+tt2994190,movie,Camp X-Ray,Camp X-Ray,2014,117.0,"Drama,War",6.8,44744,False,False,0,No Oscar
+tt3007512,movie,The Water Diviner,The Water Diviner,2014,111.0,"Drama,History,War",7.0,82428,False,False,0,No Oscar
+tt3011894,movie,Wild Tales,Relatos salvajes,2014,122.0,"Comedy,Drama,Thriller",8.1,243524,False,False,0,No Oscar
+tt3042408,movie,Who Am I,Who Am I - Kein System ist sicher,2014,102.0,"Crime,Drama,Mystery",7.4,68016,False,False,0,No Oscar
+tt3045616,movie,Mortdecai,Mortdecai,2015,107.0,"Action,Adventure,Comedy",5.5,80890,False,False,0,No Oscar
+tt3063516,movie,Jackass Presents: Bad Grandpa,Bad Grandpa,2013,92.0,Comedy,6.5,101765,False,False,0,No Oscar
+tt3064298,movie,Man Up,Man Up,2015,88.0,"Comedy,Drama,Romance",6.8,60578,False,False,0,No Oscar
+tt3072482,movie,Hardcore Henry,Hardcore Henry,2015,96.0,"Action,Adventure,Sci-Fi",6.7,110461,False,False,0,No Oscar
+tt3076658,movie,Creed,Creed,2015,133.0,"Action,Drama,Sport",7.6,342826,False,False,0,No Oscar
+tt3077214,movie,Suffragette,Suffragette,2015,106.0,"Drama,History",6.9,46909,False,False,0,No Oscar
+tt3079380,movie,Spy,Spy,2015,120.0,"Action,Comedy",7.0,277865,False,False,0,No Oscar
+tt3086442,movie,Goodnight Mommy,"Ich seh, Ich seh",2014,99.0,"Horror,Mystery,Thriller",6.7,65381,False,False,0,No Oscar
+tt3097204,movie,The Inbetweeners 2,The Inbetweeners 2,2014,96.0,Comedy,6.4,49956,False,False,0,No Oscar
+tt3099498,movie,Tusk,Tusk,2014,102.0,"Comedy,Horror",5.4,75981,False,False,0,No Oscar
+tt3118452,movie,Circle,Circle,2015,87.0,"Drama,Horror,Mystery",6.0,73647,False,False,0,No Oscar
+tt3140100,movie,Department Q: The Absent One,Fasandræberne,2014,119.0,"Crime,Drama,Mystery",7.1,29434,False,False,0,No Oscar
+tt3148502,movie,Tamasha,Tamasha,2015,139.0,"Comedy,Drama,Romance",7.4,37485,False,False,0,No Oscar
+tt3149038,movie,A Brilliant Young Mind,X+Y,2014,111.0,"Drama,Romance",7.1,31559,False,False,0,No Oscar
+tt3152624,movie,Trainwreck,Trainwreck,2015,125.0,"Comedy,Drama,Romance",6.2,148186,False,False,0,No Oscar
+tt3165612,movie,Sleeping with Other People,Sleeping with Other People,2015,101.0,"Comedy,Drama,Romance",6.5,52486,False,False,0,No Oscar
+tt3168230,movie,Mr. Holmes,Mr. Holmes,2015,104.0,"Crime,Drama,Family",6.8,70795,False,False,0,No Oscar
+tt3169706,movie,Pride,Pride,2014,119.0,"Biography,Comedy,Drama",7.8,66146,False,False,0,No Oscar
+tt3170832,movie,Room,Room,2015,118.0,"Drama,Thriller",8.1,487417,True,False,1,Other Oscar winner
+tt3172532,movie,The Diary of a Teenage Girl,The Diary of a Teenage Girl,2015,102.0,"Comedy,Drama,Romance",6.8,35935,False,False,0,No Oscar
+tt3175038,movie,The Villain,Ek Villain,2014,129.0,"Action,Crime,Drama",6.6,25843,False,False,0,No Oscar
+tt3177316,movie,Honeymoon,Honeymoon,2014,87.0,"Drama,Fantasy,Horror",5.7,28907,False,False,0,No Oscar
+tt3179568,movie,"Men, Women & Children","Men, Women & Children",2014,119.0,"Comedy,Drama",6.6,35350,False,False,0,No Oscar
+tt3181822,movie,The Boy Next Door,The Boy Next Door,2015,91.0,"Mystery,Thriller",4.7,49056,False,False,0,No Oscar
+tt3195644,movie,Insidious: Chapter 3,Insidious: Chapter 3,2015,97.0,"Horror,Mystery,Thriller",6.1,133161,False,False,0,No Oscar
+tt3203606,movie,Trumbo,Trumbo,2015,124.0,"Biography,Drama",7.4,88322,False,False,0,No Oscar
+tt3203616,movie,The Cobbler,The Cobbler,2014,99.0,"Comedy,Drama,Fantasy",5.9,66251,False,False,0,No Oscar
+tt3205376,movie,Slow West,Slow West,2015,84.0,"Adventure,Drama,Romance",6.9,50802,False,False,0,No Oscar
+tt3235888,movie,It Follows,It Follows,2014,100.0,"Horror,Mystery,Thriller",6.8,308727,False,False,0,No Oscar
+tt3247714,movie,Survivor,Survivor,2015,96.0,"Action,Crime,Thriller",5.7,38168,False,False,0,No Oscar
+tt3253930,movie,Marshland,La isla mínima,2014,105.0,"Crime,Mystery,Thriller",7.2,39862,False,False,0,No Oscar
+tt3276924,movie,Heist,Heist,2015,93.0,"Action,Crime,Drama",6.1,34910,False,False,0,No Oscar
+tt3278330,movie,Tale of Tales,Il racconto dei racconti - Tale of Tales,2015,134.0,"Drama,Fantasy,Horror",6.4,34043,False,False,0,No Oscar
+tt3286052,movie,The Blackcoat's Daughter,February,2015,93.0,"Horror,Mystery,Thriller",5.9,33508,False,False,0,No Oscar
+tt3289728,movie,Equals,Equals,2015,101.0,"Drama,Romance,Sci-Fi",6.0,34788,False,False,0,No Oscar
+tt3297330,movie,Good Kill,Good Kill,2014,102.0,"Drama,Thriller,War",6.4,26139,False,False,0,No Oscar
+tt3302820,movie,Cowspiracy: The Sustainability Secret,Cowspiracy: The Sustainability Secret,2014,90.0,Documentary,8.1,27558,False,False,0,No Oscar
+tt3312830,movie,Youth,Youth,2015,124.0,"Comedy,Drama,Music",7.3,89992,False,False,0,No Oscar
+tt3316948,movie,American Ultra,American Ultra,2015,96.0,"Action,Comedy,Sci-Fi",6.1,101658,False,False,0,No Oscar
+tt3316960,movie,Still Alice,Still Alice,2014,101.0,Drama,7.5,152469,True,False,1,Other Oscar winner
+tt3319920,movie,Regression,Regression,2015,106.0,"Crime,Drama,Mystery",5.6,45608,False,False,0,No Oscar
+tt3321300,movie,MI-5,Spooks: The Greater Good,2015,104.0,"Action,Drama,Thriller",6.2,25030,False,False,0,No Oscar
+tt3322364,movie,Concussion,Concussion,2015,123.0,"Biography,Drama,Sport",7.1,106316,False,False,0,No Oscar
+tt3322420,movie,Queen,Queen,2013,146.0,"Adventure,Comedy,Drama",8.1,72084,False,False,0,No Oscar
+tt3322940,movie,Annabelle,Annabelle,2014,99.0,"Horror,Mystery,Thriller",5.5,201628,False,False,0,No Oscar
+tt3332064,movie,Pan,Pan,2015,111.0,"Action,Adventure,Comedy",5.7,70491,False,False,0,No Oscar
+tt3347976,movie,Dügün Dernek,Dügün Dernek,2013,106.0,Comedy,6.9,25805,False,False,0,No Oscar
+tt3369806,movie,Max,Max,2015,111.0,"Adventure,Drama,Family",6.6,31756,False,False,0,No Oscar
+tt3387648,movie,The Taking of Deborah Logan,The Taking,2014,90.0,"Fantasy,Horror,Mystery",6.0,52662,False,False,0,No Oscar
+tt3390572,movie,Haider,Haider,2014,160.0,"Action,Crime,Drama",8.0,61981,False,False,0,No Oscar
+tt3395184,movie,Spring,Spring,2014,109.0,"Drama,Horror,Romance",6.7,34686,False,False,0,No Oscar
+tt3397884,movie,Sicario,Sicario,2015,121.0,"Action,Crime,Drama",7.7,556161,False,False,0,No Oscar
+tt3398268,movie,When Marnie Was There,Omoide no Mânî,2014,103.0,"Animation,Drama,Family",7.6,56957,False,False,0,No Oscar
+tt3416742,movie,What We Do in the Shadows,What We Do in the Shadows,2014,86.0,"Comedy,Horror,Thriller",7.6,217333,False,False,0,No Oscar
+tt3416744,movie,The End of the Tour,The End of the Tour,2015,106.0,"Biography,Drama",7.2,35296,False,False,0,No Oscar
+tt3417422,movie,Drishyam,Drishyam,2013,160.0,"Crime,Drama,Mystery",8.4,50292,False,False,0,No Oscar
+tt3442006,movie,Cake,Cake,2014,102.0,Drama,6.4,40539,False,False,0,No Oscar
+tt3447364,movie,Detective Byomkesh Bakshy!,Detective Byomkesh Bakshy!,2015,139.0,"Crime,Drama,Mystery",7.6,26008,False,False,0,No Oscar
+tt3450650,movie,Paul Blart: Mall Cop 2,Paul Blart: Mall Cop 2,2015,94.0,"Action,Comedy,Crime",4.5,45907,False,False,0,No Oscar
+tt3460252,movie,The Hateful Eight,The Hateful Eight,2015,168.0,"Crime,Drama,Mystery",7.8,736457,True,False,1,Other Oscar winner
+tt3461252,movie,The Blue Elephant,The Blue Elephant,2014,170.0,"Crime,Drama,Horror",8.0,31476,False,False,0,No Oscar
+tt3464902,movie,The Lobster,The Lobster,2015,119.0,"Drama,Romance,Sci-Fi",7.1,340677,False,False,0,No Oscar
+tt3488710,movie,The Walk,The Walk,2015,123.0,"Adventure,Biography,Drama",7.3,142937,False,False,0,No Oscar
+tt3504048,movie,Housebound,Housebound,2014,107.0,"Comedy,Horror,Mystery",6.7,40592,False,False,0,No Oscar
+tt3530002,movie,The Night Before,The Night Before,2015,101.0,"Comedy,Fantasy",6.4,91410,False,False,0,No Oscar
+tt3544082,movie,45 Years,45 Years,2015,95.0,"Drama,Romance",7.1,37028,False,False,0,No Oscar
+tt3547740,movie,The Bélier Family,La famille Bélier,2014,106.0,"Comedy,Drama,Music",7.3,31808,False,False,0,No Oscar
+tt3567288,movie,The Visit,The Visit,2015,94.0,"Horror,Mystery,Thriller",6.3,181281,False,False,0,No Oscar
+tt3569230,movie,Legend,Legend,2015,132.0,"Biography,Crime,Drama",6.9,228944,False,False,0,No Oscar
+tt3595298,movie,Prem Ratan Dhan Payo,Prem Ratan Dhan Payo,2015,164.0,"Drama,Musical,Romance",4.5,26474,False,False,0,No Oscar
+tt3605418,movie,Knock Knock,Knock Knock,2015,99.0,"Crime,Thriller",4.9,118149,False,False,0,No Oscar
+tt3612616,movie,Mommy,Mommy,2014,139.0,Drama,8.0,66515,False,False,0,No Oscar
+tt3616916,movie,The Wave,Bølgen,2015,105.0,"Action,Drama,Thriller",6.6,47420,False,False,0,No Oscar
+tt3622592,movie,Paper Towns,Paper Towns,2015,109.0,"Adventure,Comedy,Drama",6.2,112829,False,False,0,No Oscar
+tt3623726,movie,Ricki and the Flash,Ricki and the Flash,2015,101.0,"Comedy,Drama,Music",6.0,26212,False,False,0,No Oscar
+tt3655326,movie,Life Is a Dream,Life Is a Dream,2014,81.0,"Documentary,Drama,Family",4.3,31072,False,False,0,No Oscar
+tt3659388,movie,The Martian,The Martian,2015,144.0,"Adventure,Drama,Sci-Fi",8.0,1038237,False,False,0,No Oscar
+tt3668162,movie,Bangalore Days,Bangalore Days,2014,171.0,"Comedy,Drama,Musical",8.3,29177,False,False,0,No Oscar
+tt3672742,movie,Turbo Kid,Turbo Kid,2015,93.0,"Action,Adventure,Comedy",6.7,31494,False,False,0,No Oscar
+tt3674140,movie,The Salt of the Earth,The Salt of the Earth,2014,110.0,"Biography,Documentary,History",8.4,25667,False,False,0,No Oscar
+tt3678782,movie,Badlapur,Badlapur,2015,134.0,"Crime,Drama,Thriller",7.4,29356,False,False,0,No Oscar
+tt3682448,movie,Bridge of Spies,Bridge of Spies,2015,142.0,"Drama,History,Thriller",7.6,348889,True,False,1,Other Oscar winner
+tt3698408,movie,Coming Soon,Pek Yakinda,2014,134.0,"Comedy,Drama,Romance",7.3,38161,False,False,0,No Oscar
+tt3704050,movie,Remember,Remember,2015,94.0,"Drama,Mystery,Thriller",7.5,30357,False,False,0,No Oscar
+tt3713166,movie,Unfriended,Unfriended,2014,83.0,"Drama,Horror,Mystery",5.6,89107,False,False,0,No Oscar
+tt3715320,movie,Irrational Man,Irrational Man,2015,95.0,"Comedy,Crime,Drama",6.6,71333,False,False,0,No Oscar
+tt3722070,movie,The Lady in the Van,The Lady in the Van,2015,104.0,"Biography,Comedy,Drama",6.7,35242,False,False,0,No Oscar
+tt3735246,movie,Bajirao Mastani,Bajirao Mastani,2015,158.0,"Action,Drama,History",7.3,43397,False,False,0,No Oscar
+tt3767372,movie,Piku,Piku,2015,123.0,"Comedy,Drama",7.6,37643,False,False,0,No Oscar
+tt3774694,movie,Love,Love,2015,135.0,"Drama,Romance",6.1,75329,False,False,0,No Oscar
+tt3787590,movie,We Are Your Friends,We Are Your Friends,2015,96.0,"Drama,Music,Romance",6.2,43153,False,False,0,No Oscar
+tt3792960,movie,The Brand New Testament,Le tout nouveau testament,2015,114.0,"Comedy,Drama,Fantasy",7.1,37534,False,False,0,No Oscar
+tt3801314,movie,Kaththi,Kaththi,2014,166.0,"Action,Drama",8.1,33630,False,False,0,No Oscar
+tt3808342,movie,Son of Saul,Saul fia,2015,107.0,"Drama,War",7.4,55107,True,False,1,Other Oscar winner
+tt3813310,movie,Cop Car,Cop Car,2015,88.0,"Crime,Thriller",6.3,37054,False,False,0,No Oscar
+tt3819668,movie,Dragon Ball Z: Resurrection 'F',Doragon Bôru Zetto Fukkatsu no 'Efu',2015,94.0,"Action,Adventure,Animation",7.1,26351,False,False,0,No Oscar
+tt3824458,movie,Tangerine,Tangerine,2015,88.0,"Comedy,Crime,Drama",7.1,43958,False,False,0,No Oscar
+tt3841424,movie,Land of Mine,Under sandet,2015,100.0,"Drama,History,War",7.8,50197,False,False,0,No Oscar
+tt3848892,movie,Baby,Baby,2015,159.0,"Action,Thriller",7.9,63908,False,False,0,No Oscar
+tt3850214,movie,Dope,Dope,2015,103.0,"Adventure,Comedy,Crime",7.2,92553,False,False,0,No Oscar
+tt3850590,movie,Krampus,Krampus,2015,98.0,"Comedy,Fantasy,Horror",6.2,96454,False,False,0,No Oscar
+tt3863552,movie,Bajrangi Bhaijaan,Bajrangi Bhaijaan,2015,163.0,"Adventure,Comedy,Drama",8.1,114985,False,False,0,No Oscar
+tt3966404,movie,Mustang,Mustang,2015,97.0,Drama,7.6,43612,False,False,0,No Oscar
+tt4005402,movie,Colonia,Colonia,2015,110.0,"Biography,Drama,History",7.0,60401,False,False,0,No Oscar
+tt4044364,movie,Citizenfour,Citizenfour,2014,114.0,"Biography,Documentary",8.0,60580,True,False,1,Other Oscar winner
+tt4046784,movie,Maze Runner: The Scorch Trials,Maze Runner: The Scorch Trials,2015,131.0,"Action,Adventure,Sci-Fi",6.3,315910,False,False,0,No Oscar
+tt4062536,movie,Green Room,Green Room,2015,95.0,"Horror,Thriller",6.9,157550,False,False,0,No Oscar
+tt4080728,movie,A Man Called Ove,En man som heter Ove,2015,116.0,"Comedy,Drama,Romance",7.7,76255,False,False,0,No Oscar
+tt4176826,movie,Look Who's Back,Er ist wieder da,2015,116.0,"Comedy,Drama,Fantasy",7.0,54889,False,False,0,No Oscar
+tt4178092,movie,The Gift,The Gift,2015,108.0,"Drama,Mystery,Thriller",7.0,189539,False,False,0,No Oscar
+tt4226388,movie,Victoria,Victoria,2015,138.0,"Crime,Drama,Romance",7.5,68403,False,False,0,No Oscar
+tt4229236,movie,Cobain: Montage of Heck,Cobain: Montage of Heck,2015,132.0,"Biography,Documentary,Music",7.5,33688,False,False,0,No Oscar
+tt4257858,movie,Going Clear: Scientology & the Prison of Belief,Going Clear: Scientology and the Prison of Belief,2015,119.0,Documentary,8.0,42888,False,False,0,No Oscar
+tt4263482,movie,The Witch,The VVitch: A New-England Folktale,2015,92.0,"Drama,Fantasy,Horror",7.0,365205,False,False,0,No Oscar
+tt4267026,movie,Hell House LLC,Hell House LLC,2015,93.0,"Horror,Mystery",6.4,38916,False,False,0,No Oscar
+tt4272866,movie,The Boy and the Beast,Bakemono no ko,2015,119.0,"Action,Adventure,Animation",7.6,30689,False,False,0,No Oscar
+tt4285496,movie,Embrace of the Serpent,El abrazo de la serpiente,2015,125.0,"Adventure,Biography,Drama",7.8,26246,False,False,0,No Oscar
+tt4430212,movie,Drishyam,Drishyam,2015,163.0,"Crime,Drama,Mystery",8.2,113146,False,False,0,No Oscar
+tt4458206,movie,Code Name: K.O.Z.,Kod Adi K.O.Z.,2015,114.0,"Action,Crime,Mystery",1.7,27580,False,False,0,No Oscar
+tt4535650,movie,Dilwale,Dilwale,2015,158.0,"Action,Comedy,Drama",5.1,42918,False,False,0,No Oscar
+tt4573394,movie,Endless Corridor,Endless Corridor,2014,52.0,"Documentary,History",8.0,42293,False,False,0,No Oscar
+tt4635372,movie,Masaan,Masaan,2015,109.0,Drama,8.1,36456,False,False,0,No Oscar
+tt4679210,movie,Premam,Premam,2015,156.0,"Comedy,Drama,Musical",8.3,29483,False,False,0,No Oscar
+tt4897822,movie,Where to Invade Next,Where to Invade Next,2015,120.0,"Comedy,Documentary",7.5,26668,False,False,0,No Oscar
+tt4934950,movie,Talvar,Talvar,2015,132.0,"Crime,Drama,Mystery",8.1,44356,False,False,0,No Oscar

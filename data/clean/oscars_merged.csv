@@ -1,0 +1,88 @@
+awards,best_picture,nominations,title,year,win_rate,tconst,title_type,imdb_title,imdb_original_title,imdb_year,runtime_min,genres,imdb_rating,imdb_votes
+4,True,12,The King's Speech,2010,0.3333333333333333,tt1504320,movie,The King's Speech,The King's Speech,2010,119.0,"Biography,Drama,History",8.0,739291
+4,False,8,Inception,2010,0.5,tt1375666,movie,Inception,Inception,2010,148.0,"Adventure,Sci-Fi,Thriller",8.8,2894617
+3,False,8,The Social Network,2010,0.375,tt1285016,movie,The Social Network,The Social Network,2010,120.0,"Biography,Drama",7.8,836182
+2,False,7,The Fighter,2010,0.2857142857142857,tt0964517,movie,The Fighter,The Fighter,2010,116.0,"Action,Biography,Drama",7.8,413063
+2,False,5,Toy Story 3,2010,0.4,tt0435761,movie,Toy Story 3,Toy Story 3,2010,103.0,"Adventure,Animation,Comedy",8.3,997996
+2,False,3,Alice in Wonderland,2010,0.6666666666666666,tt1014759,movie,Alice in Wonderland,Alice in Wonderland,2010,108.0,"Adventure,Family,Fantasy",6.4,475347
+1,False,5,Black Swan,2010,0.2,tt0947798,movie,Black Swan,Black Swan,2010,108.0,"Drama,Thriller",8.0,902851
+1,False,1,In a Better World,2010,1.0,tt1340107,movie,In a Better World,Hævnen,2010,118.0,"Drama,Romance",7.6,43377
+1,False,1,The Lost Thing,2010,1.0,tt1669698,short,The Lost Thing,The Lost Thing,2010,15.0,"Animation,Drama,Fantasy",7.3,3927
+1,False,1,God of Love,2010,1.0,tt1631323,short,God of Love,God of Love,2010,18.0,"Comedy,Fantasy,Romance",7.5,2086
+1,False,1,The Wolfman,2010,1.0,tt0780653,movie,The Wolfman,The Wolfman,2010,103.0,"Drama,Fantasy,Horror",5.9,119962
+1,False,1,Strangers No More,2010,1.0,tt1754549,short,Strangers No More,Strangers No More,2010,40.0,"Documentary,Short",7.3,233
+1,False,1,Inside Job,2010,1.0,tt1645089,movie,Inside Job,Inside Job,2010,109.0,"Crime,Documentary",8.2,83202
+5,True,10,The Artist,2011,0.5,tt1655442,movie,The Artist,The Artist,2011,100.0,"Comedy,Drama,Romance",7.8,257086
+5,False,11,Hugo,2011,0.45454545454545453,tt0970179,movie,Hugo,Hugo,2011,126.0,"Adventure,Drama,Family",7.5,352657
+2,False,2,The Iron Lady,2011,1.0,tt1007029,movie,The Iron Lady,The Iron Lady,2011,105.0,"Biography,Drama",6.4,117804
+1,False,5,The Descendants,2011,0.2,tt1033575,movie,The Descendants,The Descendants,2011,115.0,"Comedy,Drama",7.3,261529
+1,False,5,The Girl with the Dragon Tattoo,2011,0.2,tt1568346,movie,The Girl with the Dragon Tattoo,The Girl with the Dragon Tattoo,2011,158.0,"Crime,Drama,Mystery",7.8,537475
+1,False,4,Midnight in Paris,2011,0.25,tt1605783,movie,Midnight in Paris,Midnight in Paris,2011,94.0,"Comedy,Fantasy,Romance",7.6,475990
+1,False,4,The Help,2011,0.25,tt1454029,movie,The Help,The Help,2011,146.0,Drama,8.1,535682
+1,False,2,A Separation,2011,0.5,tt1832382,movie,A Separation,Jodaeiye Nader az Simin,2011,123.0,Drama,8.3,282024
+1,False,1,The Fantastic Flying Books of Mr. Morris Lessmore,2011,1.0,tt1778342,short,The Fantastic Flying Books of Mr. Morris Lessmore,The Fantastic Flying Books of Mr. Morris Lessmore,2011,15.0,"Adventure,Animation,Drama",7.8,5975
+1,False,1,The Shore,2011,1.0,tt2201259,short,The Shore,The Shore,2011,29.0,"Comedy,Drama,Short",6.8,1126
+1,False,1,Undefeated,2011,1.0,tt1860355,movie,Undefeated,Undefeated,2011,113.0,"Documentary,Sport",7.7,7576
+1,False,1,The Muppets,2011,1.0,tt1204342,movie,The Muppets,The Muppets,2011,103.0,"Adventure,Comedy,Family",7.1,102012
+1,False,1,Saving Face,2011,1.0,tt2140371,short,Saving Face,Saving Face,2012,40.0,"Documentary,Drama,Short",8.0,1610
+1,False,1,Beginners,2011,1.0,tt1532503,movie,Beginners,Beginners,2010,105.0,"Comedy,Drama,Romance",7.2,98190
+1,False,1,Rango,2011,1.0,tt1192628,movie,Rango,Rango,2011,107.0,"Action,Adventure,Animation",7.3,326790
+3,True,7,Argo,2012,0.42857142857142855,tt1024648,movie,Argo,Argo,2012,120.0,"Biography,Drama,History",7.7,676755
+4,False,11,Life of Pi,2012,0.36363636363636365,tt0454876,movie,Life of Pi,Life of Pi,2012,127.0,"Adventure,Drama,Family",7.9,708966
+3,False,8,Les Misérables,2012,0.375,tt1707386,movie,Les Misérables,Les Misérables,2012,158.0,"Drama,Musical,Romance",7.5,366539
+2,False,12,Lincoln,2012,0.16666666666666666,tt0443272,movie,Lincoln,Lincoln,2012,150.0,"Biography,Drama,History",7.3,288391
+2,False,5,Django Unchained,2012,0.4,tt1853728,movie,Django Unchained,Django Unchained,2012,165.0,"Drama,Western",8.5,1929490
+2,False,5,Skyfall,2012,0.4,tt1074638,movie,Skyfall,Skyfall,2012,143.0,"Action,Adventure,Thriller",7.8,785901
+1,False,8,Silver Linings Playbook,2012,0.125,tt1045658,movie,Silver Linings Playbook,Silver Linings Playbook,2012,122.0,"Comedy,Drama,Romance",7.7,781390
+1,False,5,Zero Dark Thirty,2012,0.2,tt1790885,movie,Zero Dark Thirty,Zero Dark Thirty,2012,157.0,"Drama,History,Thriller",7.4,347027
+1,False,5,Amour,2012,0.2,tt1602620,movie,Amour,Amour,2012,127.0,Drama,7.9,111793
+1,False,4,Anna Karenina,2012,0.25,tt1781769,movie,Anna Karenina,Anna Karenina,2012,129.0,"Drama,Romance",6.6,113708
+1,False,1,Paperman,2012,1.0,tt2388725,short,Paperman,Paperman,2012,7.0,"Animation,Comedy,Family",8.2,37363
+1,False,1,Brave,2012,1.0,tt1217209,movie,Brave,Brave,2012,93.0,"Action,Adventure,Animation",7.1,488682
+1,False,1,Searching for Sugar Man,2012,1.0,tt2125608,movie,Searching for Sugar Man,Searching for Sugar Man,2012,86.0,"Biography,Documentary,Music",8.2,77263
+1,False,1,Inocente,2012,1.0,tt2123210,short,Inocente,Inocente,2012,40.0,"Biography,Documentary,Drama",7.2,384
+1,False,1,Curfew,2012,1.0,tt2088735,short,Curfew,Curfew,2012,19.0,"Drama,Short",7.8,7458
+3,True,9,12 Years a Slave,2013,0.3333333333333333,tt2024544,movie,12 Years a Slave,12 Years a Slave,2013,134.0,"Biography,Drama,History",8.1,799095
+7,False,10,Gravity,2013,0.7,tt1454468,movie,Gravity,Gravity,2013,91.0,"Drama,Sci-Fi,Thriller",7.6,910302
+3,False,6,Dallas Buyers Club,2013,0.5,tt0790636,movie,Dallas Buyers Club,Dallas Buyers Club,2013,117.0,"Biography,Drama",7.9,555591
+2,False,2,Frozen,2013,1.0,tt2294629,movie,Frozen,Frozen,2013,102.0,"Adventure,Animation,Comedy",7.4,725436
+2,False,2,The Great Gatsby,2013,1.0,tt1343092,movie,The Great Gatsby,The Great Gatsby,2013,143.0,"Drama,Romance",7.2,653418
+1,False,5,Her,2013,0.2,tt1798709,movie,Her,Her,2013,126.0,"Drama,Romance,Sci-Fi",7.9,738583
+1,False,3,Blue Jasmine,2013,0.3333333333333333,tt2334873,movie,Blue Jasmine,Blue Jasmine,2013,98.0,"Comedy,Drama,Romance",7.3,221701
+1,False,1,Mr Hublot,2013,1.0,tt3043542,short,Mr. Hublot,Mr. Hublot,2013,11.0,"Animation,Comedy,Family",7.2,5604
+1,False,1,The Lady in Number 6: Music Saved My Life,2013,1.0,tt2924484,short,The Lady in Number 6: Music Saved My Life,The Lady in Number 6: Music Saved My Life,2013,39.0,"Biography,Documentary,Drama",7.9,1055
+1,False,1,Helium,2013,1.0,tt3346410,short,Helium,Helium,2013,22.0,"Drama,Family,Short",7.2,2657
+1,False,1,The Great Beauty,2013,1.0,tt2358891,movie,The Great Beauty,La grande bellezza,2013,141.0,Drama,7.7,107876
+1,False,1,20 Feet from Stardom,2013,1.0,tt2396566,movie,20 Feet from Stardom,Twenty Feet from Stardom,2013,91.0,"Biography,Documentary,History",7.4,14620
+4,True,9,Birdman,2014,0.4444444444444444,tt2562232,movie,Birdman or (The Unexpected Virtue of Ignorance),Birdman or (The Unexpected Virtue of Ignorance),2014,119.0,"Comedy,Drama",7.7,706892
+4,False,9,The Grand Budapest Hotel,2014,0.4444444444444444,tt2278388,movie,The Grand Budapest Hotel,The Grand Budapest Hotel,2014,99.0,"Comedy,Drama",8.1,993784
+3,False,5,Whiplash,2014,0.6,tt2582802,movie,Whiplash,Whiplash,2014,106.0,"Drama,Music",8.5,1195637
+1,False,8,The Imitation Game,2014,0.125,tt2084970,movie,The Imitation Game,The Imitation Game,2014,114.0,"Biography,Drama,Thriller",8.0,889643
+1,False,6,American Sniper,2014,0.16666666666666666,tt2179136,movie,American Sniper,American Sniper,2014,133.0,"Action,Biography,Drama",7.3,579790
+1,False,6,Boyhood,2014,0.16666666666666666,tt1065073,movie,Boyhood,Boyhood,2014,165.0,"Comedy,Drama",7.9,385060
+1,False,5,Interstellar,2014,0.2,tt0816692,movie,Interstellar,Interstellar,2014,169.0,"Adventure,Sci-Fi",8.7,2641086
+1,False,5,The Theory of Everything,2014,0.2,tt2980516,movie,The Theory of Everything,The Theory of Everything,2014,123.0,"Biography,Drama,Romance",7.7,512465
+1,False,2,Ida,2014,0.5,tt2718492,movie,Ida,Ida,2013,82.0,Drama,7.4,63924
+1,False,2,Selma,2014,0.5,tt1020072,movie,Selma,Selma,2014,128.0,"Biography,Drama,History",7.5,100086
+1,False,1,Citizenfour,2014,1.0,tt4044364,movie,Citizenfour,Citizenfour,2014,114.0,"Biography,Documentary",8.0,60580
+1,False,1,Big Hero 6,2014,1.0,tt2245084,movie,Big Hero 6,Big Hero 6,2014,102.0,"Action,Adventure,Animation",7.8,565852
+1,False,1,Crisis Hotline: Veterans Press 1,2014,1.0,tt3449252,short,Crisis Hotline: Veterans Press 1,Crisis Hotline: Veterans Press 1,2013,40.0,"Documentary,Short",7.5,717
+1,False,1,The Phone Call,2014,1.0,tt3071532,short,The Phone Call,The Phone Call,2013,22.0,"Drama,Short",7.4,3981
+1,False,1,Still Alice,2014,1.0,tt3316960,movie,Still Alice,Still Alice,2014,101.0,Drama,7.5,152469
+1,False,1,Feast,2014,1.0,tt3689498,short,Feast,Feast,2014,6.0,"Animation,Comedy,Drama",8.1,25197
+2,True,6,Spotlight,2015,0.3333333333333333,tt1895587,movie,Spotlight,Spotlight,2015,129.0,"Biography,Crime,Drama",8.1,544177
+6,False,10,Mad Max: Fury Road,2015,0.6,tt1392190,movie,Mad Max: Fury Road,Mad Max: Fury Road,2015,120.0,"Action,Adventure,Sci-Fi",8.1,1229150
+3,False,12,The Revenant,2015,0.25,tt1663202,movie,The Revenant,The Revenant,2015,156.0,"Action,Drama,Western",8.0,970354
+1,False,6,Bridge of Spies,2015,0.16666666666666666,tt3682448,movie,Bridge of Spies,Bridge of Spies,2015,142.0,"Drama,History,Thriller",7.6,348889
+1,False,5,The Big Short,2015,0.2,tt1596363,movie,The Big Short,The Big Short,2015,130.0,"Biography,Comedy,Drama",7.8,552515
+1,False,4,The Danish Girl,2015,0.25,tt0810819,movie,The Danish Girl,The Danish Girl,2015,119.0,"Biography,Drama",7.1,208154
+1,False,4,Room,2015,0.25,tt3170832,movie,Room,Room,2015,118.0,"Drama,Thriller",8.1,487417
+1,False,2,Ex Machina,2015,0.5,tt0470752,movie,Ex Machina,Ex Machina,2014,108.0,"Drama,Sci-Fi,Thriller",7.7,649747
+1,False,2,The Hateful Eight,2015,0.5,tt3460252,movie,The Hateful Eight,The Hateful Eight,2015,168.0,"Crime,Drama,Mystery",7.8,736457
+1,False,2,Inside Out,2015,0.5,tt2096673,movie,Inside Out,Inside Out,2015,95.0,"Adventure,Animation,Comedy",8.1,940595
+1,False,1,Amy,2015,1.0,tt2870648,movie,Amy,Amy,2015,128.0,"Biography,Documentary,Music",7.8,58419
+1,False,1,Bear Story,2015,1.0,tt3829254,short,Bear Story,Historia de un oso,2014,11.0,"Adventure,Animation,Drama",7.7,3980
+1,False,1,A Girl in the River: The Price of Forgiveness,2015,1.0,tt5144072,short,A Girl in the River: The Price of Forgiveness,A Girl in the River: The Price of Forgiveness,2015,40.0,"Documentary,Drama,Short",7.8,2183
+1,False,1,Son of Saul,2015,1.0,tt3808342,movie,Son of Saul,Saul fia,2015,107.0,"Drama,War",7.4,55107
+1,False,1,Spectre,2015,1.0,tt2379713,movie,Spectre,Spectre,2015,148.0,"Action,Adventure,Thriller",6.8,505644
+1,False,1,Stutterer,2015,1.0,tt4817576,short,Stutterer,Stutterer,2015,12.0,"Drama,Romance,Short",7.6,3778

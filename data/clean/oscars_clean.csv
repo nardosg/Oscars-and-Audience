@@ -1,0 +1,88 @@
+awards,best_picture,nominations,title,year,win_rate
+4,True,12,The King's Speech,2010,0.3333333333333333
+4,False,8,Inception,2010,0.5
+3,False,8,The Social Network,2010,0.375
+2,False,7,The Fighter,2010,0.2857142857142857
+2,False,5,Toy Story 3,2010,0.4
+2,False,3,Alice in Wonderland,2010,0.6666666666666666
+1,False,5,Black Swan,2010,0.2
+1,False,1,In a Better World,2010,1.0
+1,False,1,The Lost Thing,2010,1.0
+1,False,1,God of Love,2010,1.0
+1,False,1,The Wolfman,2010,1.0
+1,False,1,Strangers No More,2010,1.0
+1,False,1,Inside Job,2010,1.0
+5,True,10,The Artist,2011,0.5
+5,False,11,Hugo,2011,0.45454545454545453
+2,False,2,The Iron Lady,2011,1.0
+1,False,5,The Descendants,2011,0.2
+1,False,5,The Girl with the Dragon Tattoo,2011,0.2
+1,False,4,Midnight in Paris,2011,0.25
+1,False,4,The Help,2011,0.25
+1,False,2,A Separation,2011,0.5
+1,False,1,The Fantastic Flying Books of Mr. Morris Lessmore,2011,1.0
+1,False,1,The Shore,2011,1.0
+1,False,1,Undefeated,2011,1.0
+1,False,1,The Muppets,2011,1.0
+1,False,1,Saving Face,2011,1.0
+1,False,1,Beginners,2011,1.0
+1,False,1,Rango,2011,1.0
+3,True,7,Argo,2012,0.42857142857142855
+4,False,11,Life of Pi,2012,0.36363636363636365
+3,False,8,Les Misérables,2012,0.375
+2,False,12,Lincoln,2012,0.16666666666666666
+2,False,5,Django Unchained,2012,0.4
+2,False,5,Skyfall,2012,0.4
+1,False,8,Silver Linings Playbook,2012,0.125
+1,False,5,Zero Dark Thirty,2012,0.2
+1,False,5,Amour,2012,0.2
+1,False,4,Anna Karenina,2012,0.25
+1,False,1,Paperman,2012,1.0
+1,False,1,Brave,2012,1.0
+1,False,1,Searching for Sugar Man,2012,1.0
+1,False,1,Inocente,2012,1.0
+1,False,1,Curfew,2012,1.0
+3,True,9,12 Years a Slave,2013,0.3333333333333333
+7,False,10,Gravity,2013,0.7
+3,False,6,Dallas Buyers Club,2013,0.5
+2,False,2,Frozen,2013,1.0
+2,False,2,The Great Gatsby,2013,1.0
+1,False,5,Her,2013,0.2
+1,False,3,Blue Jasmine,2013,0.3333333333333333
+1,False,1,Mr Hublot,2013,1.0
+1,False,1,The Lady in Number 6: Music Saved My Life,2013,1.0
+1,False,1,Helium,2013,1.0
+1,False,1,The Great Beauty,2013,1.0
+1,False,1,20 Feet from Stardom,2013,1.0
+4,True,9,Birdman,2014,0.4444444444444444
+4,False,9,The Grand Budapest Hotel,2014,0.4444444444444444
+3,False,5,Whiplash,2014,0.6
+1,False,8,The Imitation Game,2014,0.125
+1,False,6,American Sniper,2014,0.16666666666666666
+1,False,6,Boyhood,2014,0.16666666666666666
+1,False,5,Interstellar,2014,0.2
+1,False,5,The Theory of Everything,2014,0.2
+1,False,2,Ida,2014,0.5
+1,False,2,Selma,2014,0.5
+1,False,1,Citizenfour,2014,1.0
+1,False,1,Big Hero 6,2014,1.0
+1,False,1,Crisis Hotline: Veterans Press 1,2014,1.0
+1,False,1,The Phone Call,2014,1.0
+1,False,1,Still Alice,2014,1.0
+1,False,1,Feast,2014,1.0
+2,True,6,Spotlight,2015,0.3333333333333333
+6,False,10,Mad Max: Fury Road,2015,0.6
+3,False,12,The Revenant,2015,0.25
+1,False,6,Bridge of Spies,2015,0.16666666666666666
+1,False,5,The Big Short,2015,0.2
+1,False,4,The Danish Girl,2015,0.25
+1,False,4,Room,2015,0.25
+1,False,2,Ex Machina,2015,0.5
+1,False,2,The Hateful Eight,2015,0.5
+1,False,2,Inside Out,2015,0.5
+1,False,1,Amy,2015,1.0
+1,False,1,Bear Story,2015,1.0
+1,False,1,A Girl in the River: The Price of Forgiveness,2015,1.0
+1,False,1,Son of Saul,2015,1.0
+1,False,1,Spectre,2015,1.0
+1,False,1,Stutterer,2015,1.0

@@ -1,0 +1,19 @@
+Oscars raw: 87 films, years 2010-2015
+  trimmed spaces around titles
+  filled 81 blank best_picture values with False; 6 Best Picture winners
+  removed 0 rows with a non-numeric year, award or nomination count
+  removed 0 rows with more awards than nominations
+  removed 0 duplicate films
+Oscars clean: 87 films
+IMDb raw: 13,024,917 titles of every type
+  kept 2,080,639 films and short films (dropped TV series, episodes, games and adult titles)
+  kept 588,781 from 2008-2017, the Oscar years plus two either side
+  169,794 of them have IMDb ratings
+  kept 46,032 with at least 100 votes
+  762 have no runtime and 23 no genre (left as missing)
+IMDb clean: 46,032 titles
+Matching, full title: 86 films matched
+Matching, main title: 1 films matched
+  total 87 of 87 Oscar films matched (100%)
+Merged: 87 Oscar films with IMDb data (18 are short films)
+Comparison group: 1,347 feature films from 2010-2015 with 25,000+ IMDb votes, 67 of them Oscar winners. The same vote rule applies to both groups, so 2 lesser-known winning features (Undefeated, 20 Feet from Stardom) are not in this comparison; short films are not either.
